@@ -2,14 +2,14 @@
   'use strict';
   var get = function(k) {
     try {
-      return JSON.parse(localStorage.getItem(k) || '[]');
+      return JSON.parse(window.FKStorage.getItem(k) || '[]');
     } catch (e) {
       return [];
     }
   };
   var put = function(k, v) {
     try {
-      localStorage.setItem(k, JSON.stringify(v));
+      window.FKStorage.setItem(k, JSON.stringify(v));
     } catch (e) {}
   };
   var bar10 = function(n, t) {
@@ -192,14 +192,14 @@
     msg.innerHTML = v === '1' ? 'Teşekkürler! Benzer konularda bir projeniz varsa <a href="../#iletisim">konuşalım</a>.' : 'Teşekkürler. Neyin eksik olduğunu <a href="../#iletisim">yazarsanız</a> yazıyı geliştiririm.';
   };
   try {
-    var prev = localStorage.getItem(key);
+    var prev = window.FKStorage.getItem(key);
     if (prev) show(prev);
   } catch (e) {}
   box.querySelectorAll('[data-fb-v]').forEach((function(b) {
     b.addEventListener('click', (function() {
       var v = b.dataset.fbV;
       try {
-        localStorage.setItem(key, v);
+        window.FKStorage.setItem(key, v);
       } catch (e) {}
       show(v);
       if (typeof window.gtag === 'function') {

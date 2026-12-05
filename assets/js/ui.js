@@ -66,14 +66,14 @@
     var d = document.documentElement;
     var load = function() {
       try {
-        return JSON.parse(localStorage.getItem('fk-a11y') || '{}') || {};
+        return JSON.parse(window.FKStorage.getItem('fk-a11y') || '{}') || {};
       } catch (e) {
         return {};
       }
     };
     var save = function(v) {
       try {
-        localStorage.setItem('fk-a11y', JSON.stringify(v));
+        window.FKStorage.setItem('fk-a11y', JSON.stringify(v));
       } catch (e) {}
     };
     var apply = function(v) {

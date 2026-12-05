@@ -1,572 +1,502 @@
 <!DOCTYPE html>
+
 <html lang="tr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com https://*.googletagmanager.com; connect-src 'self' https://api.web3forms.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; form-action 'self' https://api.web3forms.com; frame-src https://www.google.com https://maps.google.com; worker-src 'self'; manifest-src 'self'; media-src 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="google-adsense-account" content="ca-pub-1772204959473379">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://www.google-analytics.com https://*.google-analytics.com; connect-src 'self' https://api.web3forms.com https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; form-action 'none'; frame-src 'none'; worker-src 'self'; manifest-src 'self'; media-src 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests" http-equiv="Content-Security-Policy"/>
+<meta content="strict-origin-when-cross-origin" name="referrer">
 <title>Furkan Kapukaya | İşletmelere Özel Yazılım ve Web Çözümleri</title>
-<meta name="description" content="İşletmenize özel masaüstü uygulamaları, web siteleri, konsol uygulamaları ve sistem entegrasyonları. C# ve .NET ile İstanbul merkezli yazılım geliştirme.">
-<meta name="author" content="Furkan Kapukaya">
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
-<meta name="theme-color" content="#121212">
-<meta name="color-scheme" content="dark">
-<meta name="format-detection" content="telephone=no">
-<script src="assets/js/boot-head.js?v=2026103104"></script>
-<link rel="canonical" href="https://kapukaya.dev/">
-<link rel="alternate" hreflang="tr" href="https://kapukaya.dev/">
-<link rel="alternate" hreflang="x-default" href="https://kapukaya.dev/">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="tr_TR">
-<meta property="og:site_name" content="Furkan Kapukaya">
-<meta property="og:title" content="Furkan Kapukaya | İşletmelere Özel Yazılım ve Web Çözümleri">
-<meta property="og:description" content="İşletmenize özel masaüstü uygulamaları, web siteleri, konsol uygulamaları ve sistem entegrasyonları. C# ve .NET ile İstanbul merkezli yazılım geliştirme.">
-<meta property="og:url" content="https://kapukaya.dev/">
-<meta property="og:image" content="https://kapukaya.dev/assets/images/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Furkan Kapukaya, işletmelere özel yazılım çözümleri">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:creator" content="@furkankapukayaa">
-<meta name="twitter:title" content="Furkan Kapukaya | İşletmelere Özel Yazılım ve Web Çözümleri">
-<meta name="twitter:description" content="İşletmenize özel masaüstü uygulamaları, web siteleri, konsol uygulamaları ve sistem entegrasyonları. C# ve .NET ile İstanbul merkezli yazılım geliştirme.">
-<meta name="twitter:image" content="https://kapukaya.dev/assets/images/og-image.png">
-<link rel="icon" href="assets/images/favicon.ico" sizes="32x32">
-<link rel="icon" type="image/png" href="assets/images/icons/icon-192.png" sizes="192x192">
-<link rel="apple-touch-icon" href="assets/images/icons/apple-touch-icon.png">
-<link rel="manifest" href="site.webmanifest">
-<link rel="alternate" type="application/rss+xml" title="Furkan Kapukaya Blog" href="feed.xml">
-<link rel="alternate" type="text/plain" title="LLM özeti" href="llms.txt">
-<link rel="preload" href="assets/fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/fonts.css?v=2026103104">
-<link rel="stylesheet" href="assets/css/chrome.css?v=2026103104">
-<link rel="stylesheet" href="assets/css/site.css?v=2026103104">
-<link rel="stylesheet" href="assets/css/home.css?v=2026103104">
+<meta content="İşletmenize özel masaüstü uygulamaları, web siteleri, konsol uygulamaları ve sistem entegrasyonları. C# ve .NET ile İstanbul merkezli yazılım geliştirme." name="description"/>
+<meta content="Furkan Kapukaya" name="author"/>
+<meta content="index, follow, max-image-preview:large, max-snippet:-1" name="robots"/>
+<meta content="#121212" name="theme-color"/>
+<meta content="dark" name="color-scheme"/>
+<meta content="telephone=no" name="format-detection"/>
+<script src="assets/js/boot-head.js?v=2026120502"></script>
+<link href="https://kapukaya.dev/" rel="canonical"/>
+<link href="https://kapukaya.dev/" hreflang="tr" rel="alternate"/>
+<link href="https://kapukaya.dev/" hreflang="x-default" rel="alternate"/>
+<meta content="website" property="og:type"/>
+<meta content="tr_TR" property="og:locale"/>
+<meta content="Furkan Kapukaya" property="og:site_name"/>
+<meta content="Furkan Kapukaya | İşletmelere Özel Yazılım ve Web Çözümleri" property="og:title"/>
+<meta content="İşletmenize özel masaüstü uygulamaları, web siteleri, konsol uygulamaları ve sistem entegrasyonları. C# ve .NET ile İstanbul merkezli yazılım geliştirme." property="og:description"/>
+<meta content="https://kapukaya.dev/" property="og:url"/>
+<meta content="https://kapukaya.dev/assets/images/og-image.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Furkan Kapukaya, işletmelere özel yazılım çözümleri" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="@furkankapukayaa" name="twitter:creator"/>
+<meta content="Furkan Kapukaya | İşletmelere Özel Yazılım ve Web Çözümleri" name="twitter:title"/>
+<meta content="İşletmenize özel masaüstü uygulamaları, web siteleri, konsol uygulamaları ve sistem entegrasyonları. C# ve .NET ile İstanbul merkezli yazılım geliştirme." name="twitter:description"/>
+<meta content="https://kapukaya.dev/assets/images/og-image.png" name="twitter:image"/>
+<link href="assets/images/favicon.ico" rel="icon" sizes="32x32"/>
+<link href="assets/images/icons/icon-192.png" rel="icon" sizes="192x192" type="image/png"/>
+<link href="assets/images/icons/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="site.webmanifest" rel="manifest"/>
+<link href="feed.xml" rel="alternate" title="Furkan Kapukaya Blog" type="application/rss+xml"/>
+<link href="llms.txt" rel="alternate" title="LLM özeti" type="text/plain"/>
+<link as="font" crossorigin="" href="assets/fonts/poppins-latin-400-normal.woff2" rel="preload" type="font/woff2"/>
+<link href="assets/css/fonts.css?v=2026120502" rel="stylesheet"/>
+<link href="assets/css/chrome.css?v=2026120502" rel="stylesheet"/>
+<link href="assets/css/site.css?v=2026120502" rel="stylesheet"/>
+<link href="assets/css/home.css?v=2026120502" rel="stylesheet"/>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://kapukaya.dev/#site", "url": "https://kapukaya.dev/", "name": "Furkan Kapukaya", "inLanguage": "tr", "description": "İşletmelere özel masaüstü uygulamaları, web siteleri, konsol uygulamaları ve sistem entegrasyonları.", "publisher": {"@id": "https://kapukaya.dev/#furkan"}}, {"@type": "FAQPage", "@id": "https://kapukaya.dev/#sss", "mainEntity": [{"@type": "Question", "name": "Hangi tür yazılım projeleri geliştiriliyor?", "acceptedAnswer": {"@type": "Answer", "text": "Windows masaüstü uygulamaları, kurumsal web siteleri, web tabanlı yönetim panelleri, C# konsol uygulamaları, API ve sistem entegrasyonları ile Chrome tarayıcı eklentileri geliştirilmektedir."}}, {"@type": "Question", "name": "Hangi teknolojiler kullanılıyor?", "acceptedAnswer": {"@type": "Answer", "text": "Ağırlıklı olarak C#, .NET, ASP.NET Core, Entity Framework ve SQL Server; web tarafında HTML, CSS, JavaScript ve Bootstrap kullanılır. Teknoloji seçimi projenin ihtiyacına göre yapılır."}}, {"@type": "Question", "name": "Proje süreci nasıl başlıyor?", "acceptedAnswer": {"@type": "Answer", "text": "İletişim formu veya e-posta ile talebinizi iletmenizin ardından bir ön görüşme planlanır. İhtiyaçlar netleştikten sonra kapsam, süre ve bütçe yazılı olarak paylaşılır."}}, {"@type": "Question", "name": "Fiyatlandırma nasıl belirleniyor?", "acceptedAnswer": {"@type": "Answer", "text": "Her proje kapsamına, süresine ve teknik gereksinimlerine göre ayrı değerlendirilir. Ön görüşmenin ardından projeye özel bir teklif hazırlanır."}}, {"@type": "Question", "name": "Uzaktan çalışma mümkün mü?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. İstanbul merkezli olarak Türkiye genelindeki işletmelere uzaktan hizmet verilmektedir. Gerekli durumlarda yüz yüze görüşme de planlanabilir."}}, {"@type": "Question", "name": "Teslim sonrasında destek sağlanıyor mu?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Teslim sonrasında oluşabilecek sorunlar ve yeni ihtiyaçlar için teknik destek sağlanır; destek kapsamı projeye göre belirlenir."}}]}, {"@type": "ProfessionalService", "@id": "https://kapukaya.dev/#hizmet", "name": "Furkan Kapukaya Yazılım Geliştirme", "url": "https://kapukaya.dev/", "logo": "https://kapukaya.dev/assets/images/icons/icon-512.png", "priceRange": "Projeye özel teklif", "knowsAbout": ["Masaüstü uygulama geliştirme", "Kurumsal web sitesi", "Web tabanlı yönetim paneli", "Konsol uygulaması", "API entegrasyonu", "C#", ".NET", "SQL Server"], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Hizmetler", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Masaüstü uygulamaları", "url": "https://kapukaya.dev/hizmetler/masaustu-uygulamalari.html"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Kurumsal web siteleri", "url": "https://kapukaya.dev/hizmetler/kurumsal-web-siteleri.html"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Web tabanlı yönetim panelleri", "url": "https://kapukaya.dev/hizmetler/yonetim-panelleri.html"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "API ve sistem entegrasyonu", "url": "https://kapukaya.dev/hizmetler/api-entegrasyon.html"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Otomasyon ve konsol uygulamaları", "url": "https://kapukaya.dev/hizmetler/otomasyon-konsol-uygulamalari.html"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Tarayıcı eklentileri", "url": "https://kapukaya.dev/hizmetler/tarayici-eklentileri.html"}}]}, "description": "İşletmelere özel masaüstü uygulamaları, web siteleri, konsol uygulamaları ve sistem entegrasyonları.", "email": "info@kapukaya.dev", "areaServed": {"@type": "Country", "name": "Türkiye"}, "image": "https://kapukaya.dev/assets/images/og-image.png", "address": {"@type": "PostalAddress", "addressLocality": "İstanbul", "addressCountry": "TR"}, "founder": {"@id": "https://kapukaya.dev/#furkan"}, "contactPoint": {"@type": "ContactPoint", "contactType": "Satış ve proje talepleri", "email": "info@kapukaya.dev", "url": "https://kapukaya.dev/#iletisim", "availableLanguage": ["tr", "en"], "areaServed": "TR"}, "sameAs": ["https://www.linkedin.com/in/furkankapukayaa", "https://github.com/furkankapukayaa", "https://chromewebstore.google.com/search/kapukaya.dev", "https://www.google.com/maps?cid=7583639617814207635"], "knowsLanguage": ["tr", "en"], "hasMap": "https://www.google.com/maps?cid=7583639617814207635", "geo": {"@type": "GeoCoordinates", "latitude": 41.1079234, "longitude": 28.8745592}}, {"@type": "Person", "@id": "https://kapukaya.dev/#furkan", "name": "Furkan Kapukaya", "jobTitle": "Yazılım Geliştirici", "url": "https://kapukaya.dev/hakkimda.html", "image": "https://kapukaya.dev/assets/images/my-avatar.webp", "email": "info@kapukaya.dev", "knowsAbout": ["C#", ".NET", "ASP.NET Core", "SQL Server", "Windows Forms", "REST API"], "sameAs": ["https://www.linkedin.com/in/furkankapukayaa", "https://github.com/furkankapukayaa", "https://www.instagram.com/furkankapukayaa", "https://twitter.com/furkankapukayaa", "https://www.youtube.com/channel/UCwBs0J59FuWuStJIcgFgm5Q", "https://chromewebstore.google.com/search/kapukaya.dev"], "worksFor": {"@id": "https://kapukaya.dev/#hizmet"}}, {"@type": "ItemList", "@id": "https://kapukaya.dev/#urunler", "name": "Chrome tarayıcı eklentileri", "url": "https://chromewebstore.google.com/search/kapukaya.dev", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "SoftwareApplication", "@id": "https://kapukaya.dev/chromeExtensions/volumora.html#eklenti", "name": "Volumora", "description": "Tarayıcı sekmesindeki sesi yükselten, ekolayzır ve ses iyileştirme ayarları sunan Chrome eklentisi.", "applicationCategory": "BrowserApplication", "operatingSystem": "Chrome", "url": "https://chromewebstore.google.com/search/kapukaya.dev", "privacyPolicy": "https://kapukaya.dev/chromeExtensions/volumora.html", "author": {"@id": "https://kapukaya.dev/#furkan"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "TRY"}}}, {"@type": "ListItem", "position": 2, "item": {"@type": "SoftwareApplication", "@id": "https://kapukaya.dev/chromeExtensions/assetify.html#eklenti", "name": "Assetify", "description": "Bir web sayfasındaki görselleri, videoları, renkleri ve yazı tiplerini bulup indirmeyi kolaylaştıran Chrome eklentisi.", "applicationCategory": "BrowserApplication", "operatingSystem": "Chrome", "url": "https://chromewebstore.google.com/search/kapukaya.dev", "privacyPolicy": "https://kapukaya.dev/chromeExtensions/assetify.html", "author": {"@id": "https://kapukaya.dev/#furkan"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "TRY"}}}, {"@type": "ListItem", "position": 3, "item": {"@type": "SoftwareApplication", "@id": "https://kapukaya.dev/chromeExtensions/copy-unlocker.html#eklenti", "name": "Copy Unlocker", "description": "Metin seçimi, kopyalama ve sağ tıklamanın engellendiği sayfalarda bu işlevleri yeniden açan Chrome eklentisi.", "applicationCategory": "BrowserApplication", "operatingSystem": "Chrome", "url": "https://chromewebstore.google.com/search/kapukaya.dev", "privacyPolicy": "https://kapukaya.dev/chromeExtensions/copy-unlocker.html", "author": {"@id": "https://kapukaya.dev/#furkan"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "TRY"}}}, {"@type": "ListItem", "position": 4, "item": {"@type": "SoftwareApplication", "@id": "https://kapukaya.dev/chromeExtensions/fk-social-hub.html#eklenti", "name": "FK Social Hub", "description": "X, Instagram, TikTok ve YouTube için analiz, trend keşfi ve yapay zekâ destekli içerik araçları sunan Chrome eklentisi.", "applicationCategory": "BrowserApplication", "operatingSystem": "Chrome", "url": "https://chromewebstore.google.com/search/kapukaya.dev", "privacyPolicy": "https://kapukaya.dev/chromeExtensions/fk-social-hub.html", "author": {"@id": "https://kapukaya.dev/#furkan"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "TRY"}}}]}, {"@type": "WebPage", "@id": "https://kapukaya.dev/#sayfa", "url": "https://kapukaya.dev/", "name": "Furkan Kapukaya | İşletmelere Özel Yazılım ve Web Çözümleri", "inLanguage": "tr", "isPartOf": {"@id": "https://kapukaya.dev/#site"}, "about": {"@id": "https://kapukaya.dev/#hizmet"}, "dateModified": "2026-10-31", "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".hero h1", ".hero__lead", "#sss .faq__item"]}}]}</script>
-<script src="assets/js/analytics.js?v=2026103104" defer></script>
-</head>
+<script defer="" src="assets/js/analytics.js?v=2026120502"></script>
+</meta></head>
 <body>
 <a class="skip-link" href="#icerik">İçeriğe geç</a>
 <header class="k-header">
-  <div class="k-header__inner">
-    <a class="k-brand" href="./" aria-label="Furkan Kapukaya, ana sayfa">
-      <span class="k-brand__mark" aria-hidden="true">FK</span>
-      <span><span class="k-brand__name">Furkan Kapukaya</span><span class="k-brand__role">Kapukaya Development</span></span>
-    </a>
-    <button class="k-menu-btn" type="button" aria-expanded="false" aria-controls="k-nav" aria-label="Menüyü aç"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
-    <nav class="k-nav" id="k-nav" aria-label="Ana menü"><a href="./#hizmetler">Hizmetler</a><a href="./#isler">İşler</a><a href="./#surec">Süreç</a><a href="hakkimda.html">Hakkımda</a><a href="blog/">Blog</a><a class="k-nav__cta" href="./#iletisim">Teklif isteyin</a></nav>
-  </div>
+<div class="k-header__inner">
+<a aria-label="Furkan Kapukaya, ana sayfa" class="k-brand" href="./">
+<span aria-hidden="true" class="k-brand__mark">FK</span>
+<span><span class="k-brand__name">Furkan Kapukaya</span><span class="k-brand__role">Kapukaya Development</span></span>
+</a>
+<button aria-controls="k-nav" aria-expanded="false" aria-label="Menüyü aç" class="k-menu-btn" type="button"><i aria-hidden="true" class="fa-solid fa-bars"></i></button>
+<nav aria-label="Ana menü" class="k-nav" id="k-nav"><a href="./#hizmetler">Hizmetler</a><a href="./#isler">İşler</a><a href="./#surec">Süreç</a><a href="hakkimda.html">Hakkımda</a><a href="blog/">Blog</a><a class="k-nav__cta" href="./#iletisim">Teklif isteyin</a></nav>
+</div>
 </header>
 <main id="icerik">
-
 <section class="hero">
-  <div class="wrap hero__grid">
-    <div class="hero__copy" data-reveal>
-      <h1>İşletmenizin işleyişine uygun yazılım çözümleri.</h1>
-      <p class="hero__lead">Masaüstü uygulamaları, web siteleri, yönetim panelleri ve sistem entegrasyonları. İhtiyacınızı dinliyor, ekibinizin her gün rahatça kullanacağı yazılımı birlikte kuruyorum.</p>
-      <div class="hero__actions">
-        <a class="btn btn--primary" href="#iletisim">Teklif isteyin</a>
-        <a class="btn btn--ghost" href="#isler">Projeleri inceleyin</a>
-      </div>
-      <ul class="hero__facts">
-        <li><b>2021</b><span>yılından beri yazılım geliştirme</span></li>
-        <li><b>8</b><span>işletmeye yazılım ve web çözümü</span></li>
-        <li><b>4</b><span>yayında Chrome eklentisi</span></li>
-      </ul>
-    </div>
-    <div class="pc" data-pc>
-      <div class="pc__glow" aria-hidden="true"></div>
-      <div class="pc__monitor">
-        <div class="pc__screen" data-screen>
-          <div class="pc__desk" data-desk>
-            <div class="pc__icons" role="group" aria-label="Masaüstü simgeleri" data-icons></div>
-            <div class="pc__wins" data-wins></div>
-            <div class="pc__start" data-start hidden></div>
-            <div class="pc__notes" data-notes aria-live="polite"></div>
-          </div>
-          <div class="pc__bar" data-bar>
-            <button type="button" class="pc__startbtn" data-start-btn aria-label="Başlat menüsü" aria-expanded="false"><span class="pc__logo" aria-hidden="true">FK</span></button>
-            <div class="pc__tasks" data-tasks></div>
-            <div class="pc__tray">
-              <button type="button" class="pc__svc" data-open="servis" title="Entegrasyon Servisi çalışıyor" aria-label="Entegrasyon Servisi çalışıyor"><i class="fa-solid fa-server" aria-hidden="true"></i><span class="pc__dot" aria-hidden="true"></span></button>
-              <span class="pc__wifi" aria-hidden="true"><i class="fa-solid fa-wifi"></i></span>
-              <span class="pc__clock" data-clock aria-hidden="true"><b>14:05</b><small>31.10.2026</small></span>
-            </div>
-          </div>
-        </div>
-        <span class="pc__brand" aria-hidden="true">KAPUKAYA</span>
-      </div>
-      <div class="pc__stand" aria-hidden="true"><i></i><b></b></div>
-      <p class="show__note">Simgelere tıklayarak bilgisayarın içinde gezinebilirsiniz. Ekranlar ve veriler temsilidir.</p>
-    </div>
-  </div>
+<div class="wrap hero__grid">
+<div class="hero__copy" data-reveal="">
+<h1>İşletmenizin işleyişine uygun yazılım çözümleri.</h1>
+<p class="hero__lead">Masaüstü uygulamaları, web siteleri, yönetim panelleri ve sistem entegrasyonları. İhtiyacınızı dinliyor, ekibinizin her gün rahatça kullanacağı yazılımı birlikte kuruyorum.</p>
+<div class="hero__actions">
+<a class="btn btn--primary" href="#iletisim">Teklif isteyin</a>
+<a class="btn btn--ghost" href="#isler">Projeleri inceleyin</a>
+</div>
+<ul class="hero__facts">
+<li><b>2021</b><span>yılından beri yazılım geliştirme</span></li>
+<li><b>8</b><span>işletmeye yazılım ve web çözümü</span></li>
+<li><b>4</b><span>yayında Chrome eklentisi</span></li>
+</ul>
+</div>
+<div class="pc" data-pc="">
+<div aria-hidden="true" class="pc__glow"></div>
+<div class="pc__monitor">
+<div class="pc__screen" data-screen="">
+<div class="pc__desk" data-desk="">
+<div aria-label="Masaüstü simgeleri" class="pc__icons" data-icons="" role="group"></div>
+<div class="pc__wins" data-wins=""></div>
+<div class="pc__start" data-start="" hidden=""></div>
+<div aria-live="polite" class="pc__notes" data-notes=""></div>
+</div>
+<div class="pc__bar" data-bar="">
+<button aria-expanded="false" aria-label="Başlat menüsü" class="pc__startbtn" data-start-btn="" type="button"><span aria-hidden="true" class="pc__logo">FK</span></button>
+<div class="pc__tasks" data-tasks=""></div>
+<div class="pc__tray">
+<button aria-label="Entegrasyon Servisi çalışıyor" class="pc__svc" data-open="servis" title="Entegrasyon Servisi çalışıyor" type="button"><i aria-hidden="true" class="fa-solid fa-server"></i><span aria-hidden="true" class="pc__dot"></span></button>
+<span aria-hidden="true" class="pc__wifi"><i class="fa-solid fa-wifi"></i></span>
+<span aria-hidden="true" class="pc__clock" data-clock=""><b>14:05</b><small>31.10.2026</small></span>
+</div>
+</div>
+</div>
+<span aria-hidden="true" class="pc__brand">KAPUKAYA</span>
+</div>
+<div aria-hidden="true" class="pc__stand"><i></i><b></b></div>
+<p class="show__note">Simgelere tıklayarak bilgisayarın içinde gezinebilirsiniz. Ekranlar ve veriler temsilidir.</p>
+</div>
+</div>
 </section>
-
-<section class="clients" aria-labelledby="clients-label">
-  <div class="wrap">
-    <p class="clients__label" id="clients-label">Hizmet verilen işletmelerden bazıları</p>
-    <ul class="clients__list">
-      <li><img width="600" height="243" decoding="async" class="is-tall" src="assets/images/clients/web/kiraz-oto.webp" alt="Kiraz Oto" loading="lazy"></li>
-      <li><img width="600" height="295" decoding="async" src="assets/images/clients/web/futs-medya.webp" alt="Futs Medya" loading="lazy"></li>
-      <li><img width="303" height="175" decoding="async" class="is-tall" src="assets/images/clients/web/olivia.webp" alt="Olivia Hair Mansion" loading="lazy"></li>
-      <li><img width="600" height="146" decoding="async" src="assets/images/clients/web/m2.webp" alt="Metrekare Gayrimenkul" loading="lazy"></li>
-      <li><img width="600" height="192" decoding="async" src="assets/images/clients/web/prodent.webp" alt="Prodent" loading="lazy"></li>
-      <li><img width="506" height="168" decoding="async" class="is-tall" src="assets/images/clients/web/emre-gunduz.webp" alt="Emre Gündüz Hair Design" loading="lazy"></li>
-    </ul>
-  </div>
+<section aria-labelledby="clients-label" class="clients">
+<div class="wrap">
+<p class="clients__label" id="clients-label">Hizmet verilen işletmelerden bazıları</p>
+<ul class="clients__list">
+<li><img alt="Kiraz Oto" class="is-tall" decoding="async" height="243" loading="lazy" src="assets/images/clients/web/kiraz-oto.webp" width="600"/></li>
+<li><img alt="Futs Medya" decoding="async" height="295" loading="lazy" src="assets/images/clients/web/futs-medya.webp" width="600"/></li>
+<li><img alt="Olivia Hair Mansion" class="is-tall" decoding="async" height="175" loading="lazy" src="assets/images/clients/web/olivia.webp" width="303"/></li>
+<li><img alt="Metrekare Gayrimenkul" decoding="async" height="146" loading="lazy" src="assets/images/clients/web/m2.webp" width="600"/></li>
+<li><img alt="Prodent" decoding="async" height="192" loading="lazy" src="assets/images/clients/web/prodent.webp" width="600"/></li>
+<li><img alt="Emre Gündüz Hair Design" class="is-tall" decoding="async" height="168" loading="lazy" src="assets/images/clients/web/emre-gunduz.webp" width="506"/></li>
+</ul>
+</div>
 </section>
-
-<section class="section" id="hizmetler" aria-labelledby="hizmetler-baslik">
-  <div class="wrap">
-    <div class="section__head">
-      <h2 id="hizmetler-baslik">Hizmetler</h2>
-      <p>Ayrıntıları görmek için bir hizmete tıklayın.</p>
-    </div>
-    <ul class="svc">
-      <li><a class="svc__card" href="hizmetler/masaustu-uygulamalari.html"><i class="fa-solid fa-display" aria-hidden="true"></i><h3>Masaüstü uygulamaları</h3><p>Stok, satış, randevu ve kasa tek Windows programında.</p></a></li>
-      <li><a class="svc__card" href="hizmetler/kurumsal-web-siteleri.html"><i class="fa-solid fa-globe" aria-hidden="true"></i><h3>Kurumsal web siteleri</h3><p>Hızlı, mobil uyumlu ve Google'da bulunan siteler.</p></a></li>
-      <li><a class="svc__card" href="hizmetler/yonetim-panelleri.html"><i class="fa-solid fa-table-columns" aria-hidden="true"></i><h3>Yönetim panelleri</h3><p>Her cihazdan erişilen, yetkili iş takip ekranları.</p></a></li>
-      <li><a class="svc__card" href="hizmetler/api-entegrasyon.html"><i class="fa-solid fa-plug" aria-hidden="true"></i><h3>API ve entegrasyon</h3><p>ERP, e-fatura, pazaryeri ve ödeme arasında otomatik veri.</p></a></li>
-      <li><a class="svc__card" href="hizmetler/otomasyon-konsol-uygulamalari.html"><i class="fa-solid fa-gears" aria-hidden="true"></i><h3>Otomasyon araçları</h3><p>Rapor, aktarım ve bildirimleri arka planda yapan araçlar.</p></a></li>
-      <li><a class="svc__card" href="hizmetler/tarayici-eklentileri.html"><i class="fa-brands fa-chrome" aria-hidden="true"></i><h3>Tarayıcı eklentileri</h3><p>Tarayıcıda tekrarlanan işleri tek tıka indiren eklentiler.</p></a></li>
-    </ul>
-  </div>
+<section aria-labelledby="hizmetler-baslik" class="section" id="hizmetler">
+<div class="wrap">
+<div class="section__head">
+<h2 id="hizmetler-baslik">Hizmetler</h2>
+<p>Ayrıntıları görmek için bir hizmete tıklayın.</p>
+</div>
+<ul class="svc">
+<li><a class="svc__card" href="hizmetler/masaustu-uygulamalari.html"><i aria-hidden="true" class="fa-solid fa-display"></i><h3>Masaüstü uygulamaları</h3><p>Stok, satış, randevu ve kasa tek Windows programında.</p></a></li>
+<li><a class="svc__card" href="hizmetler/kurumsal-web-siteleri.html"><i aria-hidden="true" class="fa-solid fa-globe"></i><h3>Kurumsal web siteleri</h3><p>Hızlı, mobil uyumlu ve Google'da bulunan siteler.</p></a></li>
+<li><a class="svc__card" href="hizmetler/yonetim-panelleri.html"><i aria-hidden="true" class="fa-solid fa-table-columns"></i><h3>Yönetim panelleri</h3><p>Her cihazdan erişilen, yetkili iş takip ekranları.</p></a></li>
+<li><a class="svc__card" href="hizmetler/api-entegrasyon.html"><i aria-hidden="true" class="fa-solid fa-plug"></i><h3>API ve entegrasyon</h3><p>ERP, e-fatura, pazaryeri ve ödeme arasında otomatik veri.</p></a></li>
+<li><a class="svc__card" href="hizmetler/otomasyon-konsol-uygulamalari.html"><i aria-hidden="true" class="fa-solid fa-gears"></i><h3>Otomasyon araçları</h3><p>Rapor, aktarım ve bildirimleri arka planda yapan araçlar.</p></a></li>
+<li><a class="svc__card" href="hizmetler/tarayici-eklentileri.html"><i aria-hidden="true" class="fa-brands fa-chrome"></i><h3>Tarayıcı eklentileri</h3><p>Tarayıcıda tekrarlanan işleri tek tıka indiren eklentiler.</p></a></li>
+</ul>
+</div>
 </section>
-
-<section class="section" id="isler" aria-labelledby="isler-baslik">
-  <div class="wrap">
-    <div class="section__head">
-      <h2 id="isler-baslik">Referans projeler</h2>
-      <p>Farklı sektörlerdeki işletmeler için geliştirilen projelerden bazıları.</p>
-    </div>
-    <div class="works">
+<section aria-labelledby="isler-baslik" class="section" id="isler">
+<div class="wrap">
+<div class="section__head">
+<h2 id="isler-baslik">Referans projeler</h2>
+<p>Farklı sektörlerdeki işletmeler için geliştirilen projelerden bazıları.</p>
+</div>
+<div class="works">
 <a class="work" href="projeler/emre-gunduz-hair-design.html">
-  <div class="work__logo"><img width="506" height="168" decoding="async" src="assets/images/clients/web/emre-gunduz.webp" alt="" loading="lazy"></div>
-  <div class="work__body">
-    <div class="work__meta"><span>Web sitesi ve randevu sistemi</span><span>2026</span></div>
-    <h3>Emre Gündüz Hair Design</h3>
-    <span class="link-more">Projeyi inceleyin <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
-  </div>
+<div class="work__logo"><img alt="" decoding="async" height="168" loading="lazy" src="assets/images/clients/web/emre-gunduz.webp" width="506"/></div>
+<div class="work__body">
+<div class="work__meta"><span>Web sitesi ve randevu sistemi</span><span>2026</span></div>
+<h3>Emre Gündüz Hair Design</h3>
+<span class="link-more">Projeyi inceleyin <i aria-hidden="true" class="fa-solid fa-arrow-right"></i></span>
+</div>
 </a>
 <a class="work" href="projeler/kiraz-oto.html">
-  <div class="work__logo"><img width="600" height="243" decoding="async" src="assets/images/clients/web/kiraz-oto.webp" alt="" loading="lazy"></div>
-  <div class="work__body">
-    <div class="work__meta"><span>Masaüstü otomasyon</span><span>2023</span></div>
-    <h3>Kiraz Oto</h3>
-    <span class="link-more">Projeyi inceleyin <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
-  </div>
+<div class="work__logo"><img alt="" decoding="async" height="243" loading="lazy" src="assets/images/clients/web/kiraz-oto.webp" width="600"/></div>
+<div class="work__body">
+<div class="work__meta"><span>Masaüstü otomasyon</span><span>2023</span></div>
+<h3>Kiraz Oto</h3>
+<span class="link-more">Projeyi inceleyin <i aria-hidden="true" class="fa-solid fa-arrow-right"></i></span>
+</div>
 </a>
 <a class="work" href="projeler/futs-medya.html">
-  <div class="work__logo"><img width="600" height="295" decoding="async" src="assets/images/clients/web/futs-medya.webp" alt="" loading="lazy"></div>
-  <div class="work__body">
-    <div class="work__meta"><span>Web sitesi ve panel</span><span>2023</span></div>
-    <h3>Futs Medya</h3>
-    <span class="link-more">Projeyi inceleyin <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
-  </div>
+<div class="work__logo"><img alt="" decoding="async" height="295" loading="lazy" src="assets/images/clients/web/futs-medya.webp" width="600"/></div>
+<div class="work__body">
+<div class="work__meta"><span>Web sitesi ve panel</span><span>2023</span></div>
+<h3>Futs Medya</h3>
+<span class="link-more">Projeyi inceleyin <i aria-hidden="true" class="fa-solid fa-arrow-right"></i></span>
+</div>
 </a>
 <a class="work" href="projeler/olivia-hair-mansion.html">
-  <div class="work__logo"><img width="303" height="175" decoding="async" src="assets/images/clients/web/olivia.webp" alt="" loading="lazy"></div>
-  <div class="work__body">
-    <div class="work__meta"><span>Masaüstü otomasyon</span><span>2024</span></div>
-    <h3>Olivia Hair Mansion</h3>
-    <span class="link-more">Projeyi inceleyin <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
-  </div>
+<div class="work__logo"><img alt="" decoding="async" height="175" loading="lazy" src="assets/images/clients/web/olivia.webp" width="303"/></div>
+<div class="work__body">
+<div class="work__meta"><span>Masaüstü otomasyon</span><span>2024</span></div>
+<h3>Olivia Hair Mansion</h3>
+<span class="link-more">Projeyi inceleyin <i aria-hidden="true" class="fa-solid fa-arrow-right"></i></span>
+</div>
 </a>
 <a class="work" href="projeler/metrekare-gayrimenkul.html">
-  <div class="work__logo"><img width="600" height="146" decoding="async" src="assets/images/clients/web/m2.webp" alt="" loading="lazy"></div>
-  <div class="work__body">
-    <div class="work__meta"><span>Kurumsal web sitesi</span><span>2025</span></div>
-    <h3>Metrekare Gayrimenkul</h3>
-    <span class="link-more">Projeyi inceleyin <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
-  </div>
+<div class="work__logo"><img alt="" decoding="async" height="146" loading="lazy" src="assets/images/clients/web/m2.webp" width="600"/></div>
+<div class="work__body">
+<div class="work__meta"><span>Kurumsal web sitesi</span><span>2025</span></div>
+<h3>Metrekare Gayrimenkul</h3>
+<span class="link-more">Projeyi inceleyin <i aria-hidden="true" class="fa-solid fa-arrow-right"></i></span>
+</div>
 </a>
 <a class="work" href="projeler/pro-markalar.html">
-  <div class="work__logo work__logo--multi"><img width="600" height="192" decoding="async" src="assets/images/clients/web/prodent.webp" alt="" loading="lazy"><img width="600" height="173" decoding="async" src="assets/images/clients/web/prosoll.webp" alt="" loading="lazy"><img width="600" height="116" decoding="async" src="assets/images/clients/web/prosense.webp" alt="" loading="lazy"></div>
-  <div class="work__body">
-    <div class="work__meta"><span>Kurumsal web sitesi</span><span>2026</span></div>
-    <h3>Prodent, Prosoll ve Prosense</h3>
-    <span class="link-more">Projeyi inceleyin <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
-  </div>
+<div class="work__logo work__logo--multi"><img alt="" decoding="async" height="192" loading="lazy" src="assets/images/clients/web/prodent.webp" width="600"/><img alt="" decoding="async" height="173" loading="lazy" src="assets/images/clients/web/prosoll.webp" width="600"/><img alt="" decoding="async" height="116" loading="lazy" src="assets/images/clients/web/prosense.webp" width="600"/></div>
+<div class="work__body">
+<div class="work__meta"><span>Kurumsal web sitesi</span><span>2026</span></div>
+<h3>Prodent, Prosoll ve Prosense</h3>
+<span class="link-more">Projeyi inceleyin <i aria-hidden="true" class="fa-solid fa-arrow-right"></i></span>
+</div>
 </a>
-    </div>
-  </div>
+</div>
+</div>
 </section>
-
-<section class="section" id="araclar" aria-labelledby="araclar-baslik">
-  <div class="wrap">
-    <div class="section__head">
-      <h2 id="araclar-baslik">İki dakikada ihtiyacınızı netleştirin</h2>
-      <p>Herkesin kullanabileceği küçük, ücretsiz araçlar. Her şey tarayıcınızda çalışır, hiçbir bilgi kaydedilmez.</p>
-    </div>
-    <div class="tools" data-tools>
-      <div class="tools__tabs" role="tablist" aria-label="Araçlar">
-        <button type="button" role="tab" id="tt-hesap" data-tool="hesap" aria-controls="tool-hesap"><i class="fa-solid fa-stopwatch" aria-hidden="true"></i>Zaman kaybı</button>
-        <button type="button" role="tab" id="tt-quiz" data-tool="quiz" aria-controls="tool-quiz"><i class="fa-solid fa-compass" aria-hidden="true"></i>Hangi yazılım?</button>
-        <button type="button" role="tab" id="tt-ozet" data-tool="ozet" aria-controls="tool-ozet"><i class="fa-regular fa-file-lines" aria-hidden="true"></i>Proje özeti</button>
-        <button type="button" role="tab" id="tt-saglik" data-tool="saglik" aria-controls="tool-saglik"><i class="fa-solid fa-heart-pulse" aria-hidden="true"></i>Site sağlık testi</button>
-        <button type="button" role="tab" id="tt-qr" data-tool="qr" aria-controls="tool-qr"><i class="fa-solid fa-qrcode" aria-hidden="true"></i>QR kod</button>
-        <button type="button" role="tab" id="tt-kdv" data-tool="kdv" aria-controls="tool-kdv"><i class="fa-solid fa-percent" aria-hidden="true"></i>KDV hesapla</button>
-        <button type="button" role="tab" id="tt-sifre" data-tool="sifre" aria-controls="tool-sifre"><i class="fa-solid fa-key" aria-hidden="true"></i>Şifre</button>
-        <button type="button" role="tab" id="tt-serp" data-tool="serp" aria-controls="tool-serp"><i class="fa-brands fa-google" aria-hidden="true"></i>Google görünümü</button>
-      </div>
-      <div class="tools__panel" id="tool-hesap" role="tabpanel" aria-labelledby="tt-hesap" data-tool-panel="hesap">
-        <div class="calc">
-          <div class="calc__in">
-            <p class="calc__lead">Elle yapılan, tekrar eden bir işi düşünün: Excel'e veri girmek, rapor hazırlamak, bilgileri bir yerden diğerine taşımak.</p>
-            <label class="rng"><span>Bu işi kaç kişi yapıyor?</span><output data-o="kisi">2 kişi</output><input type="range" min="1" max="20" step="1" value="2" data-c="kisi"></label>
-            <label class="rng"><span>Kişi başı günde kaç dakika sürüyor?</span><output data-o="dk">45 dk</output><input type="range" min="5" max="240" step="5" value="45" data-c="dk"></label>
-            <label class="rng"><span>Haftada kaç gün yapılıyor?</span><output data-o="gun">5 gün</output><input type="range" min="1" max="7" step="1" value="5" data-c="gun"></label>
-            <label class="rng"><span>Bir çalışma saatinin yaklaşık maliyeti</span><output data-o="ucret">₺400</output><input type="range" min="100" max="2000" step="50" value="400" data-c="ucret"></label>
-          </div>
-          <div class="calc__out" aria-live="polite">
-            <p class="calc__big"><b data-r="yil">0</b><span>saat / yıl</span></p>
-            <ul class="calc__list"><li><span>Haftalık</span><b><span data-r="hafta">0</span> saat</b></li><li><span>İş günü karşılığı</span><b><span data-r="gun">0</span> gün</b></li><li><span>Yıllık tahmini maliyet</span><b data-r="tl">₺0</b></li></ul>
-            <p class="calc__note">Bu sürenin yarısını otomatikleştirmek bile yılda <b><span data-r="yarim">0</span> saat</b> kazandırır.</p>
-            <button type="button" class="btn btn--primary" data-calc-send>Sonucu teklif formuna ekle</button>
-            <small class="calc__small">48 çalışma haftası ve 8 saatlik iş günü varsayılmıştır; sonuçlar tahminidir.</small>
-          </div>
-        </div>
-      </div>
-      <div class="tools__panel" id="tool-quiz" role="tabpanel" aria-labelledby="tt-quiz" data-tool-panel="quiz" hidden></div>
-      <div class="tools__panel" id="tool-saglik" role="tabpanel" aria-labelledby="tt-saglik" data-tool-panel="saglik" hidden></div>
-      <div class="tools__panel" id="tool-ozet" role="tabpanel" aria-labelledby="tt-ozet" data-tool-panel="ozet" hidden>
-        <div class="brief">
-          <div class="brief__in">
-            <p class="calc__lead">Aklınızdaki fikri yazılımcıya nasıl anlatacağınızı bilmiyor musunuz? Birkaç soruyu cevaplayın, düzenli bir proje özeti hazırlansın.</p>
-            <label class="fld"><span>İşletmeniz ne iş yapıyor?</span><input type="text" maxlength="120" placeholder="Örnek: Kadıköy'de iki şubeli kuaför" data-b="isletme"></label>
-            <label class="fld"><span>Bugün en çok zaman alan veya aksayan iş ne?</span><input type="text" maxlength="200" placeholder="Örnek: Randevular telefonla alınıyor, karışıyor" data-b="sorun"></label>
-            <label class="fld"><span>Yazılımı kimler kullanacak?</span><select data-b="kim"><option>Müşterilerim</option><option>Çalışanlarım</option><option>Hem müşterilerim hem çalışanlarım</option><option>Sadece ben</option></select></label>
-            <label class="fld"><span>Ne zaman kullanmaya başlamak istersiniz?</span><select data-b="zaman"><option>Acelem yok, doğru olsun</option><option>1-2 ay içinde</option><option>3-6 ay içinde</option><option>Henüz bilmiyorum</option></select></label>
-          </div>
-          <div class="brief__out">
-            <p class="brief__k">Proje özetiniz</p>
-            <p class="brief__text" data-b-out aria-live="polite">Soruları doldurdukça özetiniz burada oluşacak.</p>
-            <button type="button" class="btn btn--primary" data-b-send>Özeti teklif formuna ekle</button>
-          </div>
-        </div>
-      </div>
-      <div class="tools__panel" id="tool-sifre" role="tabpanel" aria-labelledby="tt-sifre" data-tool-panel="sifre" hidden>
-        <div class="duo">
-          <div class="duo__card">
-            <p class="duo__k"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>Şifre oluştur</p>
-            <div class="gen">
-              <output class="gen__out" data-gen-out aria-live="polite">&nbsp;</output>
-              <button type="button" class="gen__btn" data-gen-new aria-label="Yeni şifre oluştur" title="Yeni şifre"><i class="fa-solid fa-rotate" aria-hidden="true"></i></button>
-              <button type="button" class="gen__btn" data-gen-copy aria-label="Şifreyi kopyala" title="Kopyala"><i class="fa-regular fa-copy" aria-hidden="true"></i></button>
-            </div>
-            <label class="rng"><span>Uzunluk</span><output data-gen-len-o>16 karakter</output><input type="range" min="8" max="40" step="1" value="16" data-gen-len></label>
-            <div class="chk">
-              <label><input type="checkbox" checked data-gen-opt="upper"> Büyük harf</label>
-              <label><input type="checkbox" checked data-gen-opt="digit"> Rakam</label>
-              <label><input type="checkbox" checked data-gen-opt="symbol"> Sembol</label>
-              <label><input type="checkbox" data-gen-opt="easy"> Karışan harfler olmasın</label>
-            </div>
-            <small class="calc__small">Şifre, tarayıcınızın güvenli rastgele sayı üreticisiyle bu sayfada oluşturulur; hiçbir yere gönderilmez.</small>
-          </div>
-          <div class="duo__card">
-            <p class="duo__k"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i>Şifre gücünü test et</p>
-            <label class="fld"><span>Denemek istediğiniz şifre</span><input type="password" autocomplete="off" spellcheck="false" maxlength="128" data-pw></label>
-            <label class="pw__show"><input type="checkbox" data-pw-show> Şifreyi göster</label>
-            <div class="pw__meter" aria-hidden="true"><i data-pw-bar></i></div>
-            <p class="pw__level" data-pw-level aria-live="polite">Bir şifre yazın</p>
-            <ul class="pw__tips" data-pw-tips></ul>
-          </div>
-        </div>
-      </div>
-      <div class="tools__panel" id="tool-qr" role="tabpanel" aria-labelledby="tt-qr" data-tool-panel="qr" hidden>
-        <div class="duo">
-          <div class="duo__card">
-            <p class="calc__lead">Menünüz, web siteniz, Wi-Fi şifreniz veya Google yorum sayfanız için saniyeler içinde QR kod hazırlayın; masaya, kartvizite ya da vitrine koyun.</p>
-            <div class="seg" role="radiogroup" aria-label="QR kod türü">
-              <label><input type="radio" name="qr-tur" value="url" checked data-qr-type><span>Bağlantı</span></label>
-              <label><input type="radio" name="qr-tur" value="wifi" data-qr-type><span>Wi-Fi</span></label>
-              <label><input type="radio" name="qr-tur" value="tel" data-qr-type><span>Telefon</span></label>
-              <label><input type="radio" name="qr-tur" value="text" data-qr-type><span>Metin</span></label>
-            </div>
-            <div data-qr-f="url"><label class="fld"><span>Bağlantı</span><input type="url" maxlength="400" placeholder="https://www.isletmeniz.com/menu" data-qr="url"></label></div>
-            <div data-qr-f="wifi" hidden>
-              <label class="fld"><span>Ağ adı (SSID)</span><input type="text" maxlength="64" placeholder="Kafe_Misafir" data-qr="ssid"></label>
-              <label class="fld"><span>Şifre</span><input type="text" maxlength="64" autocomplete="off" data-qr="wpass"></label>
-              <label class="fld"><span>Güvenlik</span><select data-qr="wsec"><option value="WPA">WPA / WPA2 / WPA3</option><option value="WEP">WEP</option><option value="nopass">Şifresiz</option></select></label>
-            </div>
-            <div data-qr-f="tel" hidden><label class="fld"><span>Telefon numarası</span><input type="tel" maxlength="20" placeholder="+90 5xx xxx xx xx" data-qr="tel"></label></div>
-            <div data-qr-f="text" hidden><label class="fld"><span>Metin</span><textarea rows="3" maxlength="600" data-qr="text"></textarea></label></div>
-          </div>
-          <div class="duo__card qr">
-            <div class="qr__box"><canvas width="240" height="240" data-qr-canvas role="img" aria-label="QR kod önizlemesi"></canvas><p class="qr__empty" data-qr-empty>Bilgileri girdiğinizde QR kodunuz burada görünecek.</p></div>
-            <a class="btn btn--primary" href="#" download="qr-kod.png" data-qr-dl aria-disabled="true"><i class="fa-solid fa-download" aria-hidden="true"></i>PNG olarak indir</a>
-            <small class="calc__small">Yazdırmadan önce telefonunuzun kamerasıyla bir kez okutarak deneyin.</small>
-          </div>
-        </div>
-      </div>
-      <div class="tools__panel" id="tool-kdv" role="tabpanel" aria-labelledby="tt-kdv" data-tool-panel="kdv" hidden>
-        <div class="duo">
-          <div class="duo__card">
-            <p class="calc__lead">Fiyat verirken veya fatura kontrol ederken KDV'yi hızlıca hesaplayın.</p>
-            <label class="fld"><span>Tutar (₺)</span><input type="text" inputmode="decimal" value="1.000" data-kdv="tutar"></label>
-            <div class="seg" role="radiogroup" aria-label="Tutar türü">
-              <label><input type="radio" name="kdv-yon" value="haric" checked data-kdv-yon><span>KDV hariç</span></label>
-              <label><input type="radio" name="kdv-yon" value="dahil" data-kdv-yon><span>KDV dahil</span></label>
-            </div>
-            <div class="seg" role="radiogroup" aria-label="KDV oranı">
-              <label><input type="radio" name="kdv-oran" value="1" data-kdv-oran><span>%1</span></label>
-              <label><input type="radio" name="kdv-oran" value="10" data-kdv-oran><span>%10</span></label>
-              <label><input type="radio" name="kdv-oran" value="20" checked data-kdv-oran><span>%20</span></label>
-            </div>
-          </div>
-          <div class="duo__card" aria-live="polite">
-            <ul class="calc__list kdv">
-              <li><span>KDV hariç tutar</span><b data-kdv-r="net">₺0</b></li>
-              <li><span>KDV tutarı</span><b data-kdv-r="kdv">₺0</b></li>
-              <li><span>KDV dahil toplam</span><b data-kdv-r="brut">₺0</b></li>
-            </ul>
-            <button type="button" class="btn btn--ghost btn--sm" data-kdv-copy><i class="fa-regular fa-copy" aria-hidden="true"></i>Sonucu kopyala</button>
-            <small class="calc__small">Bilgilendirme amaçlıdır. Ürün veya hizmetinize uygulanacak oranı mali müşavirinize danışın.</small>
-          </div>
-        </div>
-      </div>
-      <div class="tools__panel" id="tool-serp" role="tabpanel" aria-labelledby="tt-serp" data-tool-panel="serp" hidden>
-        <div class="duo">
-          <div class="duo__card">
-            <p class="calc__lead">Sitenizin Google sonuçlarında nasıl görüneceğini önizleyin; başlık ve açıklamanın kesilip kesilmediğini görün.</p>
-            <label class="fld"><span>Sayfa başlığı <em data-serp-c="title"></em></span><input type="text" maxlength="120" value="Kadıköy Kuaför | Online Randevu, Saç Kesimi ve Bakım" data-serp="title"></label>
-            <label class="fld"><span>Adres</span><input type="text" maxlength="120" value="www.isletmeniz.com/randevu" data-serp="url"></label>
-            <label class="fld"><span>Açıklama <em data-serp-c="desc"></em></span><textarea rows="3" maxlength="320" data-serp="desc">Kadıköy'de 7 gün açık kuaför. Online randevu alın, sıra beklemeyin. Saç kesimi, boya ve bakım hizmetlerimizi inceleyin.</textarea></label>
-          </div>
-          <div class="duo__card">
-            <div class="serp" aria-live="polite">
-              <div class="serp__site"><span class="serp__fav" data-serp-fav>İ</span><span><b data-serp-o="name">isletmeniz.com</b><small data-serp-o="url">https://www.isletmeniz.com › randevu</small></span></div>
-              <p class="serp__t" data-serp-o="title"></p>
-              <p class="serp__d" data-serp-o="desc"></p>
-            </div>
-            <ul class="pw__tips" data-serp-tips></ul>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
+<section aria-labelledby="araclar-baslik" class="section" id="araclar">
+<div class="wrap">
+<div class="section__head">
+<h2 id="araclar-baslik">İki dakikada ihtiyacınızı netleştirin</h2>
+<p>Herkesin kullanabileceği küçük, ücretsiz araçlar. Her şey tarayıcınızda çalışır, hiçbir bilgi kaydedilmez.</p>
+</div>
+<div class="tools" data-tools="">
+<div aria-label="Araçlar" class="tools__tabs" role="tablist">
+<button aria-controls="tool-hesap" data-tool="hesap" id="tt-hesap" role="tab" type="button"><i aria-hidden="true" class="fa-solid fa-stopwatch"></i>Zaman kaybı</button>
+<button aria-controls="tool-quiz" data-tool="quiz" id="tt-quiz" role="tab" type="button"><i aria-hidden="true" class="fa-solid fa-compass"></i>Hangi yazılım?</button>
+<button aria-controls="tool-ozet" data-tool="ozet" id="tt-ozet" role="tab" type="button"><i aria-hidden="true" class="fa-regular fa-file-lines"></i>Proje özeti</button>
+<button aria-controls="tool-saglik" data-tool="saglik" id="tt-saglik" role="tab" type="button"><i aria-hidden="true" class="fa-solid fa-heart-pulse"></i>Site sağlık testi</button>
+<button aria-controls="tool-qr" data-tool="qr" id="tt-qr" role="tab" type="button"><i aria-hidden="true" class="fa-solid fa-qrcode"></i>QR kod</button>
+<button aria-controls="tool-kdv" data-tool="kdv" id="tt-kdv" role="tab" type="button"><i aria-hidden="true" class="fa-solid fa-percent"></i>KDV hesapla</button>
+<button aria-controls="tool-sifre" data-tool="sifre" id="tt-sifre" role="tab" type="button"><i aria-hidden="true" class="fa-solid fa-key"></i>Şifre</button>
+<button aria-controls="tool-serp" data-tool="serp" id="tt-serp" role="tab" type="button"><i aria-hidden="true" class="fa-brands fa-google"></i>Google görünümü</button>
+</div>
+<div aria-labelledby="tt-hesap" class="tools__panel" data-tool-panel="hesap" id="tool-hesap" role="tabpanel">
+<div class="calc">
+<div class="calc__in">
+<p class="calc__lead">Elle yapılan, tekrar eden bir işi düşünün: Excel'e veri girmek, rapor hazırlamak, bilgileri bir yerden diğerine taşımak.</p>
+<label class="rng"><span>Bu işi kaç kişi yapıyor?</span><output data-o="kisi">2 kişi</output><input data-c="kisi" max="20" min="1" step="1" type="range" value="2"/></label>
+<label class="rng"><span>Kişi başı günde kaç dakika sürüyor?</span><output data-o="dk">45 dk</output><input data-c="dk" max="240" min="5" step="5" type="range" value="45"/></label>
+<label class="rng"><span>Haftada kaç gün yapılıyor?</span><output data-o="gun">5 gün</output><input data-c="gun" max="7" min="1" step="1" type="range" value="5"/></label>
+<label class="rng"><span>Bir çalışma saatinin yaklaşık maliyeti</span><output data-o="ucret">₺400</output><input data-c="ucret" max="2000" min="100" step="50" type="range" value="400"/></label>
+</div>
+<div aria-live="polite" class="calc__out">
+<p class="calc__big"><b data-r="yil">0</b><span>saat / yıl</span></p>
+<ul class="calc__list"><li><span>Haftalık</span><b><span data-r="hafta">0</span> saat</b></li><li><span>İş günü karşılığı</span><b><span data-r="gun">0</span> gün</b></li><li><span>Yıllık tahmini maliyet</span><b data-r="tl">₺0</b></li></ul>
+<p class="calc__note">Bu sürenin yarısını otomatikleştirmek bile yılda <b><span data-r="yarim">0</span> saat</b> kazandırır.</p>
+<button class="btn btn--primary" data-calc-send="" type="button">Sonucu teklif formuna ekle</button>
+<small class="calc__small">48 çalışma haftası ve 8 saatlik iş günü varsayılmıştır; sonuçlar tahminidir.</small>
+</div>
+</div>
+</div>
+<div aria-labelledby="tt-quiz" class="tools__panel" data-tool-panel="quiz" hidden="" id="tool-quiz" role="tabpanel"></div>
+<div aria-labelledby="tt-saglik" class="tools__panel" data-tool-panel="saglik" hidden="" id="tool-saglik" role="tabpanel"></div>
+<div aria-labelledby="tt-ozet" class="tools__panel" data-tool-panel="ozet" hidden="" id="tool-ozet" role="tabpanel">
+<div class="brief">
+<div class="brief__in">
+<p class="calc__lead">Aklınızdaki fikri yazılımcıya nasıl anlatacağınızı bilmiyor musunuz? Birkaç soruyu cevaplayın, düzenli bir proje özeti hazırlansın.</p>
+<label class="fld"><span>İşletmeniz ne iş yapıyor?</span><input data-b="isletme" maxlength="120" placeholder="Örnek: Kadıköy'de iki şubeli kuaför" type="text"/></label>
+<label class="fld"><span>Bugün en çok zaman alan veya aksayan iş ne?</span><input data-b="sorun" maxlength="200" placeholder="Örnek: Randevular telefonla alınıyor, karışıyor" type="text"/></label>
+<label class="fld"><span>Yazılımı kimler kullanacak?</span><select data-b="kim"><option>Müşterilerim</option><option>Çalışanlarım</option><option>Hem müşterilerim hem çalışanlarım</option><option>Sadece ben</option></select></label>
+<label class="fld"><span>Ne zaman kullanmaya başlamak istersiniz?</span><select data-b="zaman"><option>Acelem yok, doğru olsun</option><option>1-2 ay içinde</option><option>3-6 ay içinde</option><option>Henüz bilmiyorum</option></select></label>
+</div>
+<div class="brief__out">
+<p class="brief__k">Proje özetiniz</p>
+<p aria-live="polite" class="brief__text" data-b-out="">Soruları doldurdukça özetiniz burada oluşacak.</p>
+<button class="btn btn--primary" data-b-send="" type="button">Özeti teklif formuna ekle</button>
+</div>
+</div>
+</div>
+<div aria-labelledby="tt-sifre" class="tools__panel" data-tool-panel="sifre" hidden="" id="tool-sifre" role="tabpanel">
+<div class="duo">
+<div class="duo__card">
+<p class="duo__k"><i aria-hidden="true" class="fa-solid fa-wand-magic-sparkles"></i>Şifre oluştur</p>
+<div class="gen">
+<output aria-live="polite" class="gen__out" data-gen-out=""> </output>
+<button aria-label="Yeni şifre oluştur" class="gen__btn" data-gen-new="" title="Yeni şifre" type="button"><i aria-hidden="true" class="fa-solid fa-rotate"></i></button>
+<button aria-label="Şifreyi kopyala" class="gen__btn" data-gen-copy="" title="Kopyala" type="button"><i aria-hidden="true" class="fa-regular fa-copy"></i></button>
+</div>
+<label class="rng"><span>Uzunluk</span><output data-gen-len-o="">16 karakter</output><input data-gen-len="" max="40" min="8" step="1" type="range" value="16"/></label>
+<div class="chk">
+<label><input checked="" data-gen-opt="upper" type="checkbox"/> Büyük harf</label>
+<label><input checked="" data-gen-opt="digit" type="checkbox"/> Rakam</label>
+<label><input checked="" data-gen-opt="symbol" type="checkbox"/> Sembol</label>
+<label><input data-gen-opt="easy" type="checkbox"/> Karışan harfler olmasın</label>
+</div>
+<small class="calc__small">Şifre, tarayıcınızın güvenli rastgele sayı üreticisiyle bu sayfada oluşturulur; hiçbir yere gönderilmez.</small>
+</div>
+<div class="duo__card">
+<p class="duo__k"><i aria-hidden="true" class="fa-solid fa-shield-halved"></i>Şifre gücünü test et</p>
+<label class="fld"><span>Denemek istediğiniz şifre</span><input autocomplete="off" data-pw="" maxlength="128" spellcheck="false" type="password"/></label>
+<label class="pw__show"><input data-pw-show="" type="checkbox"/> Şifreyi göster</label>
+<div aria-hidden="true" class="pw__meter"><i data-pw-bar=""></i></div>
+<p aria-live="polite" class="pw__level" data-pw-level="">Bir şifre yazın</p>
+<ul class="pw__tips" data-pw-tips=""></ul>
+</div>
+</div>
+</div>
+<div aria-labelledby="tt-qr" class="tools__panel" data-tool-panel="qr" hidden="" id="tool-qr" role="tabpanel">
+<div class="duo">
+<div class="duo__card">
+<p class="calc__lead">Menünüz, web siteniz, Wi-Fi şifreniz veya Google yorum sayfanız için saniyeler içinde QR kod hazırlayın; masaya, kartvizite ya da vitrine koyun.</p>
+<div aria-label="QR kod türü" class="seg" role="radiogroup">
+<label><input checked="" data-qr-type="" name="qr-tur" type="radio" value="url"/><span>Bağlantı</span></label>
+<label><input data-qr-type="" name="qr-tur" type="radio" value="wifi"/><span>Wi-Fi</span></label>
+<label><input data-qr-type="" name="qr-tur" type="radio" value="tel"/><span>Telefon</span></label>
+<label><input data-qr-type="" name="qr-tur" type="radio" value="text"/><span>Metin</span></label>
+</div>
+<div data-qr-f="url"><label class="fld"><span>Bağlantı</span><input data-qr="url" maxlength="400" placeholder="https://www.isletmeniz.com/menu" type="url"/></label></div>
+<div data-qr-f="wifi" hidden="">
+<label class="fld"><span>Ağ adı (SSID)</span><input data-qr="ssid" maxlength="64" placeholder="Kafe_Misafir" type="text"/></label>
+<label class="fld"><span>Şifre</span><input autocomplete="off" data-qr="wpass" maxlength="64" type="text"/></label>
+<label class="fld"><span>Güvenlik</span><select data-qr="wsec"><option value="WPA">WPA / WPA2 / WPA3</option><option value="WEP">WEP</option><option value="nopass">Şifresiz</option></select></label>
+</div>
+<div data-qr-f="tel" hidden=""><label class="fld"><span>Telefon numarası</span><input data-qr="tel" maxlength="20" placeholder="+90 5xx xxx xx xx" type="tel"/></label></div>
+<div data-qr-f="text" hidden=""><label class="fld"><span>Metin</span><textarea data-qr="text" maxlength="600" rows="3"></textarea></label></div>
+</div>
+<div class="duo__card qr">
+<div class="qr__box"><canvas aria-label="QR kod önizlemesi" data-qr-canvas="" height="240" role="img" width="240"></canvas><p class="qr__empty" data-qr-empty="">Bilgileri girdiğinizde QR kodunuz burada görünecek.</p></div>
+<a aria-disabled="true" class="btn btn--primary" data-qr-dl="" download="qr-kod.png" href="#"><i aria-hidden="true" class="fa-solid fa-download"></i>PNG olarak indir</a>
+<small class="calc__small">Yazdırmadan önce telefonunuzun kamerasıyla bir kez okutarak deneyin.</small>
+</div>
+</div>
+</div>
+<div aria-labelledby="tt-kdv" class="tools__panel" data-tool-panel="kdv" hidden="" id="tool-kdv" role="tabpanel">
+<div class="duo">
+<div class="duo__card">
+<p class="calc__lead">Fiyat verirken veya fatura kontrol ederken KDV'yi hızlıca hesaplayın.</p>
+<label class="fld"><span>Tutar (₺)</span><input data-kdv="tutar" inputmode="decimal" type="text" value="1.000"/></label>
+<div aria-label="Tutar türü" class="seg" role="radiogroup">
+<label><input checked="" data-kdv-yon="" name="kdv-yon" type="radio" value="haric"/><span>KDV hariç</span></label>
+<label><input data-kdv-yon="" name="kdv-yon" type="radio" value="dahil"/><span>KDV dahil</span></label>
+</div>
+<div aria-label="KDV oranı" class="seg" role="radiogroup">
+<label><input data-kdv-oran="" name="kdv-oran" type="radio" value="1"/><span>%1</span></label>
+<label><input data-kdv-oran="" name="kdv-oran" type="radio" value="10"/><span>%10</span></label>
+<label><input checked="" data-kdv-oran="" name="kdv-oran" type="radio" value="20"/><span>%20</span></label>
+</div>
+</div>
+<div aria-live="polite" class="duo__card">
+<ul class="calc__list kdv">
+<li><span>KDV hariç tutar</span><b data-kdv-r="net">₺0</b></li>
+<li><span>KDV tutarı</span><b data-kdv-r="kdv">₺0</b></li>
+<li><span>KDV dahil toplam</span><b data-kdv-r="brut">₺0</b></li>
+</ul>
+<button class="btn btn--ghost btn--sm" data-kdv-copy="" type="button"><i aria-hidden="true" class="fa-regular fa-copy"></i>Sonucu kopyala</button>
+<small class="calc__small">Bilgilendirme amaçlıdır. Ürün veya hizmetinize uygulanacak oranı mali müşavirinize danışın.</small>
+</div>
+</div>
+</div>
+<div aria-labelledby="tt-serp" class="tools__panel" data-tool-panel="serp" hidden="" id="tool-serp" role="tabpanel">
+<div class="duo">
+<div class="duo__card">
+<p class="calc__lead">Sitenizin Google sonuçlarında nasıl görüneceğini önizleyin; başlık ve açıklamanın kesilip kesilmediğini görün.</p>
+<label class="fld"><span>Sayfa başlığı <em data-serp-c="title"></em></span><input data-serp="title" maxlength="120" type="text" value="Kadıköy Kuaför | Online Randevu, Saç Kesimi ve Bakım"/></label>
+<label class="fld"><span>Adres</span><input data-serp="url" maxlength="120" type="text" value="www.isletmeniz.com/randevu"/></label>
+<label class="fld"><span>Açıklama <em data-serp-c="desc"></em></span><textarea data-serp="desc" maxlength="320" rows="3">Kadıköy'de 7 gün açık kuaför. Online randevu alın, sıra beklemeyin. Saç kesimi, boya ve bakım hizmetlerimizi inceleyin.</textarea></label>
+</div>
+<div class="duo__card">
+<div aria-live="polite" class="serp">
+<div class="serp__site"><span class="serp__fav" data-serp-fav="">İ</span><span><b data-serp-o="name">isletmeniz.com</b><small data-serp-o="url">https://www.isletmeniz.com › randevu</small></span></div>
+<p class="serp__t" data-serp-o="title"></p>
+<p class="serp__d" data-serp-o="desc"></p>
+</div>
+<ul class="pw__tips" data-serp-tips=""></ul>
+</div>
+</div>
+</div>
+</div>
+</div>
 </section>
-
-<section class="section" id="surec" aria-labelledby="surec-baslik">
-  <div class="wrap">
-    <div class="section__head">
-      <h2 id="surec-baslik">Süreç nasıl ilerliyor?</h2>
-      <p>İlk görüşmeden teslim sonrası desteğe kadar her adım planlı ve şeffaf.</p>
-    </div>
-    <ol class="steps">
-      <li><span class="steps__n">1</span><h3>Ön görüşme</h3><p>İş akışınızı ve beklentilerinizi dinlerim.</p></li>
-      <li><span class="steps__n">2</span><h3>Kapsam ve teklif</h3><p>İşler, süre ve bütçe yazılı olarak netleşir.</p></li>
-      <li><span class="steps__n">3</span><h3>Geliştirme</h3><p>Çalışan ara sürümlerle birlikte ilerleriz.</p></li>
-      <li><span class="steps__n">4</span><h3>Teslim ve kurulum</h3><p>Kurulum yapılır, ekibiniz bilgilendirilir.</p></li>
-      <li><span class="steps__n">5</span><h3>Destek</h3><p>Sorunlar ve yeni ihtiyaçlar için yanınızdayım.</p></li>
-    </ol>
-  </div>
+<section aria-labelledby="surec-baslik" class="section" id="surec">
+<div class="wrap">
+<div class="section__head">
+<h2 id="surec-baslik">Süreç nasıl ilerliyor?</h2>
+<p>İlk görüşmeden teslim sonrası desteğe kadar her adım planlı ve şeffaf.</p>
+</div>
+<ol class="steps">
+<li><span class="steps__n">1</span><h3>Ön görüşme</h3><p>İş akışınızı ve beklentilerinizi dinlerim.</p></li>
+<li><span class="steps__n">2</span><h3>Kapsam ve teklif</h3><p>İşler, süre ve bütçe yazılı olarak netleşir.</p></li>
+<li><span class="steps__n">3</span><h3>Geliştirme</h3><p>Çalışan ara sürümlerle birlikte ilerleriz.</p></li>
+<li><span class="steps__n">4</span><h3>Teslim ve kurulum</h3><p>Kurulum yapılır, ekibiniz bilgilendirilir.</p></li>
+<li><span class="steps__n">5</span><h3>Destek</h3><p>Sorunlar ve yeni ihtiyaçlar için yanınızdayım.</p></li>
+</ol>
+</div>
 </section>
-
-<section class="section" id="hakkimda" aria-labelledby="hakkimda-baslik">
-  <div class="wrap about">
-    <div class="about__photo"><img decoding="async" src="assets/images/my-avatar.webp" alt="Furkan Kapukaya" width="212" height="205" loading="lazy"></div>
-    <div>
-      <h2 id="hakkimda-baslik">Furkan Kapukaya</h2>
-      <div class="about__text">
-        <p>2021’den bu yana profesyonel olarak yazılım geliştirmekteyim. E-ticaret ve kurumsal yazılım ekiplerinde C# ve .NET teknolojileriyle edindiğim deneyimi, bugün işletmelere özel yazılım çözümleri geliştirmek için kullanıyorum.</p>
-        <p>Her projede önce işletmenin gerçek iş akışı analiz edilir; ardından günlük kullanımı kolaylaştıran, sürdürülebilir ve güvenilir çözümler tasarlanır.</p>
-      </div>
-      <dl class="facts">
-        <div><dt>Deneyim</dt><dd>2021’den beri yazılım geliştirme</dd></div>
-        <div><dt>Ana teknolojiler</dt><dd>C#, .NET, ASP.NET Core, SQL Server</dd></div>
-        <div><dt>Eğitim</dt><dd>Bilgisayar Programcılığı, Yönetim Bilişim Sistemleri</dd></div>
-      </dl>
-      <a class="link-more" href="hakkimda.html">Detaylı özgeçmiş <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-    </div>
-  </div>
+<section aria-labelledby="hakkimda-baslik" class="section" id="hakkimda">
+<div class="wrap about">
+<div class="about__photo"><img alt="Furkan Kapukaya" decoding="async" height="205" loading="lazy" src="assets/images/my-avatar.webp" width="212"/></div>
+<div>
+<h2 id="hakkimda-baslik">Furkan Kapukaya</h2>
+<div class="about__text">
+<p>2021’den bu yana profesyonel olarak yazılım geliştirmekteyim. E-ticaret ve kurumsal yazılım ekiplerinde C# ve .NET teknolojileriyle edindiğim deneyimi, bugün işletmelere özel yazılım çözümleri geliştirmek için kullanıyorum.</p>
+<p>Her projede önce işletmenin gerçek iş akışı analiz edilir; ardından günlük kullanımı kolaylaştıran, sürdürülebilir ve güvenilir çözümler tasarlanır.</p>
+</div>
+<dl class="facts">
+<div><dt>Deneyim</dt><dd>2021’den beri yazılım geliştirme</dd></div>
+<div><dt>Ana teknolojiler</dt><dd>C#, .NET, ASP.NET Core, SQL Server</dd></div>
+<div><dt>Eğitim</dt><dd>Bilgisayar Programcılığı, Yönetim Bilişim Sistemleri</dd></div>
+</dl>
+<a class="link-more" href="hakkimda.html">Detaylı özgeçmiş <i aria-hidden="true" class="fa-solid fa-arrow-right"></i></a>
+</div>
+</div>
 </section>
-
-<section class="section" aria-labelledby="referans-baslik">
-  <div class="wrap">
-    <div class="section__head">
-      <h2 id="referans-baslik">Referanslar</h2>
-    </div>
-    <div class="quotes">
-<figure class="quote">
-  <blockquote><p>Etkileyici teknolojik bilgisine rağmen Furkan’ın en önemli özelliği, programlama becerilerinden ziyade esnek zekâsı, kişisel disiplini ve güvenilirliğidir.</p><p>Sorun çözen ve işleri yoluna koyan biridir.</p><p>Daha ilk görüşmeden itibaren, ona verdiğiniz işi sürekli kontrol etmenize gerek olmadığını fark ediyorsunuz.</p></blockquote>
-  <figcaption><img decoding="async" src="assets/images/testimonials/avatar-11.webp" alt="" width="44" height="44" loading="lazy"><span><b>Onur Dikyar</b><small>Kıdemli Uygulama Geliştirici, PXL Digital Solutions</small></span></figcaption>
-</figure>
-<figure class="quote">
-  <blockquote><p>Birlikte çalıştığımız dönemde Furkan ile çalışmak, özellikle iş disiplini, olayları yorumlama becerisi, problem çözme yeteneği ve pratik zekâsıyla büyük bir keyifti. Bu projede yollarımız ayrılmış olsa da gelecekte aynı ekipte olmak isteyeceğim ve her anlamda referans olabileceğim bir arkadaştır.</p></blockquote>
-  <figcaption><img decoding="async" src="assets/images/testimonials/avatar-6.webp" alt="" width="44" height="44" loading="lazy"><span><b>Erdal Parmaksız</b><small>Yazılım Müdürü, Ofmark</small></span></figcaption>
-</figure>
-<figure class="quote">
-  <blockquote><p>Furkan ile birlikte çalıştığımız dönemlerde görevleri hızlı ve kaliteli bir şekilde tamamlaması, analitik zekâsının ve yeteneğinin en büyük göstergesidir. Her zaman birlikte çalışmak isteyeceğim biri.</p></blockquote>
-  <figcaption><img decoding="async" src="assets/images/testimonials/avatar-9.webp" alt="" width="44" height="44" loading="lazy"><span><b>Tahir Uzelli</b><small>Mobil Geliştirici, PXL Digital Solutions</small></span></figcaption>
-</figure>
-    </div>
-    <p class="quotes-note">Tüm referanslar için <a href="hakkimda.html#referanslar">özgeçmiş sayfasını</a> inceleyebilirsiniz.</p>
-  </div>
+<section aria-labelledby="referans-baslik" class="section">
+<div class="wrap">
+<div class="section__head">
+<h2 id="referans-baslik">Referanslar</h2>
+</div>
+<div class="quotes"><div class="quote"><b>Onur Dikyar</b></div><div class="quote"><b>Erdal Parmaksız</b></div><div class="quote"><b>Tahir Uzelli</b></div></div>
+</div>
 </section>
-
-<section class="section" id="urunler" aria-labelledby="urunler-baslik">
-  <div class="wrap">
-    <div class="section__head">
-      <h2 id="urunler-baslik">Ürünler</h2>
-      <p>Müşteri projelerinin yanı sıra geliştirilen Chrome tarayıcı eklentileri.</p>
-    </div>
-    <ul class="products"><li class="product"><span class="product__icon"><i class="fa-solid fa-volume-high" aria-hidden="true"></i></span><div><h3>Volumora</h3><p>Tarayıcı sekmesindeki sesi yükselten, ekolayzır ve ses iyileştirme ayarları sunan eklenti.</p><a href="chromeExtensions/volumora.html">Gizlilik politikası</a><a class="product__store" href="https://chromewebstore.google.com/search/kapukaya.dev" target="_blank" rel="noopener">Mağazada gör</a></div></li><li class="product"><span class="product__icon"><i class="fa-solid fa-images" aria-hidden="true"></i></span><div><h3>Assetify</h3><p>Bir web sayfasındaki görselleri, videoları, renkleri ve yazı tiplerini bulup indirmeyi kolaylaştırır.</p><a href="chromeExtensions/assetify.html">Gizlilik politikası</a><a class="product__store" href="https://chromewebstore.google.com/search/kapukaya.dev" target="_blank" rel="noopener">Mağazada gör</a></div></li><li class="product"><span class="product__icon"><i class="fa-solid fa-copy" aria-hidden="true"></i></span><div><h3>Copy Unlocker</h3><p>Metin seçimi, kopyalama ve sağ tıklamanın engellendiği sayfalarda bu işlevleri yeniden açar.</p><a href="chromeExtensions/copy-unlocker.html">Gizlilik politikası</a><a class="product__store" href="https://chromewebstore.google.com/search/kapukaya.dev" target="_blank" rel="noopener">Mağazada gör</a></div></li><li class="product"><span class="product__icon"><i class="fa-solid fa-hashtag" aria-hidden="true"></i></span><div><h3>FK Social Hub</h3><p>X, Instagram, TikTok ve YouTube için analiz, trend keşfi ve yapay zekâ destekli içerik araçları.</p><a href="chromeExtensions/fk-social-hub.html">Gizlilik politikası</a><a class="product__store" href="https://chromewebstore.google.com/search/kapukaya.dev" target="_blank" rel="noopener">Mağazada gör</a></div></li></ul>
-    <div class="section__foot"><a class="btn btn--ghost" href="https://chromewebstore.google.com/search/kapukaya.dev" target="_blank" rel="noopener"><i class="fa-brands fa-chrome" aria-hidden="true"></i>Tüm eklentileri Chrome Web Store’da görün</a></div>
-  </div>
+<section aria-labelledby="urunler-baslik" class="section" id="urunler">
+<div class="wrap">
+<div class="section__head">
+<h2 id="urunler-baslik">Ürünler</h2>
+<p>Müşteri projelerinin yanı sıra geliştirilen Chrome tarayıcı eklentileri.</p>
+</div>
+<ul class="products"><li class="product"><span class="product__icon"><i aria-hidden="true" class="fa-solid fa-volume-high"></i></span><div><h3>Volumora</h3><p>Tarayıcı sekmesindeki sesi yükselten, ekolayzır ve ses iyileştirme ayarları sunan eklenti.</p><a href="chromeExtensions/volumora.html">Gizlilik politikası</a><a class="product__store" href="https://chromewebstore.google.com/search/kapukaya.dev" rel="noopener" target="_blank">Mağazada gör</a></div></li><li class="product"><span class="product__icon"><i aria-hidden="true" class="fa-solid fa-images"></i></span><div><h3>Assetify</h3><p>Bir web sayfasındaki görselleri, videoları, renkleri ve yazı tiplerini bulup indirmeyi kolaylaştırır.</p><a href="chromeExtensions/assetify.html">Gizlilik politikası</a><a class="product__store" href="https://chromewebstore.google.com/search/kapukaya.dev" rel="noopener" target="_blank">Mağazada gör</a></div></li><li class="product"><span class="product__icon"><i aria-hidden="true" class="fa-solid fa-copy"></i></span><div><h3>Copy Unlocker</h3><p>Metin seçimi, kopyalama ve sağ tıklamanın engellendiği sayfalarda bu işlevleri yeniden açar.</p><a href="chromeExtensions/copy-unlocker.html">Gizlilik politikası</a><a class="product__store" href="https://chromewebstore.google.com/search/kapukaya.dev" rel="noopener" target="_blank">Mağazada gör</a></div></li><li class="product"><span class="product__icon"><i aria-hidden="true" class="fa-solid fa-hashtag"></i></span><div><h3>FK Social Hub</h3><p>X, Instagram, TikTok ve YouTube için analiz, trend keşfi ve yapay zekâ destekli içerik araçları.</p><a href="chromeExtensions/fk-social-hub.html">Gizlilik politikası</a><a class="product__store" href="https://chromewebstore.google.com/search/kapukaya.dev" rel="noopener" target="_blank">Mağazada gör</a></div></li></ul>
+<div class="section__foot"><a class="btn btn--ghost" href="https://chromewebstore.google.com/search/kapukaya.dev" rel="noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-chrome"></i>Tüm eklentileri Chrome Web Store’da görün</a></div>
+</div>
 </section>
-
-<section class="section" aria-labelledby="blog-baslik">
-  <div class="wrap">
-    <div class="section__head">
-      <h2 id="blog-baslik">Blog</h2>
-      <p>Yazılım projeleri, otomasyon ve web teknolojileri üzerine yazılar.</p>
-    </div>
-    <ul class="posts"><li class="post"><a href="blog/web-sitesi-yaptirma-maliyeti.html"><span class="post__cover"><img src="assets/images/blog/thumb/web-sitesi-yaptirma-maliyeti.webp" alt="" width="600" height="315" loading="lazy" decoding="async"></span><span class="post__meta"><span>Web Tasarım ve Geliştirme</span><span>3 dk</span></span><h3>Web Sitesi Yaptırmak Ne Kadar Tutar? 2026 Maliyet Rehberi</h3><p>Web sitesi fiyatlarını belirleyen tasarım, sayfa sayısı, altyapı, içerik, hosting ve bakım kalemlerini 2026 koşullarıyla açıklayan rehber.</p><span class="post__more">Yazıyı oku</span></a></li><li class="post"><a href="blog/seo-nedir-rehber.html"><span class="post__cover"><img src="assets/images/blog/thumb/seo-nedir-rehber.webp" alt="" width="600" height="315" loading="lazy" decoding="async"></span><span class="post__meta"><span>SEO ve Dijital Pazarlama</span><span>3 dk</span></span><h3>SEO Nedir? 2026&#x27;da Arama Motoru Optimizasyonu Rehberi</h3><p>SEO&#x27;nun ne olduğu, teknik SEO, içerik ve otorite ayakları, yapay zekâ destekli arama sonuçlarının etkisi ve işletmeler için uygulanabilir ilk adımlar.</p><span class="post__more">Yazıyı oku</span></a></li><li class="post"><a href="blog/stok-takip-programi-secimi.html"><span class="post__cover"><img src="assets/images/blog/thumb/stok-takip-programi-secimi.webp" alt="" width="600" height="315" loading="lazy" decoding="async"></span><span class="post__meta"><span>İşletme Yazılımları</span><span>3 dk</span></span><h3>Stok Takip Programı Nasıl Seçilir? İşletmeler İçin Rehber</h3><p>Stok takip programında olması gereken özellikler, barkod ve çoklu depo desteği, raporlama, hazır ve özel yazılım karşılaştırması ile seçim kriterleri.</p><span class="post__more">Yazıyı oku</span></a></li></ul>
-    <div class="section__foot"><a class="link-more" href="blog/">Tüm yazılar <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
-  </div>
+<section aria-labelledby="blog-baslik" class="section">
+<div class="wrap">
+<div class="section__head">
+<h2 id="blog-baslik">Blog</h2>
+<p>Yazılım projeleri, otomasyon ve web teknolojileri üzerine yazılar.</p>
+</div>
+<ul class="posts"><li class="post" data-cat="ai" data-search="yapay zeka ile video yapimi bastan sona is akisi metin referans kare veya cekimden kisa klipler uretip kurgu ses ve altyaziyla birlestirmek ai video uretiminin temelidir 15 saniyelik bir urun anlatimi icin uc adet bes saniyelik plan tasarlayin giris kullanim ve kapanis her planin gorselini ayri olusturup ayni isik ve renk tarifini kullanin yapay zeka" data-topic="video"><a href="blog/yapay-zeka-ile-video-yapimi-bastan-sona-is-akisi.html"><span class="post__cover post__cover--ai"><img alt="" decoding="async" height="315" loading="lazy" src="assets/images/blog/thumb/yapay-zeka-ile-video-yapimi-bastan-sona-is-akisi.webp" width="600"/></span><span class="post__meta"><span>Yapay Zekâ</span><span>2 dk</span></span><h3>Yapay zekâ ile video yapımı: baştan sona iş akışı</h3><p>Metin, referans kare veya çekimden kısa klipler üretip kurgu, ses ve altyazıyla birleştirmek AI video üretiminin temelidir.</p><span class="post__more">Yazıyı oku</span></a></li><li class="post" data-cat="ai" data-search="yapay zeka ile gorsel yapimi baslangic rehberi uretken gorsel araclari yazili tarif veya referanslardan yeni pikseller uretir dogru sonuc icin amac ve kompozisyon onceden belirlenmelidir once gorselin nerede kullanilacagini secin ornegin blog kapak gorseli icin konu ana nesne 16 9 kadraj ve baslik icin bos alan tarif edin iki varyanti karsilastirin yapay zeka" data-topic="image"><a href="blog/yapay-zeka-ile-gorsel-yapimi-baslangic-rehberi.html"><span class="post__cover post__cover--ai"><img alt="" decoding="async" height="315" loading="lazy" src="assets/images/blog/thumb/yapay-zeka-ile-gorsel-yapimi-baslangic-rehberi.webp" width="600"/></span><span class="post__meta"><span>Yapay Zekâ</span><span>2 dk</span></span><h3>Yapay zekâ ile görsel yapımı: başlangıç rehberi</h3><p>Üretken görsel araçları yazılı tarif veya referanslardan yeni pikseller üretir; doğru sonuç için amaç ve kompozisyon önceden belirlenmelidir.</p><span class="post__more">Yazıyı oku</span></a></li><li class="post" data-cat="seo" data-search="video sayfalarinda videoobject yapilandirilmis veri videoobject sayfada gercekten oynatilabilen video hakkinda makinece okunabilir bilgi sunar ozgun video sayfasinda ad aciklama kucuk resim yuklenme tarihi ve mevcut video url sini gorunur icerikle eslestirin zengin sonuc testini calistirin seo ve dijital pazarlama" data-topic="seo"><a href="blog/video-sayfalarinda-videoobject-yapilandirilmis-veri.html"><span class="post__cover post__cover--seo"><img alt="" decoding="async" height="315" loading="lazy" src="assets/images/blog/thumb/video-sayfalarinda-videoobject-yapilandirilmis-veri.webp" width="600"/></span><span class="post__meta"><span>SEO ve Dijital Pazarlama</span><span>2 dk</span></span><h3>Video sayfalarında VideoObject yapılandırılmış veri</h3><p>VideoObject, sayfada gerçekten oynatılabilen video hakkında makinece okunabilir bilgi sunar.</p><span class="post__more">Yazıyı oku</span></a></li></ul>
+<div class="section__foot"><a class="link-more" href="blog/">Tüm yazılar <i aria-hidden="true" class="fa-solid fa-arrow-right"></i></a></div>
+</div>
 </section>
-
-<section class="section" id="sss" aria-labelledby="sss-baslik">
-  <div class="wrap faq-wrap">
-    <div class="section__head">
-      <h2 id="sss-baslik">Sık sorulan sorular</h2>
-      <p>Proje süreci ve hizmetler hakkında en çok merak edilen konular.</p>
-    </div>
-    <div class="faq"><details class="faq__item"><summary>Hangi tür yazılım projeleri geliştiriliyor?</summary><p>Windows masaüstü uygulamaları, kurumsal web siteleri, web tabanlı yönetim panelleri, C# konsol uygulamaları, API ve sistem entegrasyonları ile Chrome tarayıcı eklentileri geliştirilmektedir.</p></details><details class="faq__item"><summary>Hangi teknolojiler kullanılıyor?</summary><p>Ağırlıklı olarak C#, .NET, ASP.NET Core, Entity Framework ve SQL Server; web tarafında HTML, CSS, JavaScript ve Bootstrap kullanılır. Teknoloji seçimi projenin ihtiyacına göre yapılır.</p></details><details class="faq__item"><summary>Proje süreci nasıl başlıyor?</summary><p>İletişim formu veya e-posta ile talebinizi iletmenizin ardından bir ön görüşme planlanır. İhtiyaçlar netleştikten sonra kapsam, süre ve bütçe yazılı olarak paylaşılır.</p></details><details class="faq__item"><summary>Fiyatlandırma nasıl belirleniyor?</summary><p>Her proje kapsamına, süresine ve teknik gereksinimlerine göre ayrı değerlendirilir. Ön görüşmenin ardından projeye özel bir teklif hazırlanır.</p></details><details class="faq__item"><summary>Uzaktan çalışma mümkün mü?</summary><p>Evet. İstanbul merkezli olarak Türkiye genelindeki işletmelere uzaktan hizmet verilmektedir. Gerekli durumlarda yüz yüze görüşme de planlanabilir.</p></details><details class="faq__item"><summary>Teslim sonrasında destek sağlanıyor mu?</summary><p>Evet. Teslim sonrasında oluşabilecek sorunlar ve yeni ihtiyaçlar için teknik destek sağlanır; destek kapsamı projeye göre belirlenir.</p></details></div>
-  </div>
+<section aria-labelledby="sss-baslik" class="section" id="sss">
+<div class="wrap faq-wrap">
+<div class="section__head">
+<h2 id="sss-baslik">Sık sorulan sorular</h2>
+<p>Proje süreci ve hizmetler hakkında en çok merak edilen konular.</p>
+</div>
+<div class="faq"><details class="faq__item"><summary>Hangi tür yazılım projeleri geliştiriliyor?</summary><p>Windows masaüstü uygulamaları, kurumsal web siteleri, web tabanlı yönetim panelleri, C# konsol uygulamaları, API ve sistem entegrasyonları ile Chrome tarayıcı eklentileri geliştirilmektedir.</p></details><details class="faq__item"><summary>Hangi teknolojiler kullanılıyor?</summary><p>Ağırlıklı olarak C#, .NET, ASP.NET Core, Entity Framework ve SQL Server; web tarafında HTML, CSS, JavaScript ve Bootstrap kullanılır. Teknoloji seçimi projenin ihtiyacına göre yapılır.</p></details><details class="faq__item"><summary>Proje süreci nasıl başlıyor?</summary><p>İletişim formu veya e-posta ile talebinizi iletmenizin ardından bir ön görüşme planlanır. İhtiyaçlar netleştikten sonra kapsam, süre ve bütçe yazılı olarak paylaşılır.</p></details><details class="faq__item"><summary>Fiyatlandırma nasıl belirleniyor?</summary><p>Her proje kapsamına, süresine ve teknik gereksinimlerine göre ayrı değerlendirilir. Ön görüşmenin ardından projeye özel bir teklif hazırlanır.</p></details><details class="faq__item"><summary>Uzaktan çalışma mümkün mü?</summary><p>Evet. İstanbul merkezli olarak Türkiye genelindeki işletmelere uzaktan hizmet verilmektedir. Gerekli durumlarda yüz yüze görüşme de planlanabilir.</p></details><details class="faq__item"><summary>Teslim sonrasında destek sağlanıyor mu?</summary><p>Evet. Teslim sonrasında oluşabilecek sorunlar ve yeni ihtiyaçlar için teknik destek sağlanır; destek kapsamı projeye göre belirlenir.</p></details></div>
+</div>
 </section>
-
-<section class="section" id="iletisim" aria-labelledby="iletisim-baslik">
-  <div class="wrap contact">
-    <div>
-      <h2 id="iletisim-baslik">Projenizi değerlendirelim</h2>
-      <p class="contact__lead">Projeniz için kısa bir bilgi yeterli; en kısa sürede dönüş yapılır. İstek, öneri veya şikâyetlerinizi de aynı formdan iletebilirsiniz.</p>
-      <ul class="contact__direct">
-        <li><i class="fa-regular fa-envelope" aria-hidden="true"></i><div><small>E-posta</small><a href="mailto:info@kapukaya.dev">info@kapukaya.dev</a></div></li>
-        <li><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i><div><small>LinkedIn</small><a href="https://www.linkedin.com/in/furkankapukayaa" target="_blank" rel="noopener">furkankapukayaa</a></div></li>
-        <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><div><small>Konum</small><span>İstanbul, Türkiye</span></div></li>
-      </ul>
-      <div class="map" data-map>
-        <div class="map__frame" data-map-frame>
-          <div class="map__facade" aria-hidden="true"><span class="map__pin"><i class="fa-solid fa-location-dot"></i></span></div>
-          <button type="button" class="map__load" data-map-load><i class="fa-regular fa-map" aria-hidden="true"></i>Haritayı göster</button>
-        </div>
-        <div class="map__foot">
-          <div><b>Kapukaya Development</b><small>Harita Google tarafından sunulur; göstermeyi seçtiğinizde Google'a bağlanılır.</small></div>
-          <div class="map__acts">
-            <a class="btn btn--ghost btn--sm" href="https://www.google.com/maps?cid=7583639617814207635" target="_blank" rel="noopener">Haritada aç</a>
-            <a class="btn btn--primary btn--sm" href="https://search.google.com/local/writereview?placeid=ChIJueY41m-xyhQRkxxldA2APmk" target="_blank" rel="noopener"><i class="fa-solid fa-star" aria-hidden="true"></i>Bizi Google'da değerlendirin</a>
-          </div>
-        </div>
-      </div>
-    </div>
-    <form class="form" data-contact-form action="https://api.web3forms.com/submit" method="POST">
-      <input type="hidden" name="access_key" value="5535e7fc-f653-4f5a-b99e-7c89a411d933">
-      <input type="hidden" name="subject" value="kapukaya.dev: yeni proje talebi" data-subject>
-      <input type="hidden" name="from_name" value="kapukaya.dev iletişim formu">
-      <input type="hidden" name="redirect" value="https://kapukaya.dev/thank-you.html">
-      <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <ol class="fsteps" data-fsteps aria-hidden="true"><li class="is-on"><span>1</span>Konu</li><li><span>2</span>Detaylar</li><li><span>3</span>İletişim</li></ol>
-      <div class="fstep" data-fstep="1">
-        <fieldset class="tiles"><legend>Ne hakkında yazıyorsunuz?</legend><div class="tiles__grid"><label class="tile"><input type="radio" name="project_type" value="Masaüstü uygulaması" required><span class="tile__box"><i class="fa-solid fa-display" aria-hidden="true"></i>Masaüstü uygulaması</span></label><label class="tile"><input type="radio" name="project_type" value="Web sitesi"><span class="tile__box"><i class="fa-solid fa-globe" aria-hidden="true"></i>Web sitesi</span></label><label class="tile"><input type="radio" name="project_type" value="Web paneli"><span class="tile__box"><i class="fa-solid fa-table-columns" aria-hidden="true"></i>Web paneli</span></label><label class="tile"><input type="radio" name="project_type" value="API ve entegrasyon"><span class="tile__box"><i class="fa-solid fa-plug" aria-hidden="true"></i>API ve entegrasyon</span></label><label class="tile"><input type="radio" name="project_type" value="Otomasyon"><span class="tile__box"><i class="fa-solid fa-gears" aria-hidden="true"></i>Otomasyon</span></label><label class="tile"><input type="radio" name="project_type" value="Tarayıcı eklentisi"><span class="tile__box"><i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i>Tarayıcı eklentisi</span></label><label class="tile"><input type="radio" name="project_type" value="Diğer proje"><span class="tile__box"><i class="fa-solid fa-ellipsis" aria-hidden="true"></i>Diğer proje</span></label><label class="tile tile--alt"><input type="radio" name="project_type" value="İstek, öneri veya şikâyet" data-feedback><span class="tile__box"><i class="fa-regular fa-comment-dots" aria-hidden="true"></i>İstek, öneri, şikâyet</span></label></div></fieldset>
-      </div>
-      <div class="fstep" data-fstep="2">
-        <div class="form__grid">
-          <div class="field field--full" data-only="proje"><label for="f-butce">Tahmini bütçe <em>(isteğe bağlı)</em></label><select id="f-butce" name="budget"><option value="Belirtilmedi" selected>Belirtmek istemiyorum</option><option>Henüz bilmiyorum, birlikte netleştirelim</option><option>50.000 ₺ altı</option><option>50.000 ₺ ile 150.000 ₺ arası</option><option>150.000 ₺ üzeri</option></select></div>
-          <div class="field field--full" data-only="talep" hidden><label for="f-baslik">Başlık</label><input id="f-baslik" name="title" type="text" maxlength="120" placeholder="Kısaca konu" disabled></div>
-          <div class="field field--full"><label for="f-mesaj" data-msg-label>Mesajınız</label><textarea id="f-mesaj" name="message" required minlength="10" maxlength="4000" placeholder="İşletmeniz, mevcut durum ve ihtiyacınız hakkında kısa bir bilgi." data-msg></textarea></div>
-        </div>
-      </div>
-      <div class="fstep" data-fstep="3">
-        <div class="form__grid">
-          <div class="field"><label for="f-ad">Ad soyad <em data-opt hidden>(isteğe bağlı)</em></label><input id="f-ad" name="name" type="text" autocomplete="name" required minlength="2" maxlength="100"></div>
-          <div class="field"><label for="f-mail">E-posta <em data-opt hidden>(yanıt almak için)</em></label><input id="f-mail" name="email" type="email" autocomplete="email" required maxlength="254"></div>
-          <div class="field" data-only="proje"><label for="f-tel">Telefon <em>(isteğe bağlı)</em></label><input id="f-tel" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" pattern="[0-9+\s\-\(\)]{7,20}" title="Yalnızca rakam, boşluk, +, - ve parantez kullanın."></div>
-          <div class="field" data-only="proje"><label for="f-firma">Firma <em>(isteğe bağlı)</em></label><input id="f-firma" name="company" type="text" autocomplete="organization" maxlength="120"></div>
-        </div>
-        <fieldset class="consents">
-          <legend>Kişisel verileriniz</legend>
-          <label class="check"><input type="checkbox" name="kvkk_aydinlatma" value="Okudum ve anladım" required data-consent-box="aydinlatma"><span class="check__box" aria-hidden="true"></span><span class="check__text"><button type="button" class="check__link" data-legal-open="aydinlatma">KVKK Aydınlatma Metni</button>’ni okudum.</span></label>
-          <label class="check"><input type="checkbox" name="acik_riza" value="Açık rıza verildi" required data-consent-box="riza"><span class="check__box" aria-hidden="true"></span><span class="check__text">Form bilgilerimin yanıt verilebilmesi için yurt dışındaki form ve e-posta sunucularına aktarılmasına <button type="button" class="check__link" data-legal-open="riza">açık rıza</button> veriyorum.</span></label>
-        </fieldset>
-      </div>
-      <input type="hidden" name="consent_log" value="">
-      <input type="hidden" name="form_started" value="">
-      <div class="form__foot">
-        <p class="form__privacy">Onay vermek istemezseniz <a href="mailto:info@kapukaya.dev">info@kapukaya.dev</a> adresine doğrudan yazabilirsiniz.</p>
-        <span class="fnav"><button class="btn btn--ghost" type="button" data-fprev hidden>Geri</button><button class="btn btn--primary" type="button" data-fnext hidden>İleri</button><button class="btn btn--primary" type="submit" data-fsubmit>Gönder</button></span>
-      </div>
-      <div class="form__status" role="status" aria-live="polite"></div>
-    </form>
-  </div>
+<section aria-labelledby="iletisim-baslik" class="section" id="iletisim">
+<div class="wrap contact">
+<div>
+<h2 id="iletisim-baslik">Projenizi değerlendirelim</h2>
+<p class="contact__lead">Projeniz için kısa bir bilgi yeterli; en kısa sürede dönüş yapılır. İstek, öneri veya şikâyetlerinizi de aynı formdan iletebilirsiniz.</p>
+<ul class="contact__direct">
+<li><i aria-hidden="true" class="fa-regular fa-envelope"></i><div><small>E-posta</small><a href="mailto:info@kapukaya.dev">info@kapukaya.dev</a></div></li>
+<li><i aria-hidden="true" class="fa-brands fa-linkedin-in"></i><div><small>LinkedIn</small><a href="https://www.linkedin.com/in/furkankapukayaa" rel="noopener" target="_blank">furkankapukayaa</a></div></li>
+<li><i aria-hidden="true" class="fa-solid fa-location-dot"></i><div><small>Konum</small><span>İstanbul, Türkiye</span></div></li>
+</ul>
+<div class="map">
+<div class="map__foot">
+<div><b>Kapukaya Development</b><small>Dış bağlantı: Harita Google tarafından sunulur; yalnızca bağlantıyı açarsanız Google sitesine geçersiniz.</small></div>
+<div class="map__acts">
+<a class="btn btn--ghost btn--sm" href="https://www.google.com/maps?cid=7583639617814207635" rel="noopener" target="_blank">Haritada aç</a>
+<a class="btn btn--primary btn--sm" href="https://search.google.com/local/writereview?placeid=ChIJueY41m-xyhQRkxxldA2APmk" rel="noopener" target="_blank"><i aria-hidden="true" class="fa-solid fa-star"></i>Bizi Google'da değerlendirin</a>
+</div>
+</div>
+</div>
+</div>
+<form action="https://api.web3forms.com/submit" class="form" data-contact-form="" method="post" novalidate=""><input name="access_key" type="hidden" value="5535e7fc-f653-4f5a-b99e-7c89a411d933"/><input name="from_name" type="hidden" value="Kapukaya Development"/><input aria-hidden="true" autocomplete="off" hidden="" name="botcheck" tabindex="-1" type="checkbox"/>
+<input data-subject="" name="subject" type="hidden" value="kapukaya.dev: yeni proje talebi"/>
+<ol aria-hidden="true" class="fsteps" data-fsteps=""><li class="is-on"><span>1</span>Konu</li><li><span>2</span>Detaylar</li><li><span>3</span>İletişim</li></ol>
+<div class="fstep" data-fstep="1">
+<fieldset class="tiles"><legend>Ne hakkında yazıyorsunuz?</legend><div class="tiles__grid"><label class="tile"><input name="project_type" required="" type="radio" value="Masaüstü uygulaması"/><span class="tile__box"><i aria-hidden="true" class="fa-solid fa-display"></i>Masaüstü uygulaması</span></label><label class="tile"><input name="project_type" type="radio" value="Web sitesi"/><span class="tile__box"><i aria-hidden="true" class="fa-solid fa-globe"></i>Web sitesi</span></label><label class="tile"><input name="project_type" type="radio" value="Web paneli"/><span class="tile__box"><i aria-hidden="true" class="fa-solid fa-table-columns"></i>Web paneli</span></label><label class="tile"><input name="project_type" type="radio" value="API ve entegrasyon"/><span class="tile__box"><i aria-hidden="true" class="fa-solid fa-plug"></i>API ve entegrasyon</span></label><label class="tile"><input name="project_type" type="radio" value="Otomasyon"/><span class="tile__box"><i aria-hidden="true" class="fa-solid fa-gears"></i>Otomasyon</span></label><label class="tile"><input name="project_type" type="radio" value="Tarayıcı eklentisi"/><span class="tile__box"><i aria-hidden="true" class="fa-solid fa-puzzle-piece"></i>Tarayıcı eklentisi</span></label><label class="tile"><input name="project_type" type="radio" value="Diğer proje"/><span class="tile__box"><i aria-hidden="true" class="fa-solid fa-ellipsis"></i>Diğer proje</span></label><label class="tile tile--alt"><input data-feedback="" name="project_type" type="radio" value="İstek, öneri veya şikâyet"/><span class="tile__box"><i aria-hidden="true" class="fa-regular fa-comment-dots"></i>İstek, öneri, şikâyet</span></label></div></fieldset>
+</div>
+<div class="fstep" data-fstep="2">
+<div class="form__grid">
+<div class="field field--full" data-only="proje"><label for="f-butce">Tahmini bütçe <em>(isteğe bağlı)</em></label><select id="f-butce" name="budget"><option selected="" value="Belirtilmedi">Belirtmek istemiyorum</option><option>Henüz bilmiyorum, birlikte netleştirelim</option><option>50.000 ₺ altı</option><option>50.000 ₺ ile 150.000 ₺ arası</option><option>150.000 ₺ üzeri</option></select></div>
+<div class="field field--full" data-only="talep" hidden=""><label for="f-baslik">Başlık</label><input disabled="" id="f-baslik" maxlength="120" name="title" placeholder="Kısaca konu" type="text"/></div>
+<div class="field field--full"><label data-msg-label="" for="f-mesaj">Mesajınız</label><textarea data-msg="" id="f-mesaj" maxlength="4000" minlength="10" name="message" placeholder="İşletmeniz, mevcut durum ve ihtiyacınız hakkında kısa bir bilgi." required=""></textarea></div>
+</div>
+</div>
+<div class="fstep" data-fstep="3">
+<div class="form__grid">
+<div class="field"><label for="f-ad">Ad soyad <em data-opt="" hidden="">(isteğe bağlı)</em></label><input autocomplete="name" id="f-ad" maxlength="100" minlength="2" name="name" required="" type="text"/></div>
+<div class="field"><label for="f-mail">E-posta <em data-opt="" hidden="">(yanıt almak için)</em></label><input autocomplete="email" id="f-mail" maxlength="254" name="email" required="" type="email"/></div>
+<div class="field" data-only="proje"><label for="f-tel">Telefon <em>(isteğe bağlı)</em></label><input autocomplete="tel" id="f-tel" inputmode="tel" maxlength="20" name="phone" pattern="[0-9+\s\-\(\)]{7,20}" title="Yalnızca rakam, boşluk, +, - ve parantez kullanın." type="tel"/></div>
+<div class="field" data-only="proje"><label for="f-firma">Firma <em>(isteğe bağlı)</em></label><input autocomplete="organization" id="f-firma" maxlength="120" name="company" type="text"/></div>
+</div>
+<fieldset class="consents"><legend>Kişisel verileriniz</legend><p>Gönder düğmesine bastığınızda formdaki ad, e-posta, mesaj ve verdiğiniz diğer bilgiler talebinizi yanıtlamak için Web3Forms hizmetine iletilir ve e-posta adresimize ulaştırılır. Bu hizmet yurt dışında veri işleyebilir. <a href="kvkk-aydinlatma-metni.html">KVKK Aydınlatma Metni</a> · <a href="privacy.html">Gizlilik Politikası</a> · <a href="https://web3forms.com/privacy" rel="noopener">Web3Forms gizlilik politikası</a>. Özel nitelikli veri, kimlik numarası, parola veya kart bilgisi yazmayın.</p></fieldset>
+</div>
+<div class="form__foot">
+<p class="form__privacy">Alternatif iletişim: <a href="mailto:info@kapukaya.dev">info@kapukaya.dev</a>. Analitik izni gerekmez.</p>
+<span class="fnav"><button class="btn btn--ghost" data-fprev="" hidden="" type="button">Geri</button><button class="btn btn--primary" data-fnext="" hidden="" type="button">İleri</button><button class="btn btn--primary" data-fsubmit="" type="submit">Mesajı gönder</button></span>
+</div>
+<div aria-live="polite" class="form__status" role="status"></div>
+<noscript><p>Form için JavaScript gerekir. Doğrudan info@kapukaya.dev adresine yazabilirsiniz.</p></noscript></form>
+</div>
 </section>
-
 </main>
-<dialog class="k-modal" id="legal-aydinlatma" aria-labelledby="legal-aydinlatma-t">
-  <div class="k-modal__head"><h2 id="legal-aydinlatma-t">KVKK Aydınlatma Metni</h2><button type="button" class="k-modal__x" data-modal-close aria-label="Kapat"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button></div>
-  <div class="k-modal__body">
-    <p>Site kendi bünyesinde veri toplamaz; yalnızca bu formu gönderdiğinizde yazdığınız bilgiler işlenir. Özet bilgiler aşağıdadır.</p>
-    <dl class="k-dl">
-      <div><dt>Veri sorumlusu</dt><dd>Furkan Kapukaya, İstanbul. <a href="mailto:info@kapukaya.dev">info@kapukaya.dev</a></dd></div>
-      <div><dt>İşlenen veriler</dt><dd>Ad soyad, e-posta, isteğe bağlı telefon ve firma, konu ve mesaj; gönderim zamanı ve onay kaydı.</dd></div>
-      <div><dt>Amaç</dt><dd>Talebinizi, isteğinizi, önerinizi veya şikâyetinizi değerlendirmek ve size yanıt vermek.</dd></div>
-      <div><dt>Hukuki sebep</dt><dd>KVKK m. 5/2-c ve m. 5/2-f; yurt dışına aktarım için m. 9 kapsamında açık rızanız.</dd></div>
-      <div><dt>Aktarım</dt><dd>Mesaj, Web3Forms aracılığıyla e-posta olarak iletilir; sunucular yurt dışında olabilir. Veriler satılmaz, pazarlamada kullanılmaz.</dd></div>
-      <div><dt>Saklama</dt><dd>Talep sonuçlanmazsa en fazla 2 yıl; sözleşme kurulursa yasal süreler boyunca.</dd></div>
-      <div><dt>Haklarınız</dt><dd>KVKK m. 11 kapsamındaki haklarınız için <a href="mailto:info@kapukaya.dev">info@kapukaya.dev</a> adresine yazabilirsiniz; en geç 30 gün içinde yanıtlanır.</dd></div>
-    </dl>
-    <p class="k-modal__more"><a href="kvkk-aydinlatma-metni.html" target="_blank" rel="noopener">Aydınlatma metninin tamamı</a></p>
-  </div>
-  <div class="k-modal__foot"><button type="button" class="btn btn--ghost" data-modal-close>Kapat</button><button type="button" class="btn btn--primary" data-modal-accept="aydinlatma">Okudum</button></div>
-</dialog>
-<dialog class="k-modal" id="legal-riza" aria-labelledby="legal-riza-t">
-  <div class="k-modal__head"><h2 id="legal-riza-t">Açık Rıza Metni</h2><button type="button" class="k-modal__x" data-modal-close aria-label="Kapat"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button></div>
-  <div class="k-modal__body">
-    <p>Formda yazdığım bilgilerin, talebime yanıt verilebilmesi amacıyla Web3Forms ve veri sorumlusunun e-posta hizmet sağlayıcısı aracılığıyla yurt dışındaki sunuculara aktarılmasına özgür irademle açık rıza veriyorum.</p>
-    <dl class="k-dl">
-      <div><dt>Geri alma</dt><dd>Rızanızı dilediğiniz zaman <a href="mailto:info@kapukaya.dev">info@kapukaya.dev</a> adresine yazarak geri alabilirsiniz.</dd></div>
-      <div><dt>Rıza vermezseniz</dt><dd>Form gönderilemez; aynı talebi <a href="mailto:info@kapukaya.dev">info@kapukaya.dev</a> adresine doğrudan e-posta ile iletebilirsiniz.</dd></div>
-    </dl>
-    <p class="k-modal__more"><a href="acik-riza-metni.html" target="_blank" rel="noopener">Açık rıza metninin tamamı</a></p>
-  </div>
-  <div class="k-modal__foot"><button type="button" class="btn btn--ghost" data-modal-close>Kapat</button><button type="button" class="btn btn--primary" data-modal-accept="riza">Açık rıza veriyorum</button></div>
-</dialog>
 <footer class="k-footer">
-  <div class="k-footer__inner">
-    <div>
-      <a class="k-brand" href="./"><span class="k-brand__mark" aria-hidden="true">FK</span><span><span class="k-brand__name">Furkan Kapukaya</span><span class="k-brand__role">Kapukaya Development</span></span></a>
-      <p class="k-footer__slogan">Fikirden, her gün kullanılan yazılıma.</p>
-      <p>Masaüstü, web ve konsol uygulamalarıyla işletmelerin günlük süreçlerini kolaylaştıran, sade ve güvenilir yazılım çözümleri.</p>
-      <div class="k-footer__social"><a href="https://www.linkedin.com/in/furkankapukayaa" target="_blank" rel="me noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a><a href="https://github.com/furkankapukayaa" target="_blank" rel="me noopener" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a><a href="https://www.instagram.com/furkankapukayaa" target="_blank" rel="me noopener" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a><a href="https://twitter.com/furkankapukayaa" target="_blank" rel="me noopener" aria-label="X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a><a href="https://www.youtube.com/channel/UCwBs0J59FuWuStJIcgFgm5Q" target="_blank" rel="me noopener" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a></div>
-    </div>
-    <div>
-      <h2>Site</h2>
-      <ul>
-        <li><a href="./#hizmetler">Hizmetler</a></li>
-        <li><a href="./#isler">İşler</a></li>
-        <li><a href="hakkimda.html">Hakkımda</a></li>
-        <li><a href="blog/">Blog</a></li>
-      </ul>
-    </div>
-    <div>
-      <h2>İletişim</h2>
-      <ul>
-        <li><a href="mailto:info@kapukaya.dev">info@kapukaya.dev</a></li>
-        <li><a href="./#iletisim">Teklif formu</a></li>
-        <li>İstanbul, Türkiye</li>
-      </ul>
-    </div>
-  </div>
-  <div class="k-footer__bottom">
-    <span>© <span data-year>2026</span> Furkan Kapukaya</span>
-    <nav class="k-footer__legal" aria-label="Yasal bilgiler"><a href="privacy.html">Gizlilik</a><a href="kvkk-aydinlatma-metni.html">KVKK aydınlatma</a><a href="cerez-politikasi.html">Çerez politikası</a><button type="button" data-consent-open>Çerez tercihleri</button><a href="guvenlik.html">Güvenlik</a><a href="kullanim-kosullari.html">Kullanım koşulları</a></nav>
-  </div>
+<div class="k-footer__inner">
+<div>
+<a class="k-brand" href="./"><span aria-hidden="true" class="k-brand__mark">FK</span><span><span class="k-brand__name">Furkan Kapukaya</span><span class="k-brand__role">Kapukaya Development</span></span></a>
+<p class="k-footer__slogan">Fikirden, her gün kullanılan yazılıma.</p>
+<p>Masaüstü, web ve konsol uygulamalarıyla işletmelerin günlük süreçlerini kolaylaştıran, sade ve güvenilir yazılım çözümleri.</p>
+<div class="k-footer__social"><a aria-label="LinkedIn" href="https://www.linkedin.com/in/furkankapukayaa" rel="me noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-linkedin-in"></i></a><a aria-label="GitHub" href="https://github.com/furkankapukayaa" rel="me noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-github"></i></a><a aria-label="Instagram" href="https://www.instagram.com/furkankapukayaa" rel="me noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-instagram"></i></a><a aria-label="X" href="https://twitter.com/furkankapukayaa" rel="me noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-x-twitter"></i></a><a aria-label="YouTube" href="https://www.youtube.com/channel/UCwBs0J59FuWuStJIcgFgm5Q" rel="me noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-youtube"></i></a></div>
+</div>
+<div>
+<h2>Site</h2>
+<ul>
+<li><a href="./#hizmetler">Hizmetler</a></li>
+<li><a href="./#isler">İşler</a></li>
+<li><a href="hakkimda.html">Hakkımda</a></li>
+<li><a href="blog/">Blog</a></li>
+</ul>
+</div>
+<div>
+<h2>İletişim</h2>
+<ul>
+<li><a href="mailto:info@kapukaya.dev">info@kapukaya.dev</a></li>
+<li><a href="./#iletisim">Teklif formu</a></li>
+<li>İstanbul, Türkiye</li>
+</ul>
+</div>
+</div>
+<div class="k-footer__bottom">
+<span>© <span data-year="">2026</span> Furkan Kapukaya</span>
+<nav aria-label="Yasal bilgiler" class="k-footer__legal"><a href="privacy.html">Gizlilik</a><a href="kvkk-aydinlatma-metni.html">KVKK aydınlatma</a><a href="cerez-politikasi.html">Çerez politikası</a><button data-consent-open="" type="button">Çerez tercihleri</button><a href="guvenlik.html">Güvenlik</a><a href="kullanim-kosullari.html">Kullanım koşulları</a><a href="acik-riza-metni.html">Açık rıza</a><a href="veri-sahibi-basvuru.html">KVKK başvurusu</a></nav>
+</div>
 </footer>
-<script src="assets/js/site.js?v=2026103104" defer></script>
-<script src="assets/js/home.js?v=2026103104" defer></script>
-<script src="assets/js/pc.js?v=2026103104" defer></script>
-<script src="assets/js/ui.js?v=2026103104" defer></script>
+<script defer="" src="assets/js/site.js?v=2026120502"></script>
+<script defer="" src="assets/js/home.js?v=2026120502"></script>
+<script defer="" src="assets/js/pc.js?v=2026120502"></script>
+<script defer="" src="assets/js/ui.js?v=2026120502"></script>
 </body>
 </html>

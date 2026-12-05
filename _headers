@@ -1,5 +1,5 @@
 # Yalnızca Cloudflare Pages / Netlify bu dosyayı okur; GitHub Pages yok sayar (zararsızdır).
-# Not: frame-ancestors 'none' ve X-Frame-Options DENY reklamları etkilemez; reklamlar sizin sayfanızın içinde açılır.
+# GitHub Pages bu başlıkları uygulamaz; özel hosting üzerinde ayrıca doğrulanmalıdır.
 /*
   Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
   X-Content-Type-Options: nosniff

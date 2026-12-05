@@ -312,103 +312,15 @@
     }
   }));
   var form = document.querySelector('[data-contact-form]');
-  if (form && window.fetch) {
-    var status = form.querySelector('.form__status');
-    var submit = form.querySelector('button[type="submit"]');
-    var started = Date.now();
-    var startedField = form.querySelector('[name="form_started"]');
-    if (startedField) startedField.value = new Date(started).toISOString();
-    var RL = 'fk-form-sent';
-    var recent = function() {
-      try {
-        return (JSON.parse(localStorage.getItem(RL)) || []).filter((function(t) {
-          return Date.now() - t < 10 * 60 * 1e3;
-        }));
-      } catch (e) {
-        return [];
-      }
-    };
-    var mark = function() {
-      try {
-        var r = recent();
-        r.push(Date.now());
-        localStorage.setItem(RL, JSON.stringify(r));
-      } catch (e) {}
-    };
-    var fail = function(html) {
-      status.className = 'form__status is-err';
-      status.innerHTML = html;
-    };
-    var MAIL = '<a href="mailto:info@kapukaya.dev">info@kapukaya.dev</a>';
-    form.addEventListener('submit', (function(e) {
-      e.preventDefault();
-      form.querySelectorAll('input[type="text"], input[type="email"], input[type="tel"], textarea').forEach((function(el) {
-        el.value = el.value.trim();
-      }));
-      if (!form.checkValidity()) {
-        var bad = form.querySelector('input:invalid, select:invalid, textarea:invalid');
-        if (bad && form._goStepOf) form._goStepOf(bad);
-        form.reportValidity();
-        return;
-      }
-      var key = form.querySelector('[name="access_key"]').value;
-      if (!key || key.indexOf('BURAYA') !== -1) {
-        fail('Form şu anda kullanılamıyor. Lütfen ' + MAIL + ' adresine e-posta gönderin.');
-        return;
-      }
-      var hp = form.querySelector('[name="botcheck"]');
-      if (hp && hp.checked) {
-        form.reset();
-        status.className = 'form__status is-ok';
-        status.textContent = 'Talebiniz alındı.';
-        return;
-      }
-      if (Date.now() - started < 3e3) {
-        fail('Form çok hızlı gönderildi. Bilgilerinizi kontrol edip birkaç saniye sonra tekrar deneyin.');
-        return;
-      }
-      if (recent().length >= 3) {
-        fail('Kısa sürede birden fazla talep gönderdiniz. Lütfen 10 dakika sonra tekrar deneyin veya ' + MAIL + ' adresine yazın.');
-        return;
-      }
-      var log = form.querySelector('[name="consent_log"]');
-      if (log) log.value = 'Aydınlatma Metni: okundu (sürüm 2026-10-31) | Açık rıza (yurt dışı aktarım): verildi | Zaman: ' + (new Date).toISOString() + ' | Sayfa: ' + location.href.split('#')[0];
-      var data = new FormData(form);
-      var label = submit.textContent;
-      submit.disabled = true;
-      submit.textContent = 'Gönderiliyor…';
-      status.className = 'form__status';
-      fetch('https://api.web3forms.com/submit', {
-        method: 'POST',
-        headers: {
-          Accept: 'application/json'
-        },
-        body: data
-      }).then((function(r) {
-        return r.json().then((function(j) {
-          return {
-            ok: r.ok,
-            j: j
-          };
-        }));
-      })).then((function(res) {
-        if (res.ok && res.j && res.j.success) {
-          mark();
-          form.reset();
-          if (form._goStep) form._goStep(0);
-          started = Date.now();
-          status.className = 'form__status is-ok';
-          status.textContent = 'Talebiniz alındı. En kısa sürede size dönüş yapılacaktır.';
-        } else {
-          throw new Error(res.j && res.j.message || 'Gönderilemedi');
-        }
-      })).catch((function() {
-        fail('Talebiniz iletilemedi. Lütfen bağlantınızı kontrol edip tekrar deneyin veya ' + MAIL + ' adresine e-posta gönderin.');
-      })).then((function() {
-        submit.disabled = false;
-        submit.textContent = label;
-      }));
-    }));
+  if(form){
+    var busy=false, button=form.querySelector('[data-fsubmit]'), status=form.querySelector('.form__status');
+    form.addEventListener('submit',function(e){e.preventDefault();if(busy)return;
+      if(location.protocol!=='https:'||location.hostname!=='kapukaya.dev'){status.textContent='Form yalnızca kapukaya.dev üzerinde gönderilebilir. info@kapukaya.dev adresine yazabilirsiniz.';return;}
+      if(!form.checkValidity()){var bad=form.querySelector(':invalid');if(bad&&form._goStepOf)form._goStepOf(bad);form.reportValidity();return;}
+      if(form.querySelector('[name=botcheck]').checked){status.textContent='Gönderim doğrulanamadı.';return;}
+      var data=new FormData(form);busy=true;button.disabled=true;status.textContent='Mesaj gönderiliyor…';
+      fetch('https://api.web3forms.com/submit',{method:'POST',body:data,headers:{Accept:'application/json'},credentials:'omit',redirect:'error',referrerPolicy:'no-referrer'}).then(function(res){return res.json().then(function(body){if(!res.ok||body.success!==true)throw new Error('submit');return body;});}).then(function(){form.reset();if(form._goStep)form._goStep(0);status.textContent='Mesajınız başarıyla iletildi. Teşekkür ederiz.';}).catch(function(){status.textContent='Gönderim doğrulanamadı. Bağlantınızı kontrol edin; gerekirse info@kapukaya.dev adresine yazın.';}).finally(function(){busy=false;button.disabled=false;});
+    });
   }
   (function() {
     var f = document.querySelector('[data-contact-form]');
@@ -631,7 +543,7 @@
         html = '<li class="cmdk__group" aria-hidden="true">Hızlı erişim</li>' + shown.map(row).join('');
         var saved = [];
         try {
-          saved = JSON.parse(localStorage.getItem('fk-saved') || '[]');
+          saved = JSON.parse(window.FKStorage.getItem('fk-saved') || '[]');
         } catch (e) {}
         if (saved.length) {
           var off = shown.length;

@@ -107,21 +107,6 @@
     }));
     setMode(false);
   }
-  var map = qs('[data-map]');
-  if (map) {
-    qs('[data-map-load]', map).addEventListener('click', (function() {
-      var f = qs('[data-map-frame]', map);
-      var ifr = document.createElement('iframe');
-      ifr.src = 'https://www.google.com/maps?q=Kapukaya%20Development&ll=41.1079234,28.8745592&z=16&hl=tr&output=embed';
-      ifr.title = 'Kapukaya Development konumu, Google Haritalar';
-      ifr.loading = 'lazy';
-      ifr.referrerPolicy = 'strict-origin-when-cross-origin';
-      ifr.setAttribute('allowfullscreen', '');
-      f.innerHTML = '';
-      f.appendChild(ifr);
-      f.classList.add('is-loaded');
-    }));
-  }
   var tools = qs('[data-tools]');
   if (!tools) return;
   tabs(tools, '[data-tool]', '[data-tool-panel]', 'tool', 'hesap');

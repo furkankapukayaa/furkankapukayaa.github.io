@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+
+<html lang="tr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://www.google-analytics.com https://*.google-analytics.com; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; form-action 'self'; frame-src 'none'; worker-src 'self'; manifest-src 'self'; media-src 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta content="strict-origin-when-cross-origin" name="referrer"/>
+
+<title>Web formlarında veri minimizasyonu | Furkan Kapukaya</title>
+<meta content="Formun yalnızca belirtilen amacı gerçekleştirmek için gerekli bilgileri istemesidir. Teklif talebinde e-posta ve mesajı temel alan yapın; telefon ve şirketi gerçekten gerekiyorsa isteğe bağlı bırakın." name="description"/>
+<meta content="Kapukaya Development" name="author"/>
+<meta content="index, follow, max-image-preview:large, max-snippet:-1" name="robots"/>
+<meta content="#121212" name="theme-color"/>
+<meta content="dark" name="color-scheme"/>
+<meta content="telephone=no" name="format-detection"/>
+<script src="../assets/js/boot-head.js?v=2026120502"></script>
+<link href="https://kapukaya.dev/blog/web-formlarinda-veri-minimizasyonu.html" rel="canonical"/>
+<link href="https://kapukaya.dev/blog/web-formlarinda-veri-minimizasyonu.html" hreflang="tr" rel="alternate"/>
+<link href="https://kapukaya.dev/blog/web-formlarinda-veri-minimizasyonu.html" hreflang="x-default" rel="alternate"/>
+<meta content="article" property="og:type"/>
+<meta content="tr_TR" property="og:locale"/>
+<meta content="Furkan Kapukaya" property="og:site_name"/>
+<meta content="Web formlarında veri minimizasyonu | Furkan Kapukaya" property="og:title"/>
+<meta content="Formun yalnızca belirtilen amacı gerçekleştirmek için gerekli bilgileri istemesidir. Teklif talebinde e-posta ve mesajı temel alan yapın; telefon ve şirketi gerçekten gerekiyorsa isteğe bağlı bırakın." property="og:description"/>
+<meta content="https://kapukaya.dev/blog/web-formlarinda-veri-minimizasyonu.html" property="og:url"/>
+<meta content="https://kapukaya.dev/assets/images/blog/og/web-formlarinda-veri-minimizasyonu.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Web formlarında veri minimizasyonu" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="@furkankapukayaa" name="twitter:creator"/>
+<meta content="Web formlarında veri minimizasyonu | Furkan Kapukaya" name="twitter:title"/>
+<meta content="Formun yalnızca belirtilen amacı gerçekleştirmek için gerekli bilgileri istemesidir. Teklif talebinde e-posta ve mesajı temel alan yapın; telefon ve şirketi gerçekten gerekiyorsa isteğe bağlı bırakın." name="twitter:description"/>
+<meta content="https://kapukaya.dev/assets/images/blog/og/web-formlarinda-veri-minimizasyonu.jpg" name="twitter:image"/>
+<meta content="2026-12-05" property="article:published_time"/>
+<meta content="2026-12-05" property="article:modified_time"/>
+<meta content="Web Tasarım ve Geliştirme" property="article:section"/>
+<link href="../assets/images/favicon.ico" rel="icon" sizes="32x32"/>
+<link href="../assets/images/icons/icon-192.png" rel="icon" sizes="192x192" type="image/png"/>
+<link href="../assets/images/icons/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="../site.webmanifest" rel="manifest"/>
+<link href="../llms.txt" rel="alternate" title="LLM özeti" type="text/plain"/>
+<link href="../feed.xml" rel="alternate" title="Furkan Kapukaya Blog" type="application/rss+xml"/>
+<link as="font" crossorigin="" href="../assets/fonts/poppins-latin-400-normal.woff2" rel="preload" type="font/woff2"/>
+<link href="../assets/css/fonts.css?v=2026120502" rel="stylesheet"/>
+<link href="../assets/css/chrome.css?v=2026120502" rel="stylesheet"/>
+<link href="../assets/css/site.css?v=2026120502" rel="stylesheet"/>
+
+
+
+<script defer="" src="../assets/js/analytics.js?v=2026120502"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Web formlarında veri minimizasyonu", "description": "Formun yalnızca belirtilen amacı gerçekleştirmek için gerekli bilgileri istemesidir. Teklif talebinde e-posta ve mesajı temel alan yapın; telefon ve şirketi gerçekten gerekiyorsa isteğe bağlı bırakın.", "url": "https://kapukaya.dev/blog/web-formlarinda-veri-minimizasyonu.html", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kapukaya.dev/blog/web-formlarinda-veri-minimizasyonu.html"}, "datePublished": "2026-12-05", "dateModified": "2026-12-05", "inLanguage": "tr", "articleSection": "Web Tasarım ve Geliştirme", "image": "https://kapukaya.dev/assets/images/blog/og/web-formlarinda-veri-minimizasyonu.jpg", "author": {"@type": "Organization", "name": "Kapukaya Development", "url": "https://kapukaya.dev/"}, "publisher": {"@type": "Organization", "name": "Kapukaya Development", "url": "https://kapukaya.dev/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Ana sayfa", "item": "https://kapukaya.dev/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://kapukaya.dev/blog/"}, {"@type": "ListItem", "position": 3, "name": "Web Tasarım ve Geliştirme", "item": "https://kapukaya.dev/blog/kategori/web-tasarim-gelistirme.html"}, {"@type": "ListItem", "position": 4, "name": "Web formlarında veri minimizasyonu", "item": "https://kapukaya.dev/blog/web-formlarinda-veri-minimizasyonu.html"}]}</script></head>
+<body>
+<a class="skip-link" href="#icerik">İçeriğe geç</a>
+<header class="k-header">
+<div class="k-header__inner">
+<a aria-label="Furkan Kapukaya, ana sayfa" class="k-brand" href="../">
+<span aria-hidden="true" class="k-brand__mark">FK</span>
+<span><span class="k-brand__name">Furkan Kapukaya</span><span class="k-brand__role">Kapukaya Development</span></span>
+</a>
+<button aria-controls="k-nav" aria-expanded="false" aria-label="Menüyü aç" class="k-menu-btn" type="button"><i aria-hidden="true" class="fa-solid fa-bars"></i></button>
+<nav aria-label="Ana menü" class="k-nav" id="k-nav"><a href="../#hizmetler">Hizmetler</a><a href="../#isler">İşler</a><a href="../#surec">Süreç</a><a href="../hakkimda.html">Hakkımda</a><a aria-current="page" href="../blog/">Blog</a><a class="k-nav__cta" href="../#iletisim">Teklif isteyin</a></nav>
+</div>
+</header>
+<main id="icerik">
+<section class="page-hero article-hero article-hero--web">
+<div class="wrap">
+<nav aria-label="Konum" class="crumbs"><a href="../">Ana sayfa</a> / <a href="../blog/">Blog</a> / <a href="kategori/web-tasarim-gelistirme.html">Web Tasarım ve Geliştirme</a></nav>
+<div class="art-meta"><a class="art-cat" href="kategori/web-tasarim-gelistirme.html">Web Tasarım ve Geliştirme</a><time datetime="2026-12-05">5 Aralık 2026</time><span>2 dk okuma</span><button class="art-save" data-save="" hidden="" type="button"><i aria-hidden="true" class="fa-regular fa-bookmark"></i><span>Kaydet</span></button></div>
+<h1>Web formlarında veri minimizasyonu</h1>
+<p class="page-hero__lead">Formun yalnızca belirtilen amacı gerçekleştirmek için gerekli bilgileri istemesidir.</p>
+</div>
+</section>
+<div class="wrap article-layout">
+<article class="prose"><p><strong>Kısa cevap:</strong> Formun yalnızca belirtilen amacı gerçekleştirmek için gerekli bilgileri istemesidir.</p><h2 id="uygulama">Nasıl uygulanır?</h2><p>Teklif talebinde e-posta ve mesajı temel alan yapın; telefon ve şirketi gerçekten gerekiyorsa isteğe bağlı bırakın.</p><h2 id="kontrol">Riskler ve doğrulama</h2><p>Gereksiz zorunlu alanlar dönüşümü azaltabilir ve veri riskini artırır; her alanın amacını belgeleyin.</p><h2 id="kabul">Uygulama kabulü</h2><p>Bir teklif formunda telefonun zorunlu yapılmasının gerçekten gerekli olup olmadığını değerlendirin. Yalnızca e-posta ile cevap verilebiliyorsa telefon zorunluluğu kaldırılabilir; iletişim metni amaca uygun kalmalıdır.</p><h2 id="kaynaklar">İleri okuma ve dokümantasyon</h2><ul><li><a href="https://developer.mozilla.org/" rel="noopener">MDN Web Docs</a> — konu alanına ilişkin temel dokümantasyon.</li><li><a href="web-uygulamasinda-cevrimdisi-veri-kuyrugu.html">Web uygulamasında çevrimdışı veri kuyruğu</a></li><li><a href="../blog/kurumsal-e-posta-spf-dkim-dmarc.html">Kurumsal E-posta Adresi: Alan Adlı E-posta, SPF, DKIM ve DMARC</a></li><li><a href="../blog/gorsel-optimizasyonu-webp-avif.html">Web İçin Görsel Optimizasyonu: WebP, AVIF ve Doğru Boyutlandırma</a></li></ul><aside class="ai-note" role="note"><p><strong>Editoryal not:</strong> Yapay zekâ desteğiyle hazırlanmış kısa teknik rehber. Bağımsız uzman incelemesi yapılmamıştır; uygulama koşullarını ve güncel belgeleri doğrulayın.</p></aside></article>
+<aside class="article-aside">
+<div class="aside-card">
+<div class="aside-author"><img alt="" decoding="async" height="48" src="../assets/images/my-avatar.webp" width="48"/><span><b>Furkan Kapukaya</b><small>Yazılım geliştirici</small></span></div>
+<p>C# ve .NET ile işletmelere özel masaüstü, web ve konsol uygulamaları geliştiren yazılım geliştirici.</p>
+<a class="link-more" href="../hakkimda.html">Hakkımda <i aria-hidden="true" class="fa-solid fa-arrow-right"></i></a>
+</div>
+<div class="aside-card aside-card--cta">
+<b>Bir projeniz mi var?</b>
+<p>İhtiyacınızı paylaşın; size özel bir teklif hazırlansın.</p>
+<a class="btn btn--primary" href="../#iletisim">Teklif isteyin</a>
+</div>
+<div class="aside-card">
+<b class="aside-title">Kategoriler</b>
+<ul class="aside-cats"><li><a href="../blog/kategori/dijital-temeller.html">Dijital Temeller</a></li><li><a aria-current="page" href="../blog/kategori/web-tasarim-gelistirme.html">Web Tasarım ve Geliştirme</a></li><li><a href="../blog/kategori/seo-dijital-pazarlama.html">SEO ve Dijital Pazarlama</a></li><li><a href="../blog/kategori/isletme-yazilimlari.html">İşletme Yazılımları</a></li><li><a href="../blog/kategori/e-ticaret-odeme.html">E-ticaret ve Ödeme</a></li><li><a href="../blog/kategori/otomasyon-entegrasyon.html">Otomasyon ve Entegrasyon</a></li><li><a href="../blog/kategori/veri-raporlama.html">Veri ve Raporlama</a></li><li><a href="../blog/kategori/csharp-dotnet.html">C# ve .NET</a></li><li><a href="../blog/kategori/backend-api-veritabani.html">Backend, API ve Veritabanı</a></li><li><a href="../blog/kategori/yazilim-mimarisi-temiz-kod.html">Yazılım Mimarisi ve Temiz Kod</a></li><li><a href="../blog/kategori/sunucu-bulut-devops.html">Sunucu, Bulut ve DevOps</a></li><li><a href="../blog/kategori/guvenlik-kvkk.html">Güvenlik ve KVKK</a></li><li><a href="../blog/kategori/yapay-zeka.html">Yapay Zekâ</a></li><li><a href="../blog/kategori/proje-sureci-kariyer.html">Proje Süreci ve Kariyer</a></li></ul>
+<a class="link-more aside-all" href="../blog/kategoriler.html">Tüm kategoriler <i aria-hidden="true" class="fa-solid fa-arrow-right"></i></a>
+</div>
+</aside>
+</div>
+<section class="section">
+<div class="wrap">
+<div class="section__head"><h2>İlgili yazılar</h2></div>
+<ul class="posts"><li class="post" data-cat="web" data-search="web uygulamasinda cevrimdisi veri kuyrugu ag kesintisinde kullanici islemlerinin guvenli bicimde saklanip sonra iletilmesidir islemlere benzersiz kimlik ve durum verin baglanti gelince sirali gonderim ve cakisma cozumu uygulayin web tasarim ve gelistirme"><a href="../blog/web-uygulamasinda-cevrimdisi-veri-kuyrugu.html"><span class="post__cover post__cover--web"><img alt="" decoding="async" height="315" loading="lazy" src="../assets/images/blog/thumb/web-uygulamasinda-cevrimdisi-veri-kuyrugu.webp" width="600"/></span><span class="post__meta"><span>Web Tasarım ve Geliştirme</span><span>2 dk</span></span><h3>Web uygulamasında çevrimdışı veri kuyruğu</h3><p>Ağ kesintisinde kullanıcı işlemlerinin güvenli biçimde saklanıp sonra iletilmesidir.</p><span class="post__more">Yazıyı oku</span></a></li><li class="post" data-cat="web" data-search="kurumsal e-posta adresi alan adli e-posta spf dkim ve dmarc alan adinizla kurumsal e-posta kullanmanin faydalari spf dkim ve dmarc kayitlarinin ne ise yaradigi e-postalarin spam klasorune dusmesini onleme ve sahte e-postalara karsi koruma. web tasarim ve gelistirme kurumsal e-posta alan adli e-posta spf dkim dmarc e-posta spam sorunu mail ayarlari"><a href="../blog/kurumsal-e-posta-spf-dkim-dmarc.html"><span class="post__cover post__cover--web"><img alt="" decoding="async" height="315" loading="lazy" src="../assets/images/blog/thumb/kurumsal-e-posta-spf-dkim-dmarc.webp" width="600"/></span><span class="post__meta"><span>Web Tasarım ve Geliştirme</span><span>3 dk</span></span><h3>Kurumsal E-posta Adresi: Alan Adlı E-posta, SPF, DKIM ve DMARC</h3><p>Alan adınızla kurumsal e-posta kullanmanın faydaları, SPF, DKIM ve DMARC kayıtlarının ne işe yaradığı, e-postaların spam klasörüne düşmesini önleme ve sahte e-postalara karşı koruma.</p><span class="post__more">Yazıyı oku</span></a></li><li class="post" data-cat="web" data-search="web icin gorsel optimizasyonu webp avif ve dogru boyutlandirma web sitesindeki gorselleri webp ve avif formatlari dogru boyutlandirma srcset lazy loading ve sikistirma ile hizlandirmanin yollari ve gorsel telif hakkina dikkat edilmesi gerekenler. web tasarim ve gelistirme gorsel optimizasyonu webp avif resim sikistirma lazy loading srcset"><a href="../blog/gorsel-optimizasyonu-webp-avif.html"><span class="post__cover post__cover--web"><img alt="" decoding="async" height="315" loading="lazy" src="../assets/images/blog/thumb/gorsel-optimizasyonu-webp-avif.webp" width="600"/></span><span class="post__meta"><span>Web Tasarım ve Geliştirme</span><span>2 dk</span></span><h3>Web İçin Görsel Optimizasyonu: WebP, AVIF ve Doğru Boyutlandırma</h3><p>Web sitesindeki görselleri WebP ve AVIF formatları, doğru boyutlandırma, srcset, lazy loading ve sıkıştırma ile hızlandırmanın yolları ve görsel telif hakkına dikkat edilmesi gerekenler.</p><span class="post__more">Yazıyı oku</span></a></li></ul>
+<div class="section__foot"><a class="link-more" href="../blog/kategori/backend-api-veritabani.html">Backend, API ve Veritabanı kategorisindeki tüm yazılar <i aria-hidden="true" class="fa-solid fa-arrow-right"></i></a></div>
+</div>
+</section>
+</main>
+<footer class="k-footer">
+<div class="k-footer__inner">
+<div>
+<a class="k-brand" href="../"><span aria-hidden="true" class="k-brand__mark">FK</span><span><span class="k-brand__name">Furkan Kapukaya</span><span class="k-brand__role">Kapukaya Development</span></span></a>
+<p class="k-footer__slogan">Fikirden, her gün kullanılan yazılıma.</p>
+<p>Masaüstü, web ve konsol uygulamalarıyla işletmelerin günlük süreçlerini kolaylaştıran, sade ve güvenilir yazılım çözümleri.</p>
+<div class="k-footer__social"><a aria-label="LinkedIn" href="https://www.linkedin.com/in/furkankapukayaa" rel="me noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-linkedin-in"></i></a><a aria-label="GitHub" href="https://github.com/furkankapukayaa" rel="me noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-github"></i></a><a aria-label="Instagram" href="https://www.instagram.com/furkankapukayaa" rel="me noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-instagram"></i></a><a aria-label="X" href="https://twitter.com/furkankapukayaa" rel="me noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-x-twitter"></i></a><a aria-label="YouTube" href="https://www.youtube.com/channel/UCwBs0J59FuWuStJIcgFgm5Q" rel="me noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-youtube"></i></a></div>
+</div>
+<div>
+<h2>Site</h2>
+<ul>
+<li><a href="../#hizmetler">Hizmetler</a></li>
+<li><a href="../#isler">İşler</a></li>
+<li><a href="../hakkimda.html">Hakkımda</a></li>
+<li><a href="../blog/">Blog</a></li>
+</ul>
+</div>
+<div>
+<h2>İletişim</h2>
+<ul>
+<li><a href="mailto:info@kapukaya.dev">info@kapukaya.dev</a></li>
+<li><a href="../#iletisim">Teklif formu</a></li>
+<li>İstanbul, Türkiye</li>
+</ul>
+</div>
+</div>
+<div class="k-footer__bottom">
+<span>© <span data-year="">2026</span> Furkan Kapukaya</span>
+<nav aria-label="Yasal bilgiler" class="k-footer__legal"><a href="../privacy.html">Gizlilik</a><a href="../kvkk-aydinlatma-metni.html">KVKK aydınlatma</a><a href="../cerez-politikasi.html">Çerez politikası</a><button data-consent-open="" type="button">Çerez tercihleri</button><a href="../guvenlik.html">Güvenlik</a><a href="../kullanim-kosullari.html">Kullanım koşulları</a><a href="../acik-riza-metni.html">Açık rıza</a><a href="../veri-sahibi-basvuru.html">KVKK başvurusu</a></nav>
+</div>
+</footer>
+<script defer="" src="../assets/js/site.js?v=2026120502"></script>
+<script defer="" src="../assets/js/blog.js?v=2026120502"></script>
+
+<script defer="" src="../assets/js/ui.js?v=2026120502"></script>
+</body>
+</html>

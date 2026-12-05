@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com https://*.googletagmanager.com; connect-src 'self' https://api.web3forms.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; form-action 'self' https://api.web3forms.com; frame-src 'none'; worker-src 'self'; manifest-src 'self'; media-src 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://www.google-analytics.com https://*.google-analytics.com; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; form-action 'self'; frame-src 'none'; worker-src 'self'; manifest-src 'self'; media-src 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="google-adsense-account" content="ca-pub-1772204959473379">
+
 <title>Güvenlik Politikası | Furkan Kapukaya</title>
 <meta name="description" content="kapukaya.dev üzerinde alınan güvenlik önlemleri, sorumluluk sınırları ve güvenlik açığı bildirme süreci.">
 <meta name="author" content="Furkan Kapukaya">
@@ -13,7 +13,7 @@
 <meta name="theme-color" content="#121212">
 <meta name="color-scheme" content="dark">
 <meta name="format-detection" content="telephone=no">
-<script src="assets/js/boot-head.js?v=2026103104"></script>
+<script src="assets/js/boot-head.js?v=2026120502"></script>
 <link rel="canonical" href="https://kapukaya.dev/guvenlik.html">
 <link rel="alternate" hreflang="tr" href="https://kapukaya.dev/guvenlik.html">
 <link rel="alternate" hreflang="x-default" href="https://kapukaya.dev/guvenlik.html">
@@ -38,11 +38,11 @@
 <link rel="manifest" href="site.webmanifest">
 <link rel="alternate" type="text/plain" title="LLM özeti" href="llms.txt">
 <link rel="preload" href="assets/fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/fonts.css?v=2026103104">
-<link rel="stylesheet" href="assets/css/chrome.css?v=2026103104">
-<link rel="stylesheet" href="assets/css/site.css?v=2026103104">
+<link rel="stylesheet" href="assets/css/fonts.css?v=2026120502">
+<link rel="stylesheet" href="assets/css/chrome.css?v=2026120502">
+<link rel="stylesheet" href="assets/css/site.css?v=2026120502">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://kapukaya.dev/guvenlik.html#sayfa", "url": "https://kapukaya.dev/guvenlik.html", "name": "Güvenlik Politikası | Furkan Kapukaya", "description": "kapukaya.dev üzerinde alınan güvenlik önlemleri, sorumluluk sınırları ve güvenlik açığı bildirme süreci.", "inLanguage": "tr", "dateModified": "2026-10-31", "isPartOf": {"@id": "https://kapukaya.dev/#site"}, "publisher": {"@id": "https://kapukaya.dev/#furkan"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Ana sayfa", "item": "https://kapukaya.dev/"}, {"@type": "ListItem", "position": 2, "name": "Güvenlik Politikası", "item": "https://kapukaya.dev/guvenlik.html"}]}]}</script>
-<script src="assets/js/analytics.js?v=2026103104" defer></script>
+<script src="assets/js/analytics.js?v=2026120502" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#icerik">İçeriğe geç</a>
@@ -69,12 +69,12 @@
 <li>İçerik Güvenliği Politikası (CSP), betiklerin ve diğer kaynakların yalnızca izin verilen adreslerden yüklenmesine izin verir.</li>
 <li>Yazı tipleri ve simgeler sitenin kendi sunucusundan yüklenir; bu kaynaklar için üçüncü taraf sunuculara bağımlılık yoktur.</li>
 <li>Site, başka alan adlarındaki sayfaların çerçevesi (iframe) içinde açılmayı reddeder.</li>
-<li>Google Haritalar yalnızca ziyaretçi açıkça istediğinde yüklenir.</li>
-<li>İletişim formu; gizli tuzak alanı, gönderim süresi kontrolü, alan uzunluğu sınırları ve kısa sürede tekrarlanan gönderim engeliyle otomatik spam ve kötüye kullanıma karşı korunur.</li>
-<li>Analitik ve kişiselleştirilmiş reklam çerezleri yalnızca onayla çalışır.</li>
+<li>Google Haritalar gömülü olarak yüklenmez; yalnızca harici bağlantı sunulur.</li>
+<li>İletişim formu yalnızca kullanıcı gönderdiğinde Web3Forms API hizmetine veri iletir.</li>
+<li>Google Analytics yalnızca analitik izniyle yüklenir; reklam etiketleri kullanılmaz. İşlevsel kayıtlar ayrı izne bağlıdır.</li>
 </ul>
 <h2>Sorumluluğun sınırları</h2>
-<p>Hiçbir sistem tamamen güvenli değildir. Site, makul ve sektörde yaygın kabul gören önlemlerle korunur; ancak barındırma, form iletimi, analitik ve reklam gibi üçüncü taraf hizmetlerin altyapısından kaynaklanan kesinti, ihlal veya aksaklıklar o hizmet sağlayıcıların sorumluluğundadır. Bu tür durumlarda, yürürlükteki mevzuatın izin verdiği ölçüde ve kast ile ağır kusur halleri saklı kalmak kaydıyla sorumluluk kabul edilmez. Sitedeki dış bağlantıların güvenliği ilgili sitelere aittir.</p>
+<p>Hiçbir sistem tamamen güvenli değildir. Site, makul ve sektörde yaygın kabul gören önlemlerle korunur; ancak barındırma ve e-posta gibi altyapı hizmetlerinin altyapısından kaynaklanan kesinti, ihlal veya aksaklıklar o hizmet sağlayıcıların sorumluluğundadır. Bu tür durumlarda, yürürlükteki mevzuatın izin verdiği ölçüde ve kast ile ağır kusur halleri saklı kalmak kaydıyla sorumluluk kabul edilmez. Sitedeki dış bağlantıların güvenliği ilgili sitelere aittir.</p>
 <h2>Güvenlik açığı bildirimi</h2>
 <p>Bir güvenlik açığı bulduğunuzu düşünüyorsanız ayrıntıları <a href="mailto:info@kapukaya.dev">info@kapukaya.dev</a> adresine “Güvenlik” konu başlığıyla iletin. Bildirimler en geç 5 iş günü içinde yanıtlanır.</p>
 <ul>
@@ -114,9 +114,9 @@
   </div>
   <div class="k-footer__bottom">
     <span>© <span data-year>2026</span> Furkan Kapukaya</span>
-    <nav class="k-footer__legal" aria-label="Yasal bilgiler"><a href="privacy.html">Gizlilik</a><a href="kvkk-aydinlatma-metni.html">KVKK aydınlatma</a><a href="cerez-politikasi.html">Çerez politikası</a><button type="button" data-consent-open>Çerez tercihleri</button><a href="guvenlik.html">Güvenlik</a><a href="kullanim-kosullari.html">Kullanım koşulları</a></nav>
+    <nav class="k-footer__legal" aria-label="Yasal bilgiler"><a href="privacy.html">Gizlilik</a><a href="kvkk-aydinlatma-metni.html">KVKK aydınlatma</a><a href="cerez-politikasi.html">Çerez politikası</a><button type="button" data-consent-open>Çerez tercihleri</button><a href="guvenlik.html">Güvenlik</a><a href="kullanim-kosullari.html">Kullanım koşulları</a><a href="acik-riza-metni.html">Açık rıza</a><a href="veri-sahibi-basvuru.html">KVKK başvurusu</a></nav>
   </div>
 </footer>
-<script src="assets/js/site.js?v=2026103104" defer></script>
+<script src="assets/js/site.js?v=2026120502" defer></script>
 </body>
 </html>
