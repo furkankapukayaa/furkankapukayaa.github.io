@@ -782,3 +782,84 @@ Tümü: https://chromewebstore.google.com/search/kapukaya.dev
 - [Üretken AI kullanımında müşteri dosyası sınıflandırma](https://kapukaya.dev/blog/uretken-ai-kullaniminda-musteri-dosyasi-siniflandirma.html): Dosya sınıflandırma içeriğin açık, kurum içi, gizli veya özel erişim gerektiren niteliklerine göre işleme kararını destekler.
 - [Yapay zekâ çıktısında hassas bilgi kontrolü](https://kapukaya.dev/blog/yapay-zeka-ciktisinda-hassas-bilgi-kontrolu.html): Çıktı kontrolü model yanıtında gizli veya kişisel bilgilerin yanlışlıkla yer almasını tespit etmeye çalışır.
 - [Kişisel veri silme talebi için sistem kontrol listesi](https://kapukaya.dev/blog/kisisel-veri-silme-talebi-icin-sistem-kontrol-listesi.html): Silme talebinin değerlendirilmesi verinin tüm kopyalarının ve geçerli saklama yükümlülüklerinin belirlenmesini gerektirir.
+
+
+## Türkiye ve dünya gündemi (7 Aralık 2026)
+
+- [50 seri arşivi](https://kapukaya.dev/blog/gundem.html): 10 kaynak kontrollü güncel açıklama ve 990 temel rehber (bağımsız editör incelemesi bekliyor). Canlı haber akışı değildir.
+- [Kasım 2026 enflasyonu: TÜİK verileri nasıl okunmalı](https://kapukaya.dev/blog/gundem-tufe-sepeti-ve-agirliklar-01-01.html): TÜİK, 3 Aralık 2026 tarihli Kasım bülteninde yıllık TÜFE artışını %30,08, aylık artışı %1,11 olarak açıkladı.
+- [TCMB 10 Aralık 2026 PPK toplantısı: karar öncesi takip rehberi](https://kapukaya.dev/blog/gundem-ppk-kararlari-02-01.html): TCMB’nin yayımladığı takvime göre 10 Aralık 2026 tarihinde PPK toplantısı, 17 Aralık tarihinde toplantı özeti planlanıyor.
+- [IMF Ekim 2026 dünya ekonomik görünümü: 2027 tahminleri](https://kapukaya.dev/blog/gundem-kuresel-buyume-tahminleri-03-01.html): IMF’nin Ekim 2026 görünümünde dünya büyümesi 2026 için %3,1, 2027 için %3,4 olarak öngörülüyor.
+- [Antalya COP31 sonrası: kabul edilen kararlar ve izleme gündemi](https://kapukaya.dev/blog/gundem-cop-kararlari-11-02.html): UNFCCC, 23 Kasım 2026 açıklamasında Antalya COP31 görüşmelerindeki ilerlemeyi ve başkanlık öncülüğündeki karar üzerinde uzlaşma sağlanamadığını bildirdi.
+- [IEA World Energy Outlook 2026: enerji dönüşümünün senaryoları](https://kapukaya.dev/blog/gundem-enerji-senaryolari-12-20.html): IEA’nın 2026 Dünya Enerji Görünümü, enerji ihtiyaçlarının karşılanmasında krizlerin politika tercihleri ve teknoloji bileşimini nasıl değiştirebileceğini inceliyor.
+- [2026 gıda güvenliği gündemi: Dünya Bankası fiyat izleme raporları](https://kapukaya.dev/blog/gundem-gida-fiyat-endeksleri-14-09.html): Dünya Bankasının Eylül 2026 gıda güvenliği güncellemesi, haziran sonrasında bazı tarımsal emtia fiyatlarındaki artışa ve gübre maliyetlerinin etkisine dikkat çekiyor.
+- [AB Yapay Zekâ Yasası: 2026 uygulama ve denetim gündemi](https://kapukaya.dev/blog/gundem-ab-ai-act-22-10.html): Avrupa Komisyonunun uygulama çerçevesi sayfası, bazı AI Act denetim yetkilerinin 2 Ağustos 2026 itibarıyla uygulanmaya başladığını belirtiyor.
+- [Google 2026 arama ve GEO gündemi: toplu AI içeriklerin kalite riski](https://kapukaya.dev/blog/gundem-spam-politikalari-33-18.html): Google Search Central’ın üretken AI içerik rehberi, kullanıcıya değer katmadan çok sayıda sayfa üretmenin ölçekli içerik kötüye kullanımı politikasını ihlal edebileceğini açıklıyor.
+- [2026 Dünya Kupası sonrası: turnuva sonuçları ve kalıcı analiz başlıkları](https://kapukaya.dev/blog/gundem-dunya-kupasi-formati-39-01.html): FIFA’nın resmi nihai sıralama açıklamasına göre İspanya, 2026 Dünya Kupası finalinde Arjantin’i uzatmalarda 1-0 yenerek şampiyon oldu.
+- [WMO 2026 iklim güncellemesi: sıcaklık anomalisi nasıl okunur?](https://kapukaya.dev/blog/gundem-iklim-normalleri-44-20.html): WMO’nun COP31 sırasında yayımladığı ara değerlendirmede Ocak–Eylül 2026 küresel sıcaklığı, 1850–1900 ortalamasının 1,47 °C üzerinde (±0,13 °C) hesaplandı.
+
+
+## Konu merkezleri ve yayın ilkeleri
+
+- [Yapay zekâ ile video yapımı](https://kapukaya.dev/blog/ai-video-rehberleri.html): Metinden ve görselden video, storyboard, kamera hareketi, kurgu ve yayın kontrolü. Önce üretim hedefini, ardından sahne ve kaynakları seçin.
+- [Yapay zekâ ile görsel yapımı](https://kapukaya.dev/blog/ai-gorsel-rehberleri.html): Ürün, web ve sosyal medya görsellerinde prompt, kompozisyon, referans kullanımı ve çıktı kontrolü. Gerçek ürün bilgilerini ve görsel kullanım haklarını koruyun.
+- [SEO, GEO ve yapay zekâ aramalarında görünürlük](https://kapukaya.dev/blog/seo-geo-rehberleri.html): Arama niyeti, tarama, canonical, içerik kalitesi ve organik trafik ölçümü. Özgün rehberler hazırlayın ve gerçek kullanıcı sonuçlarını takip edin.
+- [AI ajanları ve işletme otomasyonu](https://kapukaya.dev/blog/ai-ajan-ve-otomasyon-rehberleri.html): İş süreçlerinde yapay zekâ ajanlarının rolü, insan onayı, araç yetkilendirme ve bilgi kaynakları. Otomasyonun etkisini ve hata durumlarını ölçün.
+- [API, SQL Server ve .NET geliştirme](https://kapukaya.dev/blog/api-sql-dotnet-rehberleri.html): Kurumsal uygulamalarda API tasarımı, hata yönetimi, tekrar güvenliği ve sorgu performansı. Örnekleri kendi ortamınızda doğrulayın.
+- [İşletme yazılımları ve dijital dönüşüm](https://kapukaya.dev/blog/isletme-yazilimlari-rehberleri.html): Excel’den özel yazılıma geçiş, teklif hazırlama, süreç analizi ve veri odaklı kararlar. Yatırım öncesinde ihtiyaç ve kabul ölçütlerini netleştirin.
+- [Yayın ilkeleri, kaynaklar ve düzeltmeler](https://kapukaya.dev/blog/editorial-politika.html): Kapukaya.dev içeriklerinin amacı, AI destekli üretim, kaynak doğrulama, güncelleme ve düzeltme ilkeleri.
+
+## Gündem serilerinin tam dizini
+
+- [Türkiye ekonomisi – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-01.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
+- [Merkez bankaları ve para politikası – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-02.html): Toplantı sonrası takip; temel rehberler bağımsız inceleme bekliyor.
+- [Dünya ekonomisi – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-03.html): Çeyreklik takip; temel rehberler bağımsız inceleme bekliyor.
+- [Hane bütçesi ve finansal okuryazarlık – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-04.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
+- [Küresel ticaret ve lojistik – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-05.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
+- [Yapay zekâ gündemi – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-06.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
+- [AI ajanları ve otomasyon – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-07.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
+- [AI video stüdyosu – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-08.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
+- [AI görsel atölyesi – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-09.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
+- [Siber güvenlik gündemi – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-10.html): Haftalık takip; temel rehberler bağımsız inceleme bekliyor.
+- [İklim değişikliği ve COP31 – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-11.html): Yıllık ve zirve sonrası takip; temel rehberler bağımsız inceleme bekliyor.
+- [Enerji dönüşümü – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-12.html): Çeyreklik takip; temel rehberler bağımsız inceleme bekliyor.
+- [Elektrikli ulaşım – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-13.html): Çeyreklik takip; temel rehberler bağımsız inceleme bekliyor.
+- [Tarım ve gıda güvenliği – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-14.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
+- [Su yönetimi ve kuraklık – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-15.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
+- [Deprem ve afet hazırlığı – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-16.html): Mevsimlik ve olay sonrası takip; temel rehberler bağımsız inceleme bekliyor.
+- [Sağlık gündemi ve toplum sağlığı – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-17.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
+- [Eğitim ve öğrenme – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-18.html): Dönemlik takip; temel rehberler bağımsız inceleme bekliyor.
+- [İş hayatı ve geleceğin meslekleri – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-19.html): Çeyreklik takip; temel rehberler bağımsız inceleme bekliyor.
+- [Kamu yönetimi ve vatandaşlık – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-20.html): Haftalık takip; temel rehberler bağımsız inceleme bekliyor.
+- [Uluslararası ilişkiler – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-21.html): Haftalık takip; temel rehberler bağımsız inceleme bekliyor.
+- [Avrupa Birliği gündemi – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-22.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
+- [Dijital haklar ve KVKK – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-23.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
+- [Bilgi doğrulama ve medya okuryazarlığı – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-24.html): Haftalık takip; temel rehberler bağımsız inceleme bekliyor.
+- [Bilim ve uzay – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-25.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
+- [Bilimsel düşünme ve araştırma – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-26.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
+- [Çipler ve bilgi işlem donanımı – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-27.html): Çeyreklik takip; temel rehberler bağımsız inceleme bekliyor.
+- [İnternet ve telekomünikasyon – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-28.html): Çeyreklik takip; temel rehberler bağımsız inceleme bekliyor.
+- [Yazılım dünyası ve açık kaynak – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-29.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
+- [Veri merkezleri ve bulut – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-30.html): Çeyreklik takip; temel rehberler bağımsız inceleme bekliyor.
+- [KOBİ ve girişimcilik – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-31.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
+- [E-ticaret ve tüketici hakları – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-32.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
+- [Dijital pazarlama ve arama – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-33.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
+- [Bankacılık ve ödeme teknolojileri – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-34.html): Çeyreklik takip; temel rehberler bağımsız inceleme bekliyor.
+- [Konut ve şehir yaşamı – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-35.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
+- [Ulaşım ve şehircilik – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-36.html): Çeyreklik takip; temel rehberler bağımsız inceleme bekliyor.
+- [Turizm ve seyahat gündemi – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-37.html): Mevsimlik takip; temel rehberler bağımsız inceleme bekliyor.
+- [Kültür sanat ve yaratıcı ekonomi – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-38.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
+- [Spor gündemi ve futbol – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-39.html): Haftalık takip; temel rehberler bağımsız inceleme bekliyor.
+- [Olimpik sporlar ve aktif yaşam – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-40.html): Mevsimlik takip; temel rehberler bağımsız inceleme bekliyor.
+- [Nüfus ve toplum – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-41.html): Yıllık takip; temel rehberler bağımsız inceleme bekliyor.
+- [Doğa ve biyolojik çeşitlilik – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-42.html): Mevsimlik takip; temel rehberler bağımsız inceleme bekliyor.
+- [Döngüsel ekonomi ve atık – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-43.html): Çeyreklik takip; temel rehberler bağımsız inceleme bekliyor.
+- [İklim ve hava durumu okuryazarlığı – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-44.html): Haftalık takip; temel rehberler bağımsız inceleme bekliyor.
+- [Gıda kültürü ve mutfak – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-45.html): Mevsimlik takip; temel rehberler bağımsız inceleme bekliyor.
+- [Aile ve dijital yaşam – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-46.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
+- [Erişilebilirlik ve kapsayıcı tasarım – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-47.html): Çeyreklik takip; temel rehberler bağımsız inceleme bekliyor.
+- [Veri analizi ve istatistik – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-48.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
+- [Oyun ve dijital eğlence – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-49.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
+- [Yıl sonu ve 2027 gündem takibi – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-50.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
+
+- [English service overview](https://kapukaya.dev/en.html): Custom .NET software and business automation services. Blog articles are in Turkish.

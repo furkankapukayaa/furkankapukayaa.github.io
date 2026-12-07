@@ -1,12 +1,10 @@
 <!DOCTYPE html>
-
 <html lang="tr">
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://www.google-analytics.com https://*.google-analytics.com; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; form-action 'self'; frame-src 'none'; worker-src 'self'; manifest-src 'self'; media-src 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://www.google-analytics.com https://*.google-analytics.com; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; form-action 'self'; frame-src 'none'; worker-src 'self'; manifest-src 'self'; media-src 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests" http-equiv="Content-Security-Policy"/>
 <meta content="strict-origin-when-cross-origin" name="referrer"/>
-
 <title>SQL Server sorgu planı karşılaştırma | Furkan Kapukaya</title>
 <meta content="Sorgunun kaynak kullanımını ve operatörlerini farklı planlar arasında değerlendirmektir. Temsili parametrelerle gerçek plan, mantıksal okuma ve süreyi kaydedin; istatistik ve indeks etkisini inceleyin." name="description"/>
 <meta content="Kapukaya Development" name="author"/>
@@ -46,11 +44,8 @@
 <link href="../assets/css/fonts.css?v=2026120502" rel="stylesheet"/>
 <link href="../assets/css/chrome.css?v=2026120502" rel="stylesheet"/>
 <link href="../assets/css/site.css?v=2026120502" rel="stylesheet"/>
-
-
-
 <script defer="" src="../assets/js/analytics.js?v=2026120502"></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "SQL Server sorgu planı karşılaştırma", "description": "Sorgunun kaynak kullanımını ve operatörlerini farklı planlar arasında değerlendirmektir. Temsili parametrelerle gerçek plan, mantıksal okuma ve süreyi kaydedin; istatistik ve indeks etkisini inceleyin.", "url": "https://kapukaya.dev/blog/sql-server-sorgu-plani-karsilastirma.html", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kapukaya.dev/blog/sql-server-sorgu-plani-karsilastirma.html"}, "datePublished": "2026-12-05", "dateModified": "2026-12-05", "inLanguage": "tr", "articleSection": "Backend, API ve Veritabanı", "image": "https://kapukaya.dev/assets/images/blog/og/sql-server-sorgu-plani-karsilastirma.jpg", "author": {"@type": "Organization", "name": "Kapukaya Development", "url": "https://kapukaya.dev/"}, "publisher": {"@type": "Organization", "name": "Kapukaya Development", "url": "https://kapukaya.dev/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Ana sayfa", "item": "https://kapukaya.dev/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://kapukaya.dev/blog/"}, {"@type": "ListItem", "position": 3, "name": "Backend, API ve Veritabanı", "item": "https://kapukaya.dev/blog/kategori/backend-api-veritabani.html"}, {"@type": "ListItem", "position": 4, "name": "SQL Server sorgu planı karşılaştırma", "item": "https://kapukaya.dev/blog/sql-server-sorgu-plani-karsilastirma.html"}]}</script></head>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"SQL Server sorgu planı karşılaştırma","description":"Sorgunun kaynak kullanımını ve operatörlerini farklı planlar arasında değerlendirmektir. Temsili parametrelerle gerçek plan, mantıksal okuma ve süreyi kaydedin; istatistik ve indeks etkisini inceleyin.","url":"https://kapukaya.dev/blog/sql-server-sorgu-plani-karsilastirma.html","mainEntityOfPage":{"@type":"WebPage","@id":"https://kapukaya.dev/blog/sql-server-sorgu-plani-karsilastirma.html"},"datePublished":"2026-12-05","dateModified":"2026-12-07","inLanguage":"tr","articleSection":"Backend, API ve Veritabanı","image":"https://kapukaya.dev/assets/images/blog/og/sql-server-sorgu-plani-karsilastirma.jpg","author":{"@type":"Organization","name":"Kapukaya Development","url":"https://kapukaya.dev/"},"publisher":{"@type":"Organization","name":"Kapukaya Development","url":"https://kapukaya.dev/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Ana sayfa", "item": "https://kapukaya.dev/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://kapukaya.dev/blog/"}, {"@type": "ListItem", "position": 3, "name": "Backend, API ve Veritabanı", "item": "https://kapukaya.dev/blog/kategori/backend-api-veritabani.html"}, {"@type": "ListItem", "position": 4, "name": "SQL Server sorgu planı karşılaştırma", "item": "https://kapukaya.dev/blog/sql-server-sorgu-plani-karsilastirma.html"}]}</script></head>
 <body>
 <a class="skip-link" href="#icerik">İçeriğe geç</a>
 <header class="k-header">
@@ -67,13 +62,25 @@
 <section class="page-hero article-hero article-hero--backend">
 <div class="wrap">
 <nav aria-label="Konum" class="crumbs"><a href="../">Ana sayfa</a> / <a href="../blog/">Blog</a> / <a href="kategori/backend-api-veritabani.html">Backend, API ve Veritabanı</a></nav>
-<div class="art-meta"><a class="art-cat" href="kategori/backend-api-veritabani.html">Backend, API ve Veritabanı</a><time datetime="2026-12-05">5 Aralık 2026</time><span>2 dk okuma</span><button class="art-save" data-save="" hidden="" type="button"><i aria-hidden="true" class="fa-regular fa-bookmark"></i><span>Kaydet</span></button></div>
+<div class="art-meta"><a class="art-cat" href="kategori/backend-api-veritabani.html">Backend, API ve Veritabanı</a><time datetime="2026-12-05">5 Aralık 2026</time><span>2 dk okuma</span><button class="art-save" data-save="" hidden="" type="button"><i aria-hidden="true" class="fa-regular fa-bookmark"></i><span>Kaydet</span></button><span class="updated-date">Güncellendi: <time datetime="2026-12-07">7 Aralık 2026</time></span></div>
 <h1>SQL Server sorgu planı karşılaştırma</h1>
 <p class="page-hero__lead">Sorgunun kaynak kullanımını ve operatörlerini farklı planlar arasında değerlendirmektir.</p>
 </div>
 </section>
 <div class="wrap article-layout">
-<article class="prose"><p><strong>Kısa cevap:</strong> Sorgunun kaynak kullanımını ve operatörlerini farklı planlar arasında değerlendirmektir.</p><h2 id="uygulama">Nasıl uygulanır?</h2><p>Temsili parametrelerle gerçek plan, mantıksal okuma ve süreyi kaydedin; istatistik ve indeks etkisini inceleyin.</p><h2 id="kontrol">Riskler ve doğrulama</h2><p>Tek bir hızlı örnek üzerinden karar vermeyin; farklı veri dağılımlarında performans değişebilir.</p><h2 id="kabul">Uygulama kabulü</h2><p>Örneğin sorgu 10 kayıt döndürmesine rağmen yüz binlerce mantıksal okuma yapıyorsa planın tarama operatörlerini araştırın. İndeks ekledikten sonra yazma maliyetinin ve depolama büyüklüğünün de değiştiğini unutmayın.</p><h2 id="kaynaklar">İleri okuma ve dokümantasyon</h2><ul><li><a href="https://learn.microsoft.com/azure/architecture/" rel="noopener">Microsoft Azure Architecture Center</a> — konu alanına ilişkin temel dokümantasyon.</li><li><a href="sql-server-deadlock-teshisi.html">SQL Server deadlock teşhisi</a></li><li><a href="../blog/postgresql-mi-sql-server-mi.html">PostgreSQL mi SQL Server mı? İşletme Uygulamaları İçin Veritabanı Seçimi</a></li><li><a href="../blog/sql-nosql-farki.html">SQL ve NoSQL Arasındaki Fark: Projenize Hangi Veritabanı Uygun?</a></li></ul><aside class="ai-note" role="note"><p><strong>Editoryal not:</strong> Yapay zekâ desteğiyle hazırlanmış kısa teknik rehber. Bağımsız uzman incelemesi yapılmamıştır; uygulama koşullarını ve güncel belgeleri doğrulayın.</p></aside></article>
+<article class="prose"><p><strong>Kısa cevap:</strong> Sorgunun kaynak kullanımını ve operatörlerini farklı planlar arasında değerlendirmektir.</p><h2 id="uygulama">Nasıl uygulanır?</h2><p>Temsili parametrelerle gerçek plan, mantıksal okuma ve süreyi kaydedin; istatistik ve indeks etkisini inceleyin.</p><h2 id="kontrol">Riskler ve doğrulama</h2><p>Tek bir hızlı örnek üzerinden karar vermeyin; farklı veri dağılımlarında performans değişebilir.</p><h2 id="kabul">Uygulama kabulü</h2><p>Örneğin sorgu 10 kayıt döndürmesine rağmen yüz binlerce mantıksal okuma yapıyorsa planın tarama operatörlerini araştırın. İndeks ekledikten sonra yazma maliyetinin ve depolama büyüklüğünün de değiştiğini unutmayın.</p><section class="practical-guide"><h2 id="uygulamali-ornek">SQL Server için tekrar edilebilir plan karşılaştırması</h2><p>Aşağıdaki sorgu temsili bir sipariş tablosu kullanır; kendi şemanızla uyarlayın. Canlı üretim sunucusunda önbelleği zorla temizlemeyin. Test ortamında aynı veri dağılımı ve parametre seti ile karşılaştırma yapın.</p><pre><code>SET STATISTICS IO ON;
+SET STATISTICS TIME ON;
+
+SELECT OrderId, OrderDate, Total
+FROM dbo.Orders
+WHERE CustomerId = 42
+  AND OrderDate &gt;= '20260101';
+
+SET STATISTICS TIME OFF;
+SET STATISTICS IO OFF;</code></pre><p>SSMS'de gerçek yürütme planını açın. Mantıksal okumalar, CPU süresi, gerçek/tahmini satır farkı ve olası sort/hash spill uyarılarını kaydedin. Sorgunun döndürdüğü kolonlar ve filtreleri dikkate alarak bir indeks adayını değerlendirin; her eksik indeks önerisini doğrudan uygulamayın.</p><pre><code>-- Yalnızca test ortamında, mevcut indeksleri kontrol ettikten sonra
+CREATE INDEX IX_Orders_Customer_Date
+ON dbo.Orders (CustomerId, OrderDate)
+INCLUDE (Total);</code></pre><p>OrderId zaten kümelenmiş indeks anahtarıysa nonclustered indeks içinde mevcut olabilir; değilse kapsama ihtiyacını ayrıca inceleyin. İndeksin yazma yükünü ve depolama maliyetini de ölçün.</p><p>Ölçüm tablosunda farklı müşteri büyüklükleri için önce/sonra logical reads ve süreyi kaydedin. Gerçek veri olmadan yüzde performans artışı iddia etmeyin. Kaynak: <a href="https://learn.microsoft.com/en-us/sql/t-sql/statements/set-statistics-io-transact-sql">SET STATISTICS IO</a>.</p></section><h2 id="kaynaklar">İleri okuma ve dokümantasyon</h2><ul><li><a href="https://learn.microsoft.com/azure/architecture/" rel="noopener">Microsoft Azure Architecture Center</a> — konu alanına ilişkin temel dokümantasyon.</li><li><a href="sql-server-deadlock-teshisi.html">SQL Server deadlock teşhisi</a></li><li><a href="../blog/postgresql-mi-sql-server-mi.html">PostgreSQL mi SQL Server mı? İşletme Uygulamaları İçin Veritabanı Seçimi</a></li><li><a href="../blog/sql-nosql-farki.html">SQL ve NoSQL Arasındaki Fark: Projenize Hangi Veritabanı Uygun?</a></li></ul><aside class="ai-note" role="note"><p><strong>Editoryal not:</strong> Yapay zekâ desteğiyle hazırlanmış kısa teknik rehber. Bağımsız uzman incelemesi yapılmamıştır; uygulama koşullarını ve güncel belgeleri doğrulayın.</p></aside><p class="related-hub"><strong>Okuma dizisi:</strong> <a href="api-sql-dotnet-rehberleri.html">API, SQL Server ve .NET geliştirme</a> · <a href="editorial-politika.html">Yayın ilkeleri</a></p></article>
 <aside class="article-aside">
 <div class="aside-card">
 <div class="aside-author"><img alt="" decoding="async" height="48" src="../assets/images/my-avatar.webp" width="48"/><span><b>Furkan Kapukaya</b><small>Yazılım geliştirici</small></span></div>
@@ -133,7 +140,6 @@
 </footer>
 <script defer="" src="../assets/js/site.js?v=2026120502"></script>
 <script defer="" src="../assets/js/blog.js?v=2026120502"></script>
-
 <script defer="" src="../assets/js/ui.js?v=2026120502"></script>
 </body>
 </html>

@@ -1,12 +1,10 @@
 <!DOCTYPE html>
-
 <html lang="tr">
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://www.google-analytics.com https://*.google-analytics.com; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; form-action 'self'; frame-src 'none'; worker-src 'self'; manifest-src 'self'; media-src 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://www.google-analytics.com https://*.google-analytics.com; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; form-action 'self'; frame-src 'none'; worker-src 'self'; manifest-src 'self'; media-src 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests" http-equiv="Content-Security-Policy"/>
 <meta content="strict-origin-when-cross-origin" name="referrer"/>
-
 <title>SQL Server deadlock teşhisi | Furkan Kapukaya</title>
 <meta content="İşlemlerin birbirinin tuttuğu kaynakları beklemesi nedeniyle oluşan kilit döngüsünün incelenmesidir. Deadlock grafiğinde işlemleri, kilit sırasını ve sorguları belirleyin; tutarlı erişim sırası ve kısa transaction deneyin." name="description"/>
 <meta content="Kapukaya Development" name="author"/>
@@ -46,9 +44,6 @@
 <link href="../assets/css/fonts.css?v=2026120502" rel="stylesheet"/>
 <link href="../assets/css/chrome.css?v=2026120502" rel="stylesheet"/>
 <link href="../assets/css/site.css?v=2026120502" rel="stylesheet"/>
-
-
-
 <script defer="" src="../assets/js/analytics.js?v=2026120502"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "SQL Server deadlock teşhisi", "description": "İşlemlerin birbirinin tuttuğu kaynakları beklemesi nedeniyle oluşan kilit döngüsünün incelenmesidir. Deadlock grafiğinde işlemleri, kilit sırasını ve sorguları belirleyin; tutarlı erişim sırası ve kısa transaction deneyin.", "url": "https://kapukaya.dev/blog/sql-server-deadlock-teshisi.html", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://kapukaya.dev/blog/sql-server-deadlock-teshisi.html"}, "datePublished": "2026-12-05", "dateModified": "2026-12-05", "inLanguage": "tr", "articleSection": "Backend, API ve Veritabanı", "image": "https://kapukaya.dev/assets/images/blog/og/sql-server-deadlock-teshisi.jpg", "author": {"@type": "Organization", "name": "Kapukaya Development", "url": "https://kapukaya.dev/"}, "publisher": {"@type": "Organization", "name": "Kapukaya Development", "url": "https://kapukaya.dev/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Ana sayfa", "item": "https://kapukaya.dev/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://kapukaya.dev/blog/"}, {"@type": "ListItem", "position": 3, "name": "Backend, API ve Veritabanı", "item": "https://kapukaya.dev/blog/kategori/backend-api-veritabani.html"}, {"@type": "ListItem", "position": 4, "name": "SQL Server deadlock teşhisi", "item": "https://kapukaya.dev/blog/sql-server-deadlock-teshisi.html"}]}</script></head>
 <body>
@@ -73,7 +68,7 @@
 </div>
 </section>
 <div class="wrap article-layout">
-<article class="prose"><p><strong>Kısa cevap:</strong> İşlemlerin birbirinin tuttuğu kaynakları beklemesi nedeniyle oluşan kilit döngüsünün incelenmesidir.</p><h2 id="uygulama">Nasıl uygulanır?</h2><p>Deadlock grafiğinde işlemleri, kilit sırasını ve sorguları belirleyin; tutarlı erişim sırası ve kısa transaction deneyin.</p><h2 id="kontrol">Riskler ve doğrulama</h2><p>NOLOCK genel çözüm değildir; kirli okuma üretebilir. Düzeltmeyi eşzamanlı yük altında test edin.</p><h2 id="kabul">Uygulama kabulü</h2><p>İki test işlemi aynı ürün ve cari kaydını ters sırada kilitlemeye çalıştığında deadlock oluşabilir. İşlemleri aynı sıraya alıp tekrar ölçün; yeniden deneme gerekiyorsa yalnızca güvenle tekrarlanabilen işlemlerde kullanın.</p><h2 id="kaynaklar">İleri okuma ve dokümantasyon</h2><ul><li><a href="https://learn.microsoft.com/azure/architecture/" rel="noopener">Microsoft Azure Architecture Center</a> — konu alanına ilişkin temel dokümantasyon.</li><li><a href="sql-server-sorgu-plani-karsilastirma.html">SQL Server sorgu planı karşılaştırma</a></li><li><a href="../blog/transaction-acid.html">Transaction ve ACID: Veritabanında Ya Hep Ya Hiç</a></li><li><a href="../blog/postgresql-mi-sql-server-mi.html">PostgreSQL mi SQL Server mı? İşletme Uygulamaları İçin Veritabanı Seçimi</a></li></ul><aside class="ai-note" role="note"><p><strong>Editoryal not:</strong> Yapay zekâ desteğiyle hazırlanmış kısa teknik rehber. Bağımsız uzman incelemesi yapılmamıştır; uygulama koşullarını ve güncel belgeleri doğrulayın.</p></aside></article>
+<article class="prose"><p><strong>Kısa cevap:</strong> İşlemlerin birbirinin tuttuğu kaynakları beklemesi nedeniyle oluşan kilit döngüsünün incelenmesidir.</p><h2 id="uygulama">Nasıl uygulanır?</h2><p>Deadlock grafiğinde işlemleri, kilit sırasını ve sorguları belirleyin; tutarlı erişim sırası ve kısa transaction deneyin.</p><h2 id="kontrol">Riskler ve doğrulama</h2><p>NOLOCK genel çözüm değildir; kirli okuma üretebilir. Düzeltmeyi eşzamanlı yük altında test edin.</p><h2 id="kabul">Uygulama kabulü</h2><p>İki test işlemi aynı ürün ve cari kaydını ters sırada kilitlemeye çalıştığında deadlock oluşabilir. İşlemleri aynı sıraya alıp tekrar ölçün; yeniden deneme gerekiyorsa yalnızca güvenle tekrarlanabilen işlemlerde kullanın.</p><h2 id="kaynaklar">İleri okuma ve dokümantasyon</h2><ul><li><a href="https://learn.microsoft.com/azure/architecture/" rel="noopener">Microsoft Azure Architecture Center</a> — konu alanına ilişkin temel dokümantasyon.</li><li><a href="sql-server-sorgu-plani-karsilastirma.html">SQL Server sorgu planı karşılaştırma</a></li><li><a href="../blog/transaction-acid.html">Transaction ve ACID: Veritabanında Ya Hep Ya Hiç</a></li><li><a href="../blog/postgresql-mi-sql-server-mi.html">PostgreSQL mi SQL Server mı? İşletme Uygulamaları İçin Veritabanı Seçimi</a></li></ul><aside class="ai-note" role="note"><p><strong>Editoryal not:</strong> Yapay zekâ desteğiyle hazırlanmış kısa teknik rehber. Bağımsız uzman incelemesi yapılmamıştır; uygulama koşullarını ve güncel belgeleri doğrulayın.</p></aside><p class="related-hub"><strong>Okuma dizisi:</strong> <a href="api-sql-dotnet-rehberleri.html">API, SQL Server ve .NET geliştirme</a> · <a href="editorial-politika.html">Yayın ilkeleri</a></p></article>
 <aside class="article-aside">
 <div class="aside-card">
 <div class="aside-author"><img alt="" decoding="async" height="48" src="../assets/images/my-avatar.webp" width="48"/><span><b>Furkan Kapukaya</b><small>Yazılım geliştirici</small></span></div>
@@ -133,7 +128,6 @@
 </footer>
 <script defer="" src="../assets/js/site.js?v=2026120502"></script>
 <script defer="" src="../assets/js/blog.js?v=2026120502"></script>
-
 <script defer="" src="../assets/js/ui.js?v=2026120502"></script>
 </body>
 </html>
