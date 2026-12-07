@@ -552,3 +552,34 @@ html.a11y-motion .pc-win { transition: none; transform: none !important; }
 .pc__hello button { display: inline-flex; align-items: center; gap: 6px; padding: 7px 10px; border: 0; border-radius: 7px; background: hsla(0, 0%, 100%, .09); color: var(--k-white); font: 500 11px/1 var(--k-font); cursor: pointer; }
 .pc__hello button:first-child { background: var(--k-accent); color: var(--k-ink); }
 @media (max-width: 620px) { .pc__hello { left: 12px; right: 12px; top: auto; bottom: 12px; width: auto; } }
+
+/* V8: Özgeçmişten beslenen, erişilebilir referans vitrini. */
+.references-carousel { min-width: 0; }
+#home-references.references-track {
+  --reference-gap: 16px;
+  display: flex; gap: var(--reference-gap); overflow-x: auto;
+  scroll-snap-type: x mandatory; scroll-behavior: smooth;
+  overscroll-behavior-x: contain; scrollbar-width: thin;
+  padding: 4px 0 8px; min-width: 0; align-items: stretch;
+}
+#home-references .quote--reference {
+  flex: 0 0 calc((100% - 2 * var(--reference-gap)) / 3);
+  scroll-snap-align: start; border: 0 !important;
+  border-radius: 14px; background: var(--k-surface);
+  padding: 22px !important; min-width: 0; min-height: 126px;
+  justify-content: center; overflow-wrap: anywhere; gap: 5px;
+}
+#home-references .quote--reference b { font-size: 17px; line-height: 1.4; }
+#home-references .quote__title, #home-references .quote__company { display: block; }
+.references-carousel.is-enhanced .references-track { scrollbar-width: none; }
+.references-carousel.is-enhanced .references-track::-webkit-scrollbar { display: none; }
+.references-controls { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 14px; }
+.references-controls[hidden] { display: none; }
+.references-count { color: var(--k-dim); font-size: 13px; font-variant-numeric: tabular-nums; }
+.references-actions { display: flex; align-items: center; gap: 8px; }
+.references-button { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid var(--k-line); border-radius: 50%; background: var(--k-surface); color: var(--k-white); cursor: pointer; padding: 0; }
+.references-button:hover { color: var(--k-accent); border-color: var(--k-accent); }
+.references-button:focus-visible, .references-track:focus-visible { outline: 2px solid var(--k-accent); outline-offset: 2px; }
+@media(max-width: 840px) { #home-references .quote--reference { flex-basis: calc((100% - var(--reference-gap)) / 2); } }
+@media(max-width: 540px) { #home-references .quote--reference { flex-basis: 100%; } }
+@media(prefers-reduced-motion: reduce) { #home-references.references-track { scroll-behavior: auto; } }
