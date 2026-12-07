@@ -784,19 +784,11 @@ Tümü: https://chromewebstore.google.com/search/kapukaya.dev
 - [Kişisel veri silme talebi için sistem kontrol listesi](https://kapukaya.dev/blog/kisisel-veri-silme-talebi-icin-sistem-kontrol-listesi.html): Silme talebinin değerlendirilmesi verinin tüm kopyalarının ve geçerli saklama yükümlülüklerinin belirlenmesini gerektirir.
 
 
-## Türkiye ve dünya gündemi (7 Aralık 2026)
+## Teknoloji serileri
 
-- [50 seri arşivi](https://kapukaya.dev/blog/gundem.html): 10 kaynak kontrollü güncel açıklama ve 990 temel rehber (bağımsız editör incelemesi bekliyor). Canlı haber akışı değildir.
-- [Kasım 2026 enflasyonu: TÜİK verileri nasıl okunmalı](https://kapukaya.dev/blog/gundem-tufe-sepeti-ve-agirliklar-01-01.html): TÜİK, 3 Aralık 2026 tarihli Kasım bülteninde yıllık TÜFE artışını %30,08, aylık artışı %1,11 olarak açıkladı.
-- [TCMB 10 Aralık 2026 PPK toplantısı: karar öncesi takip rehberi](https://kapukaya.dev/blog/gundem-ppk-kararlari-02-01.html): TCMB’nin yayımladığı takvime göre 10 Aralık 2026 tarihinde PPK toplantısı, 17 Aralık tarihinde toplantı özeti planlanıyor.
-- [IMF Ekim 2026 dünya ekonomik görünümü: 2027 tahminleri](https://kapukaya.dev/blog/gundem-kuresel-buyume-tahminleri-03-01.html): IMF’nin Ekim 2026 görünümünde dünya büyümesi 2026 için %3,1, 2027 için %3,4 olarak öngörülüyor.
-- [Antalya COP31 sonrası: kabul edilen kararlar ve izleme gündemi](https://kapukaya.dev/blog/gundem-cop-kararlari-11-02.html): UNFCCC, 23 Kasım 2026 açıklamasında Antalya COP31 görüşmelerindeki ilerlemeyi ve başkanlık öncülüğündeki karar üzerinde uzlaşma sağlanamadığını bildirdi.
-- [IEA World Energy Outlook 2026: enerji dönüşümünün senaryoları](https://kapukaya.dev/blog/gundem-enerji-senaryolari-12-20.html): IEA’nın 2026 Dünya Enerji Görünümü, enerji ihtiyaçlarının karşılanmasında krizlerin politika tercihleri ve teknoloji bileşimini nasıl değiştirebileceğini inceliyor.
-- [2026 gıda güvenliği gündemi: Dünya Bankası fiyat izleme raporları](https://kapukaya.dev/blog/gundem-gida-fiyat-endeksleri-14-09.html): Dünya Bankasının Eylül 2026 gıda güvenliği güncellemesi, haziran sonrasında bazı tarımsal emtia fiyatlarındaki artışa ve gübre maliyetlerinin etkisine dikkat çekiyor.
+- [Teknoloji serileri](https://kapukaya.dev/blog/gundem.html): 17 seri, 295 teknik bölüm; temel rehberler bağımsız inceleme bekliyor.
 - [AB Yapay Zekâ Yasası: 2026 uygulama ve denetim gündemi](https://kapukaya.dev/blog/gundem-ab-ai-act-22-10.html): Avrupa Komisyonunun uygulama çerçevesi sayfası, bazı AI Act denetim yetkilerinin 2 Ağustos 2026 itibarıyla uygulanmaya başladığını belirtiyor.
 - [Google 2026 arama ve GEO gündemi: toplu AI içeriklerin kalite riski](https://kapukaya.dev/blog/gundem-spam-politikalari-33-18.html): Google Search Central’ın üretken AI içerik rehberi, kullanıcıya değer katmadan çok sayıda sayfa üretmenin ölçekli içerik kötüye kullanımı politikasını ihlal edebileceğini açıklıyor.
-- [2026 Dünya Kupası sonrası: turnuva sonuçları ve kalıcı analiz başlıkları](https://kapukaya.dev/blog/gundem-dunya-kupasi-formati-39-01.html): FIFA’nın resmi nihai sıralama açıklamasına göre İspanya, 2026 Dünya Kupası finalinde Arjantin’i uzatmalarda 1-0 yenerek şampiyon oldu.
-- [WMO 2026 iklim güncellemesi: sıcaklık anomalisi nasıl okunur?](https://kapukaya.dev/blog/gundem-iklim-normalleri-44-20.html): WMO’nun COP31 sırasında yayımladığı ara değerlendirmede Ocak–Eylül 2026 küresel sıcaklığı, 1850–1900 ortalamasının 1,47 °C üzerinde (±0,13 °C) hesaplandı.
 
 
 ## Konu merkezleri ve yayın ilkeleri
@@ -809,57 +801,90 @@ Tümü: https://chromewebstore.google.com/search/kapukaya.dev
 - [İşletme yazılımları ve dijital dönüşüm](https://kapukaya.dev/blog/isletme-yazilimlari-rehberleri.html): Excel’den özel yazılıma geçiş, teklif hazırlama, süreç analizi ve veri odaklı kararlar. Yatırım öncesinde ihtiyaç ve kabul ölçütlerini netleştirin.
 - [Yayın ilkeleri, kaynaklar ve düzeltmeler](https://kapukaya.dev/blog/editorial-politika.html): Kapukaya.dev içeriklerinin amacı, AI destekli üretim, kaynak doğrulama, güncelleme ve düzeltme ilkeleri.
 
-## Gündem serilerinin tam dizini
+## Teknoloji serilerinin tam dizini
 
-- [Türkiye ekonomisi – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-01.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
-- [Merkez bankaları ve para politikası – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-02.html): Toplantı sonrası takip; temel rehberler bağımsız inceleme bekliyor.
-- [Dünya ekonomisi – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-03.html): Çeyreklik takip; temel rehberler bağımsız inceleme bekliyor.
-- [Hane bütçesi ve finansal okuryazarlık – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-04.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
-- [Küresel ticaret ve lojistik – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-05.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
 - [Yapay zekâ gündemi – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-06.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
 - [AI ajanları ve otomasyon – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-07.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
 - [AI video stüdyosu – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-08.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
 - [AI görsel atölyesi – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-09.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
 - [Siber güvenlik gündemi – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-10.html): Haftalık takip; temel rehberler bağımsız inceleme bekliyor.
-- [İklim değişikliği ve COP31 – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-11.html): Yıllık ve zirve sonrası takip; temel rehberler bağımsız inceleme bekliyor.
-- [Enerji dönüşümü – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-12.html): Çeyreklik takip; temel rehberler bağımsız inceleme bekliyor.
-- [Elektrikli ulaşım – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-13.html): Çeyreklik takip; temel rehberler bağımsız inceleme bekliyor.
-- [Tarım ve gıda güvenliği – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-14.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
-- [Su yönetimi ve kuraklık – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-15.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
-- [Deprem ve afet hazırlığı – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-16.html): Mevsimlik ve olay sonrası takip; temel rehberler bağımsız inceleme bekliyor.
-- [Sağlık gündemi ve toplum sağlığı – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-17.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
-- [Eğitim ve öğrenme – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-18.html): Dönemlik takip; temel rehberler bağımsız inceleme bekliyor.
-- [İş hayatı ve geleceğin meslekleri – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-19.html): Çeyreklik takip; temel rehberler bağımsız inceleme bekliyor.
-- [Kamu yönetimi ve vatandaşlık – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-20.html): Haftalık takip; temel rehberler bağımsız inceleme bekliyor.
-- [Uluslararası ilişkiler – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-21.html): Haftalık takip; temel rehberler bağımsız inceleme bekliyor.
-- [Avrupa Birliği gündemi – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-22.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
+- [Dijital teknoloji mevzuatı – 5 bölüm](https://kapukaya.dev/blog/gundem-seri-22.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
 - [Dijital haklar ve KVKK – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-23.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
-- [Bilgi doğrulama ve medya okuryazarlığı – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-24.html): Haftalık takip; temel rehberler bağımsız inceleme bekliyor.
-- [Bilim ve uzay – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-25.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
-- [Bilimsel düşünme ve araştırma – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-26.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
-- [Çipler ve bilgi işlem donanımı – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-27.html): Çeyreklik takip; temel rehberler bağımsız inceleme bekliyor.
-- [İnternet ve telekomünikasyon – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-28.html): Çeyreklik takip; temel rehberler bağımsız inceleme bekliyor.
+- [Dijital içerik ve AI doğrulama – 6 bölüm](https://kapukaya.dev/blog/gundem-seri-24.html): Haftalık takip; temel rehberler bağımsız inceleme bekliyor.
+- [Çipler ve bilgi işlem donanımı – 19 bölüm](https://kapukaya.dev/blog/gundem-seri-27.html): Çeyreklik takip; temel rehberler bağımsız inceleme bekliyor.
+- [İnternet ve telekomünikasyon – 15 bölüm](https://kapukaya.dev/blog/gundem-seri-28.html): Çeyreklik takip; temel rehberler bağımsız inceleme bekliyor.
 - [Yazılım dünyası ve açık kaynak – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-29.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
 - [Veri merkezleri ve bulut – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-30.html): Çeyreklik takip; temel rehberler bağımsız inceleme bekliyor.
-- [KOBİ ve girişimcilik – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-31.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
-- [E-ticaret ve tüketici hakları – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-32.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
 - [Dijital pazarlama ve arama – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-33.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
-- [Bankacılık ve ödeme teknolojileri – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-34.html): Çeyreklik takip; temel rehberler bağımsız inceleme bekliyor.
-- [Konut ve şehir yaşamı – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-35.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
-- [Ulaşım ve şehircilik – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-36.html): Çeyreklik takip; temel rehberler bağımsız inceleme bekliyor.
-- [Turizm ve seyahat gündemi – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-37.html): Mevsimlik takip; temel rehberler bağımsız inceleme bekliyor.
-- [Kültür sanat ve yaratıcı ekonomi – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-38.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
-- [Spor gündemi ve futbol – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-39.html): Haftalık takip; temel rehberler bağımsız inceleme bekliyor.
-- [Olimpik sporlar ve aktif yaşam – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-40.html): Mevsimlik takip; temel rehberler bağımsız inceleme bekliyor.
-- [Nüfus ve toplum – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-41.html): Yıllık takip; temel rehberler bağımsız inceleme bekliyor.
-- [Doğa ve biyolojik çeşitlilik – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-42.html): Mevsimlik takip; temel rehberler bağımsız inceleme bekliyor.
-- [Döngüsel ekonomi ve atık – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-43.html): Çeyreklik takip; temel rehberler bağımsız inceleme bekliyor.
-- [İklim ve hava durumu okuryazarlığı – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-44.html): Haftalık takip; temel rehberler bağımsız inceleme bekliyor.
-- [Gıda kültürü ve mutfak – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-45.html): Mevsimlik takip; temel rehberler bağımsız inceleme bekliyor.
-- [Aile ve dijital yaşam – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-46.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
+- [Bankacılık ve ödeme teknolojileri – 17 bölüm](https://kapukaya.dev/blog/gundem-seri-34.html): Çeyreklik takip; temel rehberler bağımsız inceleme bekliyor.
 - [Erişilebilirlik ve kapsayıcı tasarım – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-47.html): Çeyreklik takip; temel rehberler bağımsız inceleme bekliyor.
 - [Veri analizi ve istatistik – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-48.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
-- [Oyun ve dijital eğlence – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-49.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
-- [Yıl sonu ve 2027 gündem takibi – 20 bölüm](https://kapukaya.dev/blog/gundem-seri-50.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
+- [Oyun geliştirme ve donanım – 13 bölüm](https://kapukaya.dev/blog/gundem-seri-49.html): Aylık takip; temel rehberler bağımsız inceleme bekliyor.
 
 - [English service overview](https://kapukaya.dev/en.html): Custom .NET software and business automation services. Blog articles are in Turkish.
+
+
+## Yeni teknik okuma serileri (V7)
+
+- [58 yeni seri](https://kapukaya.dev/blog/okuma-serileri.html): 1.566 kısa ders; toplam 2.489 blog. AI destekli içerikler, bağımsız editoryal doğrulama bekliyor.
+- [C# ile sağlam uygulamalar](https://kapukaya.dev/blog/okuma-c-ile-saglam-uygulamalar.html): Bir sipariş takip uygulamasında türleri, koleksiyonları ve hata akışını güvenli biçimde tasarlamak. 27 bölüm.
+- [ASP.NET Core servis atölyesi](https://kapukaya.dev/blog/okuma-asp-net-core-servis-atolyesi.html): Bir ürün kataloğu API'sini geliştirme ortamından güvenli dağıtıma taşımak. 27 bölüm.
+- [SQL Server sorgu laboratuvarı](https://kapukaya.dev/blog/okuma-sql-server-sorgu-laboratuvari.html): Stok ve sipariş tablolarında doğru sonuç ile sorgu performansını birlikte geliştirmek. 27 bölüm.
+- [Python otomasyon atölyesi](https://kapukaya.dev/blog/okuma-python-otomasyon-atolyesi.html): Bir klasöre düşen CSV dosyalarını doğrulayan ve rapor üreten otomasyon geliştirmek. 27 bölüm.
+- [JavaScript tarayıcı programlama](https://kapukaya.dev/blog/okuma-javascript-tarayici-programlama.html): Bir filtrelenebilir ürün listesini erişilebilir ve hızlı bir tarayıcı uygulamasına çevirmek. 27 bölüm.
+- [TypeScript ile güvenli istemci](https://kapukaya.dev/blog/okuma-typescript-ile-guvenli-istemci.html): Bir müşteri panelinin API modellerini ve durum yönetimini tip güvenli hale getirmek. 27 bölüm.
+- [HTML CSS responsive tasarım](https://kapukaya.dev/blog/okuma-html-css-responsive-tasarim.html): Bir kurumsal sitenin telefon ve masaüstünde taşmayan, okunabilir arayüzünü kurmak. 27 bölüm.
+- [React bileşen mimarisi](https://kapukaya.dev/blog/okuma-react-bilesen-mimarisi.html): Bir görev takip panelinde durum, olaylar ve veri akışını öngörülebilir kurmak. 27 bölüm.
+- [Git ve sürüm kontrolü](https://kapukaya.dev/blog/okuma-git-ve-surum-kontrolu.html): Bir ekip projesinde güvenli değişiklik, inceleme ve geri dönüş akışı kurmak. 27 bölüm.
+- [Docker uygulama paketleme](https://kapukaya.dev/blog/okuma-docker-uygulama-paketleme.html): Bir web servisini taşınabilir ve ölçülebilir container olarak hazırlamak. 27 bölüm.
+- [Linux sunucu yönetimi](https://kapukaya.dev/blog/okuma-linux-sunucu-yonetimi.html): Bir Linux servisinin kurulum, çalışma, izleme ve güvenli bakımını öğrenmek. 27 bölüm.
+- [Windows ve IIS işletimi](https://kapukaya.dev/blog/okuma-windows-ve-iis-isletimi.html): Windows üzerinde çalışan bir web uygulamasının kesintisiz ve güvenli işletimi. 27 bölüm.
+- [Ağ temelleri ve sorun giderme](https://kapukaya.dev/blog/okuma-ag-temelleri-ve-sorun-giderme.html): Bir küçük ofis ağında bağlantı hatalarını katmanlar halinde çözmek. 27 bölüm.
+- [Bilgisayar donanımı seçimi](https://kapukaya.dev/blog/okuma-bilgisayar-donanimi-secimi.html): Bir yazılım geliştirme bilgisayarını gerçek iş yüküne göre değerlendirmek. 27 bölüm.
+- [Yapay zekâ model değerlendirme](https://kapukaya.dev/blog/okuma-yapay-zeka-model-degerlendirme.html): Metin üreten bir modeli Türkçe teknik destek senaryolarında sistematik değerlendirmek. 27 bölüm.
+- [RAG ve kurumsal belge arama](https://kapukaya.dev/blog/okuma-rag-ve-kurumsal-belge-arama.html): Teknik destek dokümanlarından kaynak gösteren bir soru cevap sistemi kurmak. 27 bölüm.
+- [AI video üretim laboratuvarı](https://kapukaya.dev/blog/okuma-ai-video-uretim-laboratuvari.html): Bir teknoloji ürününün kısa tanıtım videosunu üretim planı ve kurgu ile hazırlamak. 27 bölüm.
+- [AI görsel tasarım laboratuvarı](https://kapukaya.dev/blog/okuma-ai-gorsel-tasarim-laboratuvari.html): Yazılım ürününün blog ve web görsel dilini tutarlı sentetik görsellerle kurmak. 27 bölüm.
+- [PostgreSQL veri modelleme](https://kapukaya.dev/blog/okuma-postgresql-veri-modelleme.html): Çok kullanıcılı bir rezervasyon uygulamasının veritabanını tasarlamak. 27 bölüm.
+- [SQLite yerel uygulamalar](https://kapukaya.dev/blog/okuma-sqlite-yerel-uygulamalar.html): İnternet bağlantısı kesilse de çalışan bir masaüstü kayıt uygulaması geliştirmek. 27 bölüm.
+- [Redis ve önbellek](https://kapukaya.dev/blog/okuma-redis-ve-onbellek.html): Yoğun okunan katalog verisinde tutarlılık ve hız dengesini kurmak. 27 bölüm.
+- [REST API sözleşme tasarımı](https://kapukaya.dev/blog/okuma-rest-api-sozlesme-tasarimi.html): Bir stok API'sini farklı istemcilerin tutarlı kullanabileceği şekilde tasarlamak. 27 bölüm.
+- [Entity Framework Core veri erişimi](https://kapukaya.dev/blog/okuma-entity-framework-core-veri-erisimi.html): Bir kurumsal uygulamada sorgu ve kayıt işlemlerini öngörülebilir yönetmek. 27 bölüm.
+- [.NET Framework modernizasyonu](https://kapukaya.dev/blog/okuma-net-framework-modernizasyonu.html): Eski bir .NET Framework iş uygulamasını kesintisiz geliştirme ve geçişe hazırlamak. 27 bölüm.
+- [WPF ve masaüstü arayüzü](https://kapukaya.dev/blog/okuma-wpf-ve-masaustu-arayuzu.html): Windows stok uygulamasında MVVM ve duyarlı kullanıcı arayüzü oluşturmak. 27 bölüm.
+- [Java uygulama geliştirme](https://kapukaya.dev/blog/okuma-java-uygulama-gelistirme.html): Bir Java kütüphane yönetim uygulamasında dil ve nesne tasarımı öğrenmek. 27 bölüm.
+- [Go ile servis programlama](https://kapukaya.dev/blog/okuma-go-ile-servis-programlama.html): Bir hafif dosya işleme HTTP servisini Go ile geliştirmek. 27 bölüm.
+- [Rust ile bellek güvenliği](https://kapukaya.dev/blog/okuma-rust-ile-bellek-guvenligi.html): Bir komut satırı veri dönüştürme aracında sahiplik ve güvenli hata yönetimi öğrenmek. 27 bölüm.
+- [Kotlin Android temelleri](https://kapukaya.dev/blog/okuma-kotlin-android-temelleri.html): Bir mobil görev uygulamasının ekran ve veri katmanını geliştirmek. 27 bölüm.
+- [PHP ve Laravel uygulama geliştirme](https://kapukaya.dev/blog/okuma-php-ve-laravel-uygulama-gelistirme.html): Bir iş talebi yönetim panelini PHP ekosistemiyle geliştirmek. 27 bölüm.
+- [Node.js servis geliştirme](https://kapukaya.dev/blog/okuma-node-js-servis-gelistirme.html): Bir bildirim servisinin olay döngüsü ve kaynak yönetimini öğrenmek. 27 bölüm.
+- [Vue uygulama atölyesi](https://kapukaya.dev/blog/okuma-vue-uygulama-atolyesi.html): Bir iş yönetim ekranını Vue bileşenleriyle geliştirmek. 27 bölüm.
+- [Web erişilebilirlik laboratuvarı](https://kapukaya.dev/blog/okuma-web-erisilebilirlik-laboratuvari.html): Bir form ve blog arayüzünü farklı erişim ihtiyaçlarına uygun hale getirmek. 27 bölüm.
+- [Web performans mühendisliği](https://kapukaya.dev/blog/okuma-web-performans-muhendisligi.html): Bir statik kurumsal sitede ölçülebilir açılış ve etkileşim iyileştirmesi yapmak. 27 bölüm.
+- [Teknik SEO ve arama görünürlüğü](https://kapukaya.dev/blog/okuma-teknik-seo-ve-arama-gorunurlugu.html): Bir teknik içerik sitesinin taranabilirliğini ve bilgi mimarisini geliştirmek. 27 bölüm.
+- [Kubernetes uygulama işletimi](https://kapukaya.dev/blog/okuma-kubernetes-uygulama-isletimi.html): Bir HTTP uygulamasını kontrollü dağıtım ve gözlemle cluster ortamında çalıştırmak. 27 bölüm.
+- [CI CD ve yayın mühendisliği](https://kapukaya.dev/blog/okuma-ci-cd-ve-yayin-muhendisligi.html): Bir web uygulamasını test ve onay kapılarıyla tekrar üretilebilir yayınlamak. 27 bölüm.
+- [Bulut mimarisi ve Azure](https://kapukaya.dev/blog/okuma-bulut-mimarisi-ve-azure.html): Bir küçük işletme uygulamasının güvenilir ve maliyeti izlenebilir bulut mimarisini kurmak. 27 bölüm.
+- [Siber güvenlik savunma laboratuvarı](https://kapukaya.dev/blog/okuma-siber-guvenlik-savunma-laboratuvari.html): Küçük bir yazılım işletmesinde temel koruma ve olay hazırlığı oluşturmak. 27 bölüm.
+- [Kimlik ve erişim mimarisi](https://kapukaya.dev/blog/okuma-kimlik-ve-erisim-mimarisi.html): Bir kurumsal uygulamanın kullanıcı oturumu ve kaynak erişimini güvenli tasarlamak. 27 bölüm.
+- [Güvenli web geliştirme](https://kapukaya.dev/blog/okuma-guvenli-web-gelistirme.html): Bir müşteri portalını yetkilendirilmiş test ortamında güvenlik kontrolleriyle geliştirmek. 27 bölüm.
+- [Veri mühendisliği ve ETL](https://kapukaya.dev/blog/okuma-veri-muhendisligi-ve-etl.html): Satış verisini farklı sistemlerden güvenilir raporlama tablosuna taşımak. 27 bölüm.
+- [Power BI ve analitik model](https://kapukaya.dev/blog/okuma-power-bi-ve-analitik-model.html): Bir satış raporunu doğru veri modeli ve ölçülerle geliştirmek. 27 bölüm.
+- [ERP ve stok yazılımı](https://kapukaya.dev/blog/okuma-erp-ve-stok-yazilimi.html): Çok depolu bir işletmenin stok hareketlerini doğru ve denetlenebilir modellemek. 27 bölüm.
+- [Mesaj kuyrukları ve olay mimarisi](https://kapukaya.dev/blog/okuma-mesaj-kuyruklari-ve-olay-mimarisi.html): Sipariş olaylarını güvenilir biçimde farklı servisler arasında taşımak. 27 bölüm.
+- [Test otomasyonu ve kalite](https://kapukaya.dev/blog/okuma-test-otomasyonu-ve-kalite.html): Bir sipariş uygulamasında hataları erken yakalayan test katmanları oluşturmak. 27 bölüm.
+- [Gözlemlenebilirlik ve SRE](https://kapukaya.dev/blog/okuma-gozlemlenebilirlik-ve-sre.html): Bir uygulamanın hata ve gecikme nedenini kanıtla izlemek. 27 bölüm.
+- [Chrome uzantısı geliştirme](https://kapukaya.dev/blog/okuma-chrome-uzantisi-gelistirme.html): Tarayıcıda çalışan bir kişisel görev yardımcısını minimum yetkiyle geliştirmek. 27 bölüm.
+- [IoT ve gömülü sistemler](https://kapukaya.dev/blog/okuma-iot-ve-gomulu-sistemler.html): Bir sıcaklık sensörünün güvenilir ölçüm ve veri gönderim hattını kurmak. 27 bölüm.
+- [Oyun geliştirme ve grafik](https://kapukaya.dev/blog/okuma-oyun-gelistirme-ve-grafik.html): Basit iki boyutlu bir oyunun hareket, sahne ve performans sistemlerini tasarlamak. 27 bölüm.
+- [Veri yapıları ve algoritmalar](https://kapukaya.dev/blog/okuma-veri-yapilari-ve-algoritmalar.html): Küçük veri işleme problemlerinde uygun algoritmayı ölçerek seçmek. 27 bölüm.
+- [AI ajanları ile kontrollü otomasyon](https://kapukaya.dev/blog/okuma-ai-ajanlari-ile-kontrollu-otomasyon.html): Bir destek talebini sınıflandıran ve insan onayına sunan ajan iş akışı tasarlamak. 27 bölüm.
+- [Yerel LLM ve AI donanımı](https://kapukaya.dev/blog/okuma-yerel-llm-ve-ai-donanimi.html): Bir geliştirme bilgisayarında yerel dil modeli çalıştırmak için kaynak ve kaliteyi ölçmek. 27 bölüm.
+- [AI ses ve medya işleme](https://kapukaya.dev/blog/okuma-ai-ses-ve-medya-isleme.html): Bir yazılım eğitim videosunun ses, altyazı ve medya çıktısını hazırlamak. 27 bölüm.
+- [Pandas veri analizi](https://kapukaya.dev/blog/okuma-pandas-veri-analizi.html): Bir CSV satış veri setinde temizleme, gruplama ve doğrulanmış rapor üretmek. 27 bölüm.
+- [Excel ve iş uygulaması entegrasyonu](https://kapukaya.dev/blog/okuma-excel-ve-is-uygulamasi-entegrasyonu.html): İşletmede Excel ile veri alışverişini güvenli ve tekrar edilebilir hale getirmek. 27 bölüm.
+- [Yazılım mimarisi ve tasarım kalıpları](https://kapukaya.dev/blog/okuma-yazilim-mimarisi-ve-tasarim-kaliplari.html): Bir büyüyen sipariş sisteminin bileşen sınırlarını ve bağımlılıklarını iyileştirmek. 27 bölüm.
+- [Depolama ve yedekleme teknolojileri](https://kapukaya.dev/blog/okuma-depolama-ve-yedekleme-teknolojileri.html): Bir küçük sunucu ortamında veri dayanıklılığı ve kurtarma hedeflerini tasarlamak. 27 bölüm.
+
+- [Blog arşivi](https://kapukaya.dev/blog/): 104 taranabilir arşiv sayfası.
+- [Sitemap](https://kapukaya.dev/sitemap.xml): kanonik içerik URL’leri.

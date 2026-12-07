@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+
+<html lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://www.google-analytics.com https://*.google-analytics.com; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; form-action 'self'; frame-src 'none'; worker-src 'self'; manifest-src 'self'; media-src 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests" http-equiv="Content-Security-Policy"/>
+<meta content="strict-origin-when-cross-origin" name="referrer"/>
+<title>RAID 6: Depolama ve yedekleme teknolojileri – bölüm 7 | Furkan Kapukaya</title>
+<meta content="Çift parity kapasite ve dayanıklılık farkını hesaplayın." name="description"/>
+<meta content="Kapukaya.dev editoryal içerik" name="author"/>
+<meta content="index, follow, max-image-preview:large, max-snippet:-1" name="robots"/>
+<meta content="#121212" name="theme-color"/>
+<meta content="dark" name="color-scheme"/>
+<meta content="telephone=no" name="format-detection"/>
+<script src="../assets/js/boot-head.js?v=2026120502"></script>
+<link href="https://kapukaya.dev/blog/ders-depolama-ve-yedekleme-teknolojileri-07-raid-6.html" rel="canonical"/>
+<link href="https://kapukaya.dev/blog/ders-depolama-ve-yedekleme-teknolojileri-07-raid-6.html" hreflang="tr" rel="alternate"/>
+<link href="https://kapukaya.dev/blog/ders-depolama-ve-yedekleme-teknolojileri-07-raid-6.html" hreflang="x-default" rel="alternate"/>
+<meta content="article" property="og:type"/>
+<meta content="tr_TR" property="og:locale"/>
+<meta content="Furkan Kapukaya" property="og:site_name"/>
+<meta content="RAID 6: Depolama ve yedekleme teknolojileri – bölüm 7 | Furkan Kapukaya" property="og:title"/>
+<meta content="Çift parity kapasite ve dayanıklılık farkını hesaplayın." property="og:description"/>
+<meta content="https://kapukaya.dev/blog/ders-depolama-ve-yedekleme-teknolojileri-07-raid-6.html" property="og:url"/>
+<meta content="https://kapukaya.dev/assets/images/blog/okuma/depolama-ve-yedekleme-teknolojileri.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Depolama ve yedekleme teknolojileri kapak görseli" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="@furkankapukayaa" name="twitter:creator"/>
+<meta content="RAID 6: Depolama ve yedekleme teknolojileri – bölüm 7 | Furkan Kapukaya" name="twitter:title"/>
+<meta content="Çift parity kapasite ve dayanıklılık farkını hesaplayın." name="twitter:description"/>
+<meta content="https://kapukaya.dev/assets/images/blog/okuma/depolama-ve-yedekleme-teknolojileri.jpg" name="twitter:image"/>
+<link href="../assets/images/favicon.ico" rel="icon" sizes="32x32"/>
+<link href="../assets/images/icons/icon-192.png" rel="icon" sizes="192x192" type="image/png"/>
+<link href="../assets/images/icons/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="../site.webmanifest" rel="manifest"/>
+<link href="../llms.txt" rel="alternate" title="LLM özeti" type="text/plain"/>
+<link href="../feed.xml" rel="alternate" title="Furkan Kapukaya Blog" type="application/rss+xml"/>
+<link as="font" crossorigin="" href="../assets/fonts/poppins-latin-400-normal.woff2" rel="preload" type="font/woff2"/>
+<link href="../assets/css/fonts.css?v=2026120502" rel="stylesheet"/>
+<link href="../assets/css/chrome.css?v=2026120502" rel="stylesheet"/>
+<link href="../assets/css/site.css?v=20261207v7" rel="stylesheet"/>
+<script defer="" src="../assets/js/analytics.js?v=2026120502"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://kapukaya.dev/blog/ders-depolama-ve-yedekleme-teknolojileri-07-raid-6.html#article","headline":"RAID 6: Depolama ve yedekleme teknolojileri","description":"Çift parity kapasite ve dayanıklılık farkını hesaplayın.","url":"https://kapukaya.dev/blog/ders-depolama-ve-yedekleme-teknolojileri-07-raid-6.html","mainEntityOfPage":"https://kapukaya.dev/blog/ders-depolama-ve-yedekleme-teknolojileri-07-raid-6.html","inLanguage":"tr","datePublished":"2026-12-07","dateModified":"2026-12-07","image":["https://kapukaya.dev/assets/images/blog/okuma/depolama-ve-yedekleme-teknolojileri.jpg"],"author":{"@type":"Organization","name":"Kapukaya.dev editoryal içerik","url":"https://kapukaya.dev/blog/editorial-politika.html"},"publisher":{"@type":"Person","name":"Furkan Kapukaya","url":"https://kapukaya.dev/hakkimda.html"},"articleSection":"Sunucu, Bulut ve DevOps","isPartOf":{"@type":"CollectionPage","name":"Depolama ve yedekleme teknolojileri","url":"https://kapukaya.dev/blog/okuma-depolama-ve-yedekleme-teknolojileri.html"},"position":7},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana sayfa","item":"https://kapukaya.dev/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://kapukaya.dev/blog/"},{"@type":"ListItem","position":3,"name":"Okuma serileri","item":"https://kapukaya.dev/blog/okuma-serileri.html"},{"@type":"ListItem","position":4,"name":"Depolama ve yedekleme teknolojileri","item":"https://kapukaya.dev/blog/okuma-depolama-ve-yedekleme-teknolojileri.html"},{"@type":"ListItem","position":5,"name":"RAID 6","item":"https://kapukaya.dev/blog/ders-depolama-ve-yedekleme-teknolojileri-07-raid-6.html"}]}]}</script><meta content="Depolama ve yedekleme teknolojileri kapak görseli" name="twitter:image:alt"/><meta property="article:published_time" content="2026-12-07"/><meta property="article:modified_time" content="2026-12-07"/></head><body><a class="skip-link" href="#icerik">İçeriğe geç</a><header class="k-header">
+<div class="k-header__inner">
+<a aria-label="Furkan Kapukaya, ana sayfa" class="k-brand" href="../">
+<span aria-hidden="true" class="k-brand__mark">FK</span>
+<span><span class="k-brand__name">Furkan Kapukaya</span><span class="k-brand__role">Kapukaya Development</span></span>
+</a>
+<button aria-controls="k-nav" aria-expanded="false" aria-label="Menüyü aç" class="k-menu-btn" type="button"><i aria-hidden="true" class="fa-solid fa-bars"></i></button>
+<nav aria-label="Ana menü" class="k-nav" id="k-nav"><a href="../#hizmetler">Hizmetler</a><a href="../#isler">İşler</a><a href="../#surec">Süreç</a><a href="../hakkimda.html">Hakkımda</a><a aria-current="page" href="../blog/">Blog</a><a class="k-nav__cta" href="../#iletisim">Teklif isteyin</a></nav>
+</div>
+</header><main id="icerik"><section class="page-hero article-hero article-hero--devops"><div class="wrap"><nav class="crumbs" aria-label="Konum"><a href="../">Ana sayfa</a> / <a href="./">Blog</a> / <a href="okuma-serileri.html">Okuma serileri</a> / <a href="okuma-depolama-ve-yedekleme-teknolojileri.html">Depolama ve yedekleme teknolojileri</a></nav><div class="art-meta"><a class="art-cat" href="kategori/sunucu-bulut-devops.html">Sunucu, Bulut ve DevOps</a><span>Bölüm 7/27</span><span>Temel</span><time datetime="2026-12-07">7 Aralık 2026</time><button class="art-save" data-save type="button" hidden><i class="fa-regular fa-bookmark" aria-hidden="true"></i><span>Kaydet</span></button></div><h1>RAID 6: Depolama ve yedekleme teknolojileri</h1><p class="page-hero__lead">Çift parity kapasite ve dayanıklılık farkını hesaplayın.</p></div></section><div class="wrap article-layout"><article class="prose"><figure class="v7-cover"><img src="../assets/images/blog/okuma/depolama-ve-yedekleme-teknolojileri.webp" alt="Depolama ve yedekleme teknolojileri teknik okuma serisi kapak görseli" width="1200" height="630" decoding="async" fetchpriority="high"/><figcaption>Teknik okuma serisi · 7. bölüm</figcaption></figure><p><strong>Temel kural:</strong> Çift parity kapasite ve dayanıklılık farkını hesaplayın.</p><h2 id="baglam">Proje bağlamı</h2><p>Bir küçük sunucu ortamında veri dayanıklılığı ve kurtarma hedeflerini tasarlamak. Bu bölümün konusu <strong>RAID 6</strong>. Serinin bu aşaması: kavramları tanıma ve temel kurallar.</p><h2 id="deney">Uygulama ve doğrulama</h2><p>“RAID 6” için küçük bir örnek oluşturun, tek adımı değiştirerek davranışı gözlemleyin. Hangi koşulda kuralın işe yaradığını ve hangi koşulda farklı bir yaklaşım gerektiğini kaydedin.</p><p><strong>Çalışma notu:</strong> Deneyde kullandığınız sürüm, girdi ve beklenen sonuçla birlikte gerçek çıktıyı kaydedin. Örnekleri üretim sisteminde değil, uygun test ortamında uygulayın.</p><h2 id="sonraki">Okuma yolunda devam edin</h2><p>Bir sonraki durak: <a href="ders-depolama-ve-yedekleme-teknolojileri-08-raid-10.html">RAID 10</a>. <a href="okuma-depolama-ve-yedekleme-teknolojileri.html">27 bölümlük okuma planı</a>.</p><nav class="v7-next" aria-label="Seride gezinme"><a href="ders-depolama-ve-yedekleme-teknolojileri-06-raid-5.html"><small>Önceki bölüm</small><br/>RAID 5</a><a href="ders-depolama-ve-yedekleme-teknolojileri-08-raid-10.html"><small>Sonraki bölüm</small><br/>RAID 10</a></nav><h2 id="kaynak">Dokümantasyon ve ileri okuma</h2><p><a href="https://learn.microsoft.com/windows-server/storage/" rel="noopener noreferrer">learn.microsoft.com — ilgili teknoloji dokümantasyonu</a>. Bu bağlantı serinin başlangıç kaynağıdır; kullanılan sürümün ilgili bölümünü kontrol edin.</p><aside class="ai-note v7-source-note" role="note"><strong>Kapukaya.dev editoryal içerik:</strong> Yapay zekâ destekli kısa teknik ders. Uygulama ve kaynak kontrolü okuyucunun sürümüne göre yapılmalıdır; bağımsız uzman incelemesi tamamlanmamıştır. <a href="editorial-politika.html">Yayın ilkeleri</a>.</aside></article><aside class="article-aside"><div class="aside-card"><b class="aside-title">Depolama ve yedekleme teknolojileri</b><p>7/27 · Temel</p><div class="path-box" data-steps="ders-depolama-ve-yedekleme-teknolojileri-01-hdd-ve-ssd ders-depolama-ve-yedekleme-teknolojileri-02-iops ders-depolama-ve-yedekleme-teknolojileri-03-throughput ders-depolama-ve-yedekleme-teknolojileri-04-latency ders-depolama-ve-yedekleme-teknolojileri-05-raid-1 ders-depolama-ve-yedekleme-teknolojileri-06-raid-5 ders-depolama-ve-yedekleme-teknolojileri-07-raid-6 ders-depolama-ve-yedekleme-teknolojileri-08-raid-10 ders-depolama-ve-yedekleme-teknolojileri-09-smart ders-depolama-ve-yedekleme-teknolojileri-10-trim ders-depolama-ve-yedekleme-teknolojileri-11-ntfs-ve-refs ders-depolama-ve-yedekleme-teknolojileri-12-nas ders-depolama-ve-yedekleme-teknolojileri-13-san ders-depolama-ve-yedekleme-teknolojileri-14-smb ders-depolama-ve-yedekleme-teknolojileri-15-nfs ders-depolama-ve-yedekleme-teknolojileri-16-snapshot ders-depolama-ve-yedekleme-teknolojileri-17-full-backup ders-depolama-ve-yedekleme-teknolojileri-18-incremental-backup ders-depolama-ve-yedekleme-teknolojileri-19-differential-backup ders-depolama-ve-yedekleme-teknolojileri-20-rpo ders-depolama-ve-yedekleme-teknolojileri-21-rto ders-depolama-ve-yedekleme-teknolojileri-22-offsite-backup ders-depolama-ve-yedekleme-teknolojileri-23-backup-encryption ders-depolama-ve-yedekleme-teknolojileri-24-retention-policy ders-depolama-ve-yedekleme-teknolojileri-25-restore-drill ders-depolama-ve-yedekleme-teknolojileri-26-capacity-planning ders-depolama-ve-yedekleme-teknolojileri-27-backup-monitoring"><div class="path-box__bar"><i data-path-fill style="width:0%"></i></div><small data-path-txt>0 / 27 yazı okundu</small></div><a class="link-more" href="okuma-depolama-ve-yedekleme-teknolojileri.html">Tüm bölümler</a></div><div class="aside-card"><b class="aside-title">İçindekiler</b><ul class="aside-cats"><li><a href="#baglam">Proje bağlamı</a></li><li><a href="#deney">Uygulama ve doğrulama</a></li><li><a href="#sonraki">Okuma yolu</a></li><li><a href="#kaynak">Dokümantasyon</a></li></ul></div><div class="aside-card"><a href="okuma-serileri.html">Bütün okuma serileri</a><br/><a href="../#iletisim">Yazılım hizmetleri hakkında iletişim</a></div></aside></div></main><footer class="k-footer">
+<div class="k-footer__inner">
+<div>
+<a class="k-brand" href="../"><span aria-hidden="true" class="k-brand__mark">FK</span><span><span class="k-brand__name">Furkan Kapukaya</span><span class="k-brand__role">Kapukaya Development</span></span></a>
+<p class="k-footer__slogan">Fikirden, her gün kullanılan yazılıma.</p>
+<p>Masaüstü, web ve konsol uygulamalarıyla işletmelerin günlük süreçlerini kolaylaştıran, sade ve güvenilir yazılım çözümleri.</p>
+<div class="k-footer__social"><a aria-label="LinkedIn" href="https://www.linkedin.com/in/furkankapukayaa" rel="me noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-linkedin-in"></i></a><a aria-label="GitHub" href="https://github.com/furkankapukayaa" rel="me noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-github"></i></a><a aria-label="Instagram" href="https://www.instagram.com/furkankapukayaa" rel="me noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-instagram"></i></a><a aria-label="X" href="https://twitter.com/furkankapukayaa" rel="me noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-x-twitter"></i></a><a aria-label="YouTube" href="https://www.youtube.com/channel/UCwBs0J59FuWuStJIcgFgm5Q" rel="me noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-youtube"></i></a></div>
+</div>
+<div>
+<h2>Site</h2>
+<ul>
+<li><a href="../#hizmetler">Hizmetler</a></li>
+<li><a href="../#isler">İşler</a></li>
+<li><a href="../hakkimda.html">Hakkımda</a></li>
+<li><a href="../blog/">Blog</a></li>
+</ul>
+</div>
+<div>
+<h2>İletişim</h2>
+<ul>
+<li><a href="mailto:info@kapukaya.dev">info@kapukaya.dev</a></li>
+<li><a href="../#iletisim">Teklif formu</a></li>
+<li>İstanbul, Türkiye</li>
+</ul>
+</div>
+</div>
+<div class="k-footer__bottom">
+<span>© <span data-year="">2026</span> Furkan Kapukaya</span>
+<nav aria-label="Yasal bilgiler" class="k-footer__legal"><a href="../privacy.html">Gizlilik</a><a href="../kvkk-aydinlatma-metni.html">KVKK aydınlatma</a><a href="../cerez-politikasi.html">Çerez politikası</a><button data-consent-open="" type="button">Çerez tercihleri</button><a href="../guvenlik.html">Güvenlik</a><a href="../kullanim-kosullari.html">Kullanım koşulları</a><a href="../acik-riza-metni.html">Açık rıza</a><a href="../veri-sahibi-basvuru.html">KVKK başvurusu</a></nav>
+</div>
+</footer><script defer="" src="../assets/js/site.js?v=20261207v7"></script><script defer="" src="../assets/js/blog.js?v=2026120502"></script><script defer="" src="../assets/js/ui.js?v=2026120502"></script></body></html>

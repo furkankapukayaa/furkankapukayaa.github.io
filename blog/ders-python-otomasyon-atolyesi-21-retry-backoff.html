@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+
+<html lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://www.google-analytics.com https://*.google-analytics.com; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; form-action 'self'; frame-src 'none'; worker-src 'self'; manifest-src 'self'; media-src 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests" http-equiv="Content-Security-Policy"/>
+<meta content="strict-origin-when-cross-origin" name="referrer"/>
+<title>Retry backoff: Python otomasyon atölyesi – bölüm 21 | Furkan Kapukaya</title>
+<meta content="Geçici hatalarda sınırlı gecikmeli tekrar deneyin." name="description"/>
+<meta content="Kapukaya.dev editoryal içerik" name="author"/>
+<meta content="index, follow, max-image-preview:large, max-snippet:-1" name="robots"/>
+<meta content="#121212" name="theme-color"/>
+<meta content="dark" name="color-scheme"/>
+<meta content="telephone=no" name="format-detection"/>
+<script src="../assets/js/boot-head.js?v=2026120502"></script>
+<link href="https://kapukaya.dev/blog/ders-python-otomasyon-atolyesi-21-retry-backoff.html" rel="canonical"/>
+<link href="https://kapukaya.dev/blog/ders-python-otomasyon-atolyesi-21-retry-backoff.html" hreflang="tr" rel="alternate"/>
+<link href="https://kapukaya.dev/blog/ders-python-otomasyon-atolyesi-21-retry-backoff.html" hreflang="x-default" rel="alternate"/>
+<meta content="article" property="og:type"/>
+<meta content="tr_TR" property="og:locale"/>
+<meta content="Furkan Kapukaya" property="og:site_name"/>
+<meta content="Retry backoff: Python otomasyon atölyesi – bölüm 21 | Furkan Kapukaya" property="og:title"/>
+<meta content="Geçici hatalarda sınırlı gecikmeli tekrar deneyin." property="og:description"/>
+<meta content="https://kapukaya.dev/blog/ders-python-otomasyon-atolyesi-21-retry-backoff.html" property="og:url"/>
+<meta content="https://kapukaya.dev/assets/images/blog/okuma/python-otomasyon-atolyesi.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Python otomasyon atölyesi kapak görseli" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="@furkankapukayaa" name="twitter:creator"/>
+<meta content="Retry backoff: Python otomasyon atölyesi – bölüm 21 | Furkan Kapukaya" name="twitter:title"/>
+<meta content="Geçici hatalarda sınırlı gecikmeli tekrar deneyin." name="twitter:description"/>
+<meta content="https://kapukaya.dev/assets/images/blog/okuma/python-otomasyon-atolyesi.jpg" name="twitter:image"/>
+<link href="../assets/images/favicon.ico" rel="icon" sizes="32x32"/>
+<link href="../assets/images/icons/icon-192.png" rel="icon" sizes="192x192" type="image/png"/>
+<link href="../assets/images/icons/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="../site.webmanifest" rel="manifest"/>
+<link href="../llms.txt" rel="alternate" title="LLM özeti" type="text/plain"/>
+<link href="../feed.xml" rel="alternate" title="Furkan Kapukaya Blog" type="application/rss+xml"/>
+<link as="font" crossorigin="" href="../assets/fonts/poppins-latin-400-normal.woff2" rel="preload" type="font/woff2"/>
+<link href="../assets/css/fonts.css?v=2026120502" rel="stylesheet"/>
+<link href="../assets/css/chrome.css?v=2026120502" rel="stylesheet"/>
+<link href="../assets/css/site.css?v=20261207v7" rel="stylesheet"/>
+<script defer="" src="../assets/js/analytics.js?v=2026120502"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://kapukaya.dev/blog/ders-python-otomasyon-atolyesi-21-retry-backoff.html#article","headline":"Retry backoff: Python otomasyon atölyesi","description":"Geçici hatalarda sınırlı gecikmeli tekrar deneyin.","url":"https://kapukaya.dev/blog/ders-python-otomasyon-atolyesi-21-retry-backoff.html","mainEntityOfPage":"https://kapukaya.dev/blog/ders-python-otomasyon-atolyesi-21-retry-backoff.html","inLanguage":"tr","datePublished":"2026-12-07","dateModified":"2026-12-07","image":["https://kapukaya.dev/assets/images/blog/okuma/python-otomasyon-atolyesi.jpg"],"author":{"@type":"Organization","name":"Kapukaya.dev editoryal içerik","url":"https://kapukaya.dev/blog/editorial-politika.html"},"publisher":{"@type":"Person","name":"Furkan Kapukaya","url":"https://kapukaya.dev/hakkimda.html"},"articleSection":"Otomasyon ve Entegrasyon","isPartOf":{"@type":"CollectionPage","name":"Python otomasyon atölyesi","url":"https://kapukaya.dev/blog/okuma-python-otomasyon-atolyesi.html"},"position":21},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana sayfa","item":"https://kapukaya.dev/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://kapukaya.dev/blog/"},{"@type":"ListItem","position":3,"name":"Okuma serileri","item":"https://kapukaya.dev/blog/okuma-serileri.html"},{"@type":"ListItem","position":4,"name":"Python otomasyon atölyesi","item":"https://kapukaya.dev/blog/okuma-python-otomasyon-atolyesi.html"},{"@type":"ListItem","position":5,"name":"Retry backoff","item":"https://kapukaya.dev/blog/ders-python-otomasyon-atolyesi-21-retry-backoff.html"}]}]}</script><meta content="Python otomasyon atölyesi kapak görseli" name="twitter:image:alt"/><meta property="article:published_time" content="2026-12-07"/><meta property="article:modified_time" content="2026-12-07"/></head><body><a class="skip-link" href="#icerik">İçeriğe geç</a><header class="k-header">
+<div class="k-header__inner">
+<a aria-label="Furkan Kapukaya, ana sayfa" class="k-brand" href="../">
+<span aria-hidden="true" class="k-brand__mark">FK</span>
+<span><span class="k-brand__name">Furkan Kapukaya</span><span class="k-brand__role">Kapukaya Development</span></span>
+</a>
+<button aria-controls="k-nav" aria-expanded="false" aria-label="Menüyü aç" class="k-menu-btn" type="button"><i aria-hidden="true" class="fa-solid fa-bars"></i></button>
+<nav aria-label="Ana menü" class="k-nav" id="k-nav"><a href="../#hizmetler">Hizmetler</a><a href="../#isler">İşler</a><a href="../#surec">Süreç</a><a href="../hakkimda.html">Hakkımda</a><a aria-current="page" href="../blog/">Blog</a><a class="k-nav__cta" href="../#iletisim">Teklif isteyin</a></nav>
+</div>
+</header><main id="icerik"><section class="page-hero article-hero article-hero--otomasyon"><div class="wrap"><nav class="crumbs" aria-label="Konum"><a href="../">Ana sayfa</a> / <a href="./">Blog</a> / <a href="okuma-serileri.html">Okuma serileri</a> / <a href="okuma-python-otomasyon-atolyesi.html">Python otomasyon atölyesi</a></nav><div class="art-meta"><a class="art-cat" href="kategori/otomasyon-entegrasyon.html">Otomasyon ve Entegrasyon</a><span>Bölüm 21/27</span><span>İleri çalışma</span><time datetime="2026-12-07">7 Aralık 2026</time><button class="art-save" data-save type="button" hidden><i class="fa-regular fa-bookmark" aria-hidden="true"></i><span>Kaydet</span></button></div><h1>Retry backoff: Python otomasyon atölyesi</h1><p class="page-hero__lead">Geçici hatalarda sınırlı gecikmeli tekrar deneyin.</p></div></section><div class="wrap article-layout"><article class="prose"><figure class="v7-cover"><img src="../assets/images/blog/okuma/python-otomasyon-atolyesi.webp" alt="Python otomasyon atölyesi teknik okuma serisi kapak görseli" width="1200" height="630" decoding="async" fetchpriority="high"/><figcaption>Teknik okuma serisi · 21. bölüm</figcaption></figure><p><strong>Temel kural:</strong> Geçici hatalarda sınırlı gecikmeli tekrar deneyin.</p><h2 id="baglam">Proje bağlamı</h2><p>Bir klasöre düşen CSV dosyalarını doğrulayan ve rapor üreten otomasyon geliştirmek. Bu bölümün konusu <strong>Retry backoff</strong>. Serinin bu aşaması: doğrulama, işletim ve bakım.</p><h2 id="deney">Uygulama ve doğrulama</h2><p>“Retry backoff” için aynı girdiyle bir referans koşulu ve bir değişiklik koşulu hazırlayın. Tek bir değişkeni değiştirin; süre, kaynak kullanımı veya sonuç farkını kaydedin. Sonucu varsayım olarak değil gözlem olarak yazın.</p><p><strong>Çalışma notu:</strong> Deneyde kullandığınız sürüm, girdi ve beklenen sonuçla birlikte gerçek çıktıyı kaydedin. Örnekleri üretim sisteminde değil, uygun test ortamında uygulayın.</p><h2 id="sonraki">Okuma yolunda devam edin</h2><p>Bir sonraki durak: <a href="ders-python-otomasyon-atolyesi-22-unit-test-fixture.html">Unit test fixture</a>. <a href="okuma-python-otomasyon-atolyesi.html">27 bölümlük okuma planı</a>.</p><nav class="v7-next" aria-label="Seride gezinme"><a href="ders-python-otomasyon-atolyesi-20-http-zaman-asimi.html"><small>Önceki bölüm</small><br/>HTTP zaman aşımı</a><a href="ders-python-otomasyon-atolyesi-22-unit-test-fixture.html"><small>Sonraki bölüm</small><br/>Unit test fixture</a></nav><h2 id="kaynak">Dokümantasyon ve ileri okuma</h2><p><a href="https://docs.python.org/3/" rel="noopener noreferrer">docs.python.org — ilgili teknoloji dokümantasyonu</a>. Bu bağlantı serinin başlangıç kaynağıdır; kullanılan sürümün ilgili bölümünü kontrol edin.</p><aside class="ai-note v7-source-note" role="note"><strong>Kapukaya.dev editoryal içerik:</strong> Yapay zekâ destekli kısa teknik ders. Uygulama ve kaynak kontrolü okuyucunun sürümüne göre yapılmalıdır; bağımsız uzman incelemesi tamamlanmamıştır. <a href="editorial-politika.html">Yayın ilkeleri</a>.</aside></article><aside class="article-aside"><div class="aside-card"><b class="aside-title">Python otomasyon atölyesi</b><p>21/27 · İleri çalışma</p><div class="path-box" data-steps="ders-python-otomasyon-atolyesi-01-pathlib-yollari ders-python-otomasyon-atolyesi-02-virtual-environment ders-python-otomasyon-atolyesi-03-csv-dialect ders-python-otomasyon-atolyesi-04-utf-8-bom ders-python-otomasyon-atolyesi-05-dictreader-baslik-kontrolu ders-python-otomasyon-atolyesi-06-decimal-veri-donusumu ders-python-otomasyon-atolyesi-07-datetime-parsing ders-python-otomasyon-atolyesi-08-dataclass-kayit-modeli ders-python-otomasyon-atolyesi-09-generator-ile-akis ders-python-otomasyon-atolyesi-10-context-manager ders-python-otomasyon-atolyesi-11-argparse-komut-secenekleri ders-python-otomasyon-atolyesi-12-logging-alanlari ders-python-otomasyon-atolyesi-13-exception-siniflandirma ders-python-otomasyon-atolyesi-14-atomic-file-replace ders-python-otomasyon-atolyesi-15-hash-ile-dosya-tanima ders-python-otomasyon-atolyesi-16-json-yapilandirma ders-python-otomasyon-atolyesi-17-iterator-tuketimi ders-python-otomasyon-atolyesi-18-regex-dogrulama ders-python-otomasyon-atolyesi-19-sqlite-gecici-kayit ders-python-otomasyon-atolyesi-20-http-zaman-asimi ders-python-otomasyon-atolyesi-21-retry-backoff ders-python-otomasyon-atolyesi-22-unit-test-fixture ders-python-otomasyon-atolyesi-23-mock-ag-cagrisi ders-python-otomasyon-atolyesi-24-exit-code ders-python-otomasyon-atolyesi-25-schedule-cakismasi ders-python-otomasyon-atolyesi-26-paket-sabitleme ders-python-otomasyon-atolyesi-27-kuru-calistirma"><div class="path-box__bar"><i data-path-fill style="width:0%"></i></div><small data-path-txt>0 / 27 yazı okundu</small></div><a class="link-more" href="okuma-python-otomasyon-atolyesi.html">Tüm bölümler</a></div><div class="aside-card"><b class="aside-title">İçindekiler</b><ul class="aside-cats"><li><a href="#baglam">Proje bağlamı</a></li><li><a href="#deney">Uygulama ve doğrulama</a></li><li><a href="#sonraki">Okuma yolu</a></li><li><a href="#kaynak">Dokümantasyon</a></li></ul></div><div class="aside-card"><a href="okuma-serileri.html">Bütün okuma serileri</a><br/><a href="../#iletisim">Yazılım hizmetleri hakkında iletişim</a></div></aside></div></main><footer class="k-footer">
+<div class="k-footer__inner">
+<div>
+<a class="k-brand" href="../"><span aria-hidden="true" class="k-brand__mark">FK</span><span><span class="k-brand__name">Furkan Kapukaya</span><span class="k-brand__role">Kapukaya Development</span></span></a>
+<p class="k-footer__slogan">Fikirden, her gün kullanılan yazılıma.</p>
+<p>Masaüstü, web ve konsol uygulamalarıyla işletmelerin günlük süreçlerini kolaylaştıran, sade ve güvenilir yazılım çözümleri.</p>
+<div class="k-footer__social"><a aria-label="LinkedIn" href="https://www.linkedin.com/in/furkankapukayaa" rel="me noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-linkedin-in"></i></a><a aria-label="GitHub" href="https://github.com/furkankapukayaa" rel="me noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-github"></i></a><a aria-label="Instagram" href="https://www.instagram.com/furkankapukayaa" rel="me noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-instagram"></i></a><a aria-label="X" href="https://twitter.com/furkankapukayaa" rel="me noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-x-twitter"></i></a><a aria-label="YouTube" href="https://www.youtube.com/channel/UCwBs0J59FuWuStJIcgFgm5Q" rel="me noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-youtube"></i></a></div>
+</div>
+<div>
+<h2>Site</h2>
+<ul>
+<li><a href="../#hizmetler">Hizmetler</a></li>
+<li><a href="../#isler">İşler</a></li>
+<li><a href="../hakkimda.html">Hakkımda</a></li>
+<li><a href="../blog/">Blog</a></li>
+</ul>
+</div>
+<div>
+<h2>İletişim</h2>
+<ul>
+<li><a href="mailto:info@kapukaya.dev">info@kapukaya.dev</a></li>
+<li><a href="../#iletisim">Teklif formu</a></li>
+<li>İstanbul, Türkiye</li>
+</ul>
+</div>
+</div>
+<div class="k-footer__bottom">
+<span>© <span data-year="">2026</span> Furkan Kapukaya</span>
+<nav aria-label="Yasal bilgiler" class="k-footer__legal"><a href="../privacy.html">Gizlilik</a><a href="../kvkk-aydinlatma-metni.html">KVKK aydınlatma</a><a href="../cerez-politikasi.html">Çerez politikası</a><button data-consent-open="" type="button">Çerez tercihleri</button><a href="../guvenlik.html">Güvenlik</a><a href="../kullanim-kosullari.html">Kullanım koşulları</a><a href="../acik-riza-metni.html">Açık rıza</a><a href="../veri-sahibi-basvuru.html">KVKK başvurusu</a></nav>
+</div>
+</footer><script defer="" src="../assets/js/site.js?v=20261207v7"></script><script defer="" src="../assets/js/blog.js?v=2026120502"></script><script defer="" src="../assets/js/ui.js?v=2026120502"></script></body></html>

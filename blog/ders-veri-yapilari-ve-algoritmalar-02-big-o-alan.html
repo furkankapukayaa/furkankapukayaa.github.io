@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+
+<html lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://www.google-analytics.com https://*.google-analytics.com; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; form-action 'self'; frame-src 'none'; worker-src 'self'; manifest-src 'self'; media-src 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests" http-equiv="Content-Security-Policy"/>
+<meta content="strict-origin-when-cross-origin" name="referrer"/>
+<title>Big O alan: Veri yapıları ve algoritmalar – bölüm 2 | Furkan Kapukaya</title>
+<meta content="Ek bellek büyümesini girdi boyutuna göre hesaplayın." name="description"/>
+<meta content="Kapukaya.dev editoryal içerik" name="author"/>
+<meta content="index, follow, max-image-preview:large, max-snippet:-1" name="robots"/>
+<meta content="#121212" name="theme-color"/>
+<meta content="dark" name="color-scheme"/>
+<meta content="telephone=no" name="format-detection"/>
+<script src="../assets/js/boot-head.js?v=2026120502"></script>
+<link href="https://kapukaya.dev/blog/ders-veri-yapilari-ve-algoritmalar-02-big-o-alan.html" rel="canonical"/>
+<link href="https://kapukaya.dev/blog/ders-veri-yapilari-ve-algoritmalar-02-big-o-alan.html" hreflang="tr" rel="alternate"/>
+<link href="https://kapukaya.dev/blog/ders-veri-yapilari-ve-algoritmalar-02-big-o-alan.html" hreflang="x-default" rel="alternate"/>
+<meta content="article" property="og:type"/>
+<meta content="tr_TR" property="og:locale"/>
+<meta content="Furkan Kapukaya" property="og:site_name"/>
+<meta content="Big O alan: Veri yapıları ve algoritmalar – bölüm 2 | Furkan Kapukaya" property="og:title"/>
+<meta content="Ek bellek büyümesini girdi boyutuna göre hesaplayın." property="og:description"/>
+<meta content="https://kapukaya.dev/blog/ders-veri-yapilari-ve-algoritmalar-02-big-o-alan.html" property="og:url"/>
+<meta content="https://kapukaya.dev/assets/images/blog/okuma/veri-yapilari-ve-algoritmalar.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Veri yapıları ve algoritmalar kapak görseli" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="@furkankapukayaa" name="twitter:creator"/>
+<meta content="Big O alan: Veri yapıları ve algoritmalar – bölüm 2 | Furkan Kapukaya" name="twitter:title"/>
+<meta content="Ek bellek büyümesini girdi boyutuna göre hesaplayın." name="twitter:description"/>
+<meta content="https://kapukaya.dev/assets/images/blog/okuma/veri-yapilari-ve-algoritmalar.jpg" name="twitter:image"/>
+<link href="../assets/images/favicon.ico" rel="icon" sizes="32x32"/>
+<link href="../assets/images/icons/icon-192.png" rel="icon" sizes="192x192" type="image/png"/>
+<link href="../assets/images/icons/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="../site.webmanifest" rel="manifest"/>
+<link href="../llms.txt" rel="alternate" title="LLM özeti" type="text/plain"/>
+<link href="../feed.xml" rel="alternate" title="Furkan Kapukaya Blog" type="application/rss+xml"/>
+<link as="font" crossorigin="" href="../assets/fonts/poppins-latin-400-normal.woff2" rel="preload" type="font/woff2"/>
+<link href="../assets/css/fonts.css?v=2026120502" rel="stylesheet"/>
+<link href="../assets/css/chrome.css?v=2026120502" rel="stylesheet"/>
+<link href="../assets/css/site.css?v=20261207v7" rel="stylesheet"/>
+<script defer="" src="../assets/js/analytics.js?v=2026120502"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://kapukaya.dev/blog/ders-veri-yapilari-ve-algoritmalar-02-big-o-alan.html#article","headline":"Big O alan: Veri yapıları ve algoritmalar","description":"Ek bellek büyümesini girdi boyutuna göre hesaplayın.","url":"https://kapukaya.dev/blog/ders-veri-yapilari-ve-algoritmalar-02-big-o-alan.html","mainEntityOfPage":"https://kapukaya.dev/blog/ders-veri-yapilari-ve-algoritmalar-02-big-o-alan.html","inLanguage":"tr","datePublished":"2026-12-07","dateModified":"2026-12-07","image":["https://kapukaya.dev/assets/images/blog/okuma/veri-yapilari-ve-algoritmalar.jpg"],"author":{"@type":"Organization","name":"Kapukaya.dev editoryal içerik","url":"https://kapukaya.dev/blog/editorial-politika.html"},"publisher":{"@type":"Person","name":"Furkan Kapukaya","url":"https://kapukaya.dev/hakkimda.html"},"articleSection":"Yazılım Mimarisi ve Temiz Kod","isPartOf":{"@type":"CollectionPage","name":"Veri yapıları ve algoritmalar","url":"https://kapukaya.dev/blog/okuma-veri-yapilari-ve-algoritmalar.html"},"position":2},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana sayfa","item":"https://kapukaya.dev/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://kapukaya.dev/blog/"},{"@type":"ListItem","position":3,"name":"Okuma serileri","item":"https://kapukaya.dev/blog/okuma-serileri.html"},{"@type":"ListItem","position":4,"name":"Veri yapıları ve algoritmalar","item":"https://kapukaya.dev/blog/okuma-veri-yapilari-ve-algoritmalar.html"},{"@type":"ListItem","position":5,"name":"Big O alan","item":"https://kapukaya.dev/blog/ders-veri-yapilari-ve-algoritmalar-02-big-o-alan.html"}]}]}</script><meta content="Veri yapıları ve algoritmalar kapak görseli" name="twitter:image:alt"/><meta property="article:published_time" content="2026-12-07"/><meta property="article:modified_time" content="2026-12-07"/></head><body><a class="skip-link" href="#icerik">İçeriğe geç</a><header class="k-header">
+<div class="k-header__inner">
+<a aria-label="Furkan Kapukaya, ana sayfa" class="k-brand" href="../">
+<span aria-hidden="true" class="k-brand__mark">FK</span>
+<span><span class="k-brand__name">Furkan Kapukaya</span><span class="k-brand__role">Kapukaya Development</span></span>
+</a>
+<button aria-controls="k-nav" aria-expanded="false" aria-label="Menüyü aç" class="k-menu-btn" type="button"><i aria-hidden="true" class="fa-solid fa-bars"></i></button>
+<nav aria-label="Ana menü" class="k-nav" id="k-nav"><a href="../#hizmetler">Hizmetler</a><a href="../#isler">İşler</a><a href="../#surec">Süreç</a><a href="../hakkimda.html">Hakkımda</a><a aria-current="page" href="../blog/">Blog</a><a class="k-nav__cta" href="../#iletisim">Teklif isteyin</a></nav>
+</div>
+</header><main id="icerik"><section class="page-hero article-hero article-hero--mimari"><div class="wrap"><nav class="crumbs" aria-label="Konum"><a href="../">Ana sayfa</a> / <a href="./">Blog</a> / <a href="okuma-serileri.html">Okuma serileri</a> / <a href="okuma-veri-yapilari-ve-algoritmalar.html">Veri yapıları ve algoritmalar</a></nav><div class="art-meta"><a class="art-cat" href="kategori/yazilim-mimarisi-temiz-kod.html">Yazılım Mimarisi ve Temiz Kod</a><span>Bölüm 2/27</span><span>Temel</span><time datetime="2026-12-07">7 Aralık 2026</time><button class="art-save" data-save type="button" hidden><i class="fa-regular fa-bookmark" aria-hidden="true"></i><span>Kaydet</span></button></div><h1>Big O alan: Veri yapıları ve algoritmalar</h1><p class="page-hero__lead">Ek bellek büyümesini girdi boyutuna göre hesaplayın.</p></div></section><div class="wrap article-layout"><article class="prose"><figure class="v7-cover"><img src="../assets/images/blog/okuma/veri-yapilari-ve-algoritmalar.webp" alt="Veri yapıları ve algoritmalar teknik okuma serisi kapak görseli" width="1200" height="630" decoding="async" fetchpriority="high"/><figcaption>Teknik okuma serisi · 2. bölüm</figcaption></figure><p><strong>Temel kural:</strong> Ek bellek büyümesini girdi boyutuna göre hesaplayın.</p><h2 id="baglam">Proje bağlamı</h2><p>Küçük veri işleme problemlerinde uygun algoritmayı ölçerek seçmek. Bu bölümün konusu <strong>Big O alan</strong>. Serinin bu aşaması: kavramları tanıma ve temel kurallar.</p><h2 id="deney">Uygulama ve doğrulama</h2><p>“Big O alan” için küçük bir örnek oluşturun, tek adımı değiştirerek davranışı gözlemleyin. Hangi koşulda kuralın işe yaradığını ve hangi koşulda farklı bir yaklaşım gerektiğini kaydedin.</p><p><strong>Çalışma notu:</strong> Deneyde kullandığınız sürüm, girdi ve beklenen sonuçla birlikte gerçek çıktıyı kaydedin. Örnekleri üretim sisteminde değil, uygun test ortamında uygulayın.</p><h2 id="sonraki">Okuma yolunda devam edin</h2><p>Bir sonraki durak: <a href="ders-veri-yapilari-ve-algoritmalar-03-array-erisimi.html">Array erişimi</a>. <a href="okuma-veri-yapilari-ve-algoritmalar.html">27 bölümlük okuma planı</a>.</p><nav class="v7-next" aria-label="Seride gezinme"><a href="ders-veri-yapilari-ve-algoritmalar-01-big-o-zaman.html"><small>Önceki bölüm</small><br/>Big O zaman</a><a href="ders-veri-yapilari-ve-algoritmalar-03-array-erisimi.html"><small>Sonraki bölüm</small><br/>Array erişimi</a></nav><h2 id="kaynak">Dokümantasyon ve ileri okuma</h2><p><a href="https://docs.python.org/3/tutorial/datastructures.html" rel="noopener noreferrer">docs.python.org — ilgili teknoloji dokümantasyonu</a>. Bu bağlantı serinin başlangıç kaynağıdır; kullanılan sürümün ilgili bölümünü kontrol edin.</p><aside class="ai-note v7-source-note" role="note"><strong>Kapukaya.dev editoryal içerik:</strong> Yapay zekâ destekli kısa teknik ders. Uygulama ve kaynak kontrolü okuyucunun sürümüne göre yapılmalıdır; bağımsız uzman incelemesi tamamlanmamıştır. <a href="editorial-politika.html">Yayın ilkeleri</a>.</aside></article><aside class="article-aside"><div class="aside-card"><b class="aside-title">Veri yapıları ve algoritmalar</b><p>2/27 · Temel</p><div class="path-box" data-steps="ders-veri-yapilari-ve-algoritmalar-01-big-o-zaman ders-veri-yapilari-ve-algoritmalar-02-big-o-alan ders-veri-yapilari-ve-algoritmalar-03-array-erisimi ders-veri-yapilari-ve-algoritmalar-04-linked-list ders-veri-yapilari-ve-algoritmalar-05-stack ders-veri-yapilari-ve-algoritmalar-06-queue ders-veri-yapilari-ve-algoritmalar-07-deque ders-veri-yapilari-ve-algoritmalar-08-hash-table ders-veri-yapilari-ve-algoritmalar-09-set ders-veri-yapilari-ve-algoritmalar-10-binary-search ders-veri-yapilari-ve-algoritmalar-11-lower-bound ders-veri-yapilari-ve-algoritmalar-12-insertion-sort ders-veri-yapilari-ve-algoritmalar-13-merge-sort ders-veri-yapilari-ve-algoritmalar-14-quick-sort ders-veri-yapilari-ve-algoritmalar-15-stable-sort ders-veri-yapilari-ve-algoritmalar-16-heap ders-veri-yapilari-ve-algoritmalar-17-priority-queue ders-veri-yapilari-ve-algoritmalar-18-tree-traversal ders-veri-yapilari-ve-algoritmalar-19-breadth-first-search ders-veri-yapilari-ve-algoritmalar-20-depth-first-search ders-veri-yapilari-ve-algoritmalar-21-topological-sort ders-veri-yapilari-ve-algoritmalar-22-dijkstra ders-veri-yapilari-ve-algoritmalar-23-memoization ders-veri-yapilari-ve-algoritmalar-24-dynamic-programming ders-veri-yapilari-ve-algoritmalar-25-sliding-window ders-veri-yapilari-ve-algoritmalar-26-two-pointers ders-veri-yapilari-ve-algoritmalar-27-benchmark-veri-seti"><div class="path-box__bar"><i data-path-fill style="width:0%"></i></div><small data-path-txt>0 / 27 yazı okundu</small></div><a class="link-more" href="okuma-veri-yapilari-ve-algoritmalar.html">Tüm bölümler</a></div><div class="aside-card"><b class="aside-title">İçindekiler</b><ul class="aside-cats"><li><a href="#baglam">Proje bağlamı</a></li><li><a href="#deney">Uygulama ve doğrulama</a></li><li><a href="#sonraki">Okuma yolu</a></li><li><a href="#kaynak">Dokümantasyon</a></li></ul></div><div class="aside-card"><a href="okuma-serileri.html">Bütün okuma serileri</a><br/><a href="../#iletisim">Yazılım hizmetleri hakkında iletişim</a></div></aside></div></main><footer class="k-footer">
+<div class="k-footer__inner">
+<div>
+<a class="k-brand" href="../"><span aria-hidden="true" class="k-brand__mark">FK</span><span><span class="k-brand__name">Furkan Kapukaya</span><span class="k-brand__role">Kapukaya Development</span></span></a>
+<p class="k-footer__slogan">Fikirden, her gün kullanılan yazılıma.</p>
+<p>Masaüstü, web ve konsol uygulamalarıyla işletmelerin günlük süreçlerini kolaylaştıran, sade ve güvenilir yazılım çözümleri.</p>
+<div class="k-footer__social"><a aria-label="LinkedIn" href="https://www.linkedin.com/in/furkankapukayaa" rel="me noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-linkedin-in"></i></a><a aria-label="GitHub" href="https://github.com/furkankapukayaa" rel="me noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-github"></i></a><a aria-label="Instagram" href="https://www.instagram.com/furkankapukayaa" rel="me noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-instagram"></i></a><a aria-label="X" href="https://twitter.com/furkankapukayaa" rel="me noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-x-twitter"></i></a><a aria-label="YouTube" href="https://www.youtube.com/channel/UCwBs0J59FuWuStJIcgFgm5Q" rel="me noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-youtube"></i></a></div>
+</div>
+<div>
+<h2>Site</h2>
+<ul>
+<li><a href="../#hizmetler">Hizmetler</a></li>
+<li><a href="../#isler">İşler</a></li>
+<li><a href="../hakkimda.html">Hakkımda</a></li>
+<li><a href="../blog/">Blog</a></li>
+</ul>
+</div>
+<div>
+<h2>İletişim</h2>
+<ul>
+<li><a href="mailto:info@kapukaya.dev">info@kapukaya.dev</a></li>
+<li><a href="../#iletisim">Teklif formu</a></li>
+<li>İstanbul, Türkiye</li>
+</ul>
+</div>
+</div>
+<div class="k-footer__bottom">
+<span>© <span data-year="">2026</span> Furkan Kapukaya</span>
+<nav aria-label="Yasal bilgiler" class="k-footer__legal"><a href="../privacy.html">Gizlilik</a><a href="../kvkk-aydinlatma-metni.html">KVKK aydınlatma</a><a href="../cerez-politikasi.html">Çerez politikası</a><button data-consent-open="" type="button">Çerez tercihleri</button><a href="../guvenlik.html">Güvenlik</a><a href="../kullanim-kosullari.html">Kullanım koşulları</a><a href="../acik-riza-metni.html">Açık rıza</a><a href="../veri-sahibi-basvuru.html">KVKK başvurusu</a></nav>
+</div>
+</footer><script defer="" src="../assets/js/site.js?v=20261207v7"></script><script defer="" src="../assets/js/blog.js?v=2026120502"></script><script defer="" src="../assets/js/ui.js?v=2026120502"></script></body></html>

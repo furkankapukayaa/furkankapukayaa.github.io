@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+
+<html lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://www.google-analytics.com https://*.google-analytics.com; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; form-action 'self'; frame-src 'none'; worker-src 'self'; manifest-src 'self'; media-src 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests" http-equiv="Content-Security-Policy"/>
+<meta content="strict-origin-when-cross-origin" name="referrer"/>
+<title>HashSet: Java uygulama geliştirme – bölüm 11 | Furkan Kapukaya</title>
+<meta content="Tekrarlanan kitap kimliğini küme üyeliğiyle denetleyin." name="description"/>
+<meta content="Kapukaya.dev editoryal içerik" name="author"/>
+<meta content="index, follow, max-image-preview:large, max-snippet:-1" name="robots"/>
+<meta content="#121212" name="theme-color"/>
+<meta content="dark" name="color-scheme"/>
+<meta content="telephone=no" name="format-detection"/>
+<script src="../assets/js/boot-head.js?v=2026120502"></script>
+<link href="https://kapukaya.dev/blog/ders-java-uygulama-gelistirme-11-hashset.html" rel="canonical"/>
+<link href="https://kapukaya.dev/blog/ders-java-uygulama-gelistirme-11-hashset.html" hreflang="tr" rel="alternate"/>
+<link href="https://kapukaya.dev/blog/ders-java-uygulama-gelistirme-11-hashset.html" hreflang="x-default" rel="alternate"/>
+<meta content="article" property="og:type"/>
+<meta content="tr_TR" property="og:locale"/>
+<meta content="Furkan Kapukaya" property="og:site_name"/>
+<meta content="HashSet: Java uygulama geliştirme – bölüm 11 | Furkan Kapukaya" property="og:title"/>
+<meta content="Tekrarlanan kitap kimliğini küme üyeliğiyle denetleyin." property="og:description"/>
+<meta content="https://kapukaya.dev/blog/ders-java-uygulama-gelistirme-11-hashset.html" property="og:url"/>
+<meta content="https://kapukaya.dev/assets/images/blog/okuma/java-uygulama-gelistirme.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Java uygulama geliştirme kapak görseli" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="@furkankapukayaa" name="twitter:creator"/>
+<meta content="HashSet: Java uygulama geliştirme – bölüm 11 | Furkan Kapukaya" name="twitter:title"/>
+<meta content="Tekrarlanan kitap kimliğini küme üyeliğiyle denetleyin." name="twitter:description"/>
+<meta content="https://kapukaya.dev/assets/images/blog/okuma/java-uygulama-gelistirme.jpg" name="twitter:image"/>
+<link href="../assets/images/favicon.ico" rel="icon" sizes="32x32"/>
+<link href="../assets/images/icons/icon-192.png" rel="icon" sizes="192x192" type="image/png"/>
+<link href="../assets/images/icons/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="../site.webmanifest" rel="manifest"/>
+<link href="../llms.txt" rel="alternate" title="LLM özeti" type="text/plain"/>
+<link href="../feed.xml" rel="alternate" title="Furkan Kapukaya Blog" type="application/rss+xml"/>
+<link as="font" crossorigin="" href="../assets/fonts/poppins-latin-400-normal.woff2" rel="preload" type="font/woff2"/>
+<link href="../assets/css/fonts.css?v=2026120502" rel="stylesheet"/>
+<link href="../assets/css/chrome.css?v=2026120502" rel="stylesheet"/>
+<link href="../assets/css/site.css?v=20261207v7" rel="stylesheet"/>
+<script defer="" src="../assets/js/analytics.js?v=2026120502"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://kapukaya.dev/blog/ders-java-uygulama-gelistirme-11-hashset.html#article","headline":"HashSet: Java uygulama geliştirme","description":"Tekrarlanan kitap kimliğini küme üyeliğiyle denetleyin.","url":"https://kapukaya.dev/blog/ders-java-uygulama-gelistirme-11-hashset.html","mainEntityOfPage":"https://kapukaya.dev/blog/ders-java-uygulama-gelistirme-11-hashset.html","inLanguage":"tr","datePublished":"2026-12-07","dateModified":"2026-12-07","image":["https://kapukaya.dev/assets/images/blog/okuma/java-uygulama-gelistirme.jpg"],"author":{"@type":"Organization","name":"Kapukaya.dev editoryal içerik","url":"https://kapukaya.dev/blog/editorial-politika.html"},"publisher":{"@type":"Person","name":"Furkan Kapukaya","url":"https://kapukaya.dev/hakkimda.html"},"articleSection":"Yazılım Mimarisi ve Temiz Kod","isPartOf":{"@type":"CollectionPage","name":"Java uygulama geliştirme","url":"https://kapukaya.dev/blog/okuma-java-uygulama-gelistirme.html"},"position":11},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana sayfa","item":"https://kapukaya.dev/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://kapukaya.dev/blog/"},{"@type":"ListItem","position":3,"name":"Okuma serileri","item":"https://kapukaya.dev/blog/okuma-serileri.html"},{"@type":"ListItem","position":4,"name":"Java uygulama geliştirme","item":"https://kapukaya.dev/blog/okuma-java-uygulama-gelistirme.html"},{"@type":"ListItem","position":5,"name":"HashSet","item":"https://kapukaya.dev/blog/ders-java-uygulama-gelistirme-11-hashset.html"}]}]}</script><meta content="Java uygulama geliştirme kapak görseli" name="twitter:image:alt"/><meta property="article:published_time" content="2026-12-07"/><meta property="article:modified_time" content="2026-12-07"/></head><body><a class="skip-link" href="#icerik">İçeriğe geç</a><header class="k-header">
+<div class="k-header__inner">
+<a aria-label="Furkan Kapukaya, ana sayfa" class="k-brand" href="../">
+<span aria-hidden="true" class="k-brand__mark">FK</span>
+<span><span class="k-brand__name">Furkan Kapukaya</span><span class="k-brand__role">Kapukaya Development</span></span>
+</a>
+<button aria-controls="k-nav" aria-expanded="false" aria-label="Menüyü aç" class="k-menu-btn" type="button"><i aria-hidden="true" class="fa-solid fa-bars"></i></button>
+<nav aria-label="Ana menü" class="k-nav" id="k-nav"><a href="../#hizmetler">Hizmetler</a><a href="../#isler">İşler</a><a href="../#surec">Süreç</a><a href="../hakkimda.html">Hakkımda</a><a aria-current="page" href="../blog/">Blog</a><a class="k-nav__cta" href="../#iletisim">Teklif isteyin</a></nav>
+</div>
+</header><main id="icerik"><section class="page-hero article-hero article-hero--mimari"><div class="wrap"><nav class="crumbs" aria-label="Konum"><a href="../">Ana sayfa</a> / <a href="./">Blog</a> / <a href="okuma-serileri.html">Okuma serileri</a> / <a href="okuma-java-uygulama-gelistirme.html">Java uygulama geliştirme</a></nav><div class="art-meta"><a class="art-cat" href="kategori/yazilim-mimarisi-temiz-kod.html">Yazılım Mimarisi ve Temiz Kod</a><span>Bölüm 11/27</span><span>Uygulama</span><time datetime="2026-12-07">7 Aralık 2026</time><button class="art-save" data-save type="button" hidden><i class="fa-regular fa-bookmark" aria-hidden="true"></i><span>Kaydet</span></button></div><h1>HashSet: Java uygulama geliştirme</h1><p class="page-hero__lead">Tekrarlanan kitap kimliğini küme üyeliğiyle denetleyin.</p></div></section><div class="wrap article-layout"><article class="prose"><figure class="v7-cover"><img src="../assets/images/blog/okuma/java-uygulama-gelistirme.webp" alt="Java uygulama geliştirme teknik okuma serisi kapak görseli" width="1200" height="630" decoding="async" fetchpriority="high"/><figcaption>Teknik okuma serisi · 11. bölüm</figcaption></figure><p><strong>Temel kural:</strong> Tekrarlanan kitap kimliğini küme üyeliğiyle denetleyin.</p><h2 id="baglam">Proje bağlamı</h2><p>Bir Java kütüphane yönetim uygulamasında dil ve nesne tasarımı öğrenmek. Bu bölümün konusu <strong>HashSet</strong>. Serinin bu aşaması: uygulama kararları ve entegrasyon.</p><h2 id="deney">Uygulama ve doğrulama</h2><p>Normal akışın yanı sıra “HashSet” için bir başarısızlık veya tekrar senaryosu oluşturun. İşlemin yarım kalması hâlinde önceki tutarlı durumu ve kullanıcıya dönen hata bilgisini kontrol edin.</p><p><strong>Çalışma notu:</strong> Deneyde kullandığınız sürüm, girdi ve beklenen sonuçla birlikte gerçek çıktıyı kaydedin. Örnekleri üretim sisteminde değil, uygun test ortamında uygulayın.</p><h2 id="sonraki">Okuma yolunda devam edin</h2><p>Bir sonraki durak: <a href="ders-java-uygulama-gelistirme-12-optional.html">Optional</a>. <a href="okuma-java-uygulama-gelistirme.html">27 bölümlük okuma planı</a>.</p><nav class="v7-next" aria-label="Seride gezinme"><a href="ders-java-uygulama-gelistirme-10-hashmap.html"><small>Önceki bölüm</small><br/>HashMap</a><a href="ders-java-uygulama-gelistirme-12-optional.html"><small>Sonraki bölüm</small><br/>Optional</a></nav><h2 id="kaynak">Dokümantasyon ve ileri okuma</h2><p><a href="https://dev.java/learn/" rel="noopener noreferrer">dev.java — ilgili teknoloji dokümantasyonu</a>. Bu bağlantı serinin başlangıç kaynağıdır; kullanılan sürümün ilgili bölümünü kontrol edin.</p><aside class="ai-note v7-source-note" role="note"><strong>Kapukaya.dev editoryal içerik:</strong> Yapay zekâ destekli kısa teknik ders. Uygulama ve kaynak kontrolü okuyucunun sürümüne göre yapılmalıdır; bağımsız uzman incelemesi tamamlanmamıştır. <a href="editorial-politika.html">Yayın ilkeleri</a>.</aside></article><aside class="article-aside"><div class="aside-card"><b class="aside-title">Java uygulama geliştirme</b><p>11/27 · Uygulama</p><div class="path-box" data-steps="ders-java-uygulama-gelistirme-01-jdk-ve-jvm ders-java-uygulama-gelistirme-02-primitive-ve-wrapper ders-java-uygulama-gelistirme-03-string-equality ders-java-uygulama-gelistirme-04-record ders-java-uygulama-gelistirme-05-enum ders-java-uygulama-gelistirme-06-interface ders-java-uygulama-gelistirme-07-composition ders-java-uygulama-gelistirme-08-generics ders-java-uygulama-gelistirme-09-arraylist ders-java-uygulama-gelistirme-10-hashmap ders-java-uygulama-gelistirme-11-hashset ders-java-uygulama-gelistirme-12-optional ders-java-uygulama-gelistirme-13-stream-map ders-java-uygulama-gelistirme-14-stream-filter ders-java-uygulama-gelistirme-15-collector ders-java-uygulama-gelistirme-16-exception-checked ders-java-uygulama-gelistirme-17-try-with-resources ders-java-uygulama-gelistirme-18-bigdecimal ders-java-uygulama-gelistirme-19-localdate ders-java-uygulama-gelistirme-20-instant ders-java-uygulama-gelistirme-21-executorservice ders-java-uygulama-gelistirme-22-completablefuture ders-java-uygulama-gelistirme-23-synchronization ders-java-uygulama-gelistirme-24-jvm-heap ders-java-uygulama-gelistirme-25-maven-dependency ders-java-uygulama-gelistirme-26-junit-test ders-java-uygulama-gelistirme-27-jar-dagitimi"><div class="path-box__bar"><i data-path-fill style="width:0%"></i></div><small data-path-txt>0 / 27 yazı okundu</small></div><a class="link-more" href="okuma-java-uygulama-gelistirme.html">Tüm bölümler</a></div><div class="aside-card"><b class="aside-title">İçindekiler</b><ul class="aside-cats"><li><a href="#baglam">Proje bağlamı</a></li><li><a href="#deney">Uygulama ve doğrulama</a></li><li><a href="#sonraki">Okuma yolu</a></li><li><a href="#kaynak">Dokümantasyon</a></li></ul></div><div class="aside-card"><a href="okuma-serileri.html">Bütün okuma serileri</a><br/><a href="../#iletisim">Yazılım hizmetleri hakkında iletişim</a></div></aside></div></main><footer class="k-footer">
+<div class="k-footer__inner">
+<div>
+<a class="k-brand" href="../"><span aria-hidden="true" class="k-brand__mark">FK</span><span><span class="k-brand__name">Furkan Kapukaya</span><span class="k-brand__role">Kapukaya Development</span></span></a>
+<p class="k-footer__slogan">Fikirden, her gün kullanılan yazılıma.</p>
+<p>Masaüstü, web ve konsol uygulamalarıyla işletmelerin günlük süreçlerini kolaylaştıran, sade ve güvenilir yazılım çözümleri.</p>
+<div class="k-footer__social"><a aria-label="LinkedIn" href="https://www.linkedin.com/in/furkankapukayaa" rel="me noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-linkedin-in"></i></a><a aria-label="GitHub" href="https://github.com/furkankapukayaa" rel="me noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-github"></i></a><a aria-label="Instagram" href="https://www.instagram.com/furkankapukayaa" rel="me noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-instagram"></i></a><a aria-label="X" href="https://twitter.com/furkankapukayaa" rel="me noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-x-twitter"></i></a><a aria-label="YouTube" href="https://www.youtube.com/channel/UCwBs0J59FuWuStJIcgFgm5Q" rel="me noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-youtube"></i></a></div>
+</div>
+<div>
+<h2>Site</h2>
+<ul>
+<li><a href="../#hizmetler">Hizmetler</a></li>
+<li><a href="../#isler">İşler</a></li>
+<li><a href="../hakkimda.html">Hakkımda</a></li>
+<li><a href="../blog/">Blog</a></li>
+</ul>
+</div>
+<div>
+<h2>İletişim</h2>
+<ul>
+<li><a href="mailto:info@kapukaya.dev">info@kapukaya.dev</a></li>
+<li><a href="../#iletisim">Teklif formu</a></li>
+<li>İstanbul, Türkiye</li>
+</ul>
+</div>
+</div>
+<div class="k-footer__bottom">
+<span>© <span data-year="">2026</span> Furkan Kapukaya</span>
+<nav aria-label="Yasal bilgiler" class="k-footer__legal"><a href="../privacy.html">Gizlilik</a><a href="../kvkk-aydinlatma-metni.html">KVKK aydınlatma</a><a href="../cerez-politikasi.html">Çerez politikası</a><button data-consent-open="" type="button">Çerez tercihleri</button><a href="../guvenlik.html">Güvenlik</a><a href="../kullanim-kosullari.html">Kullanım koşulları</a><a href="../acik-riza-metni.html">Açık rıza</a><a href="../veri-sahibi-basvuru.html">KVKK başvurusu</a></nav>
+</div>
+</footer><script defer="" src="../assets/js/site.js?v=20261207v7"></script><script defer="" src="../assets/js/blog.js?v=2026120502"></script><script defer="" src="../assets/js/ui.js?v=2026120502"></script></body></html>

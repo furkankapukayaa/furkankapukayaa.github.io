@@ -1,80 +1,78 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://www.google-analytics.com https://*.google-analytics.com; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; form-action 'self'; frame-src 'none'; worker-src 'self'; manifest-src 'self'; media-src 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://www.google-analytics.com https://*.google-analytics.com; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; form-action 'self'; frame-src 'none'; worker-src 'self'; manifest-src 'self'; media-src 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests" http-equiv="Content-Security-Policy"/>
+<meta content="strict-origin-when-cross-origin" name="referrer"/>
 <title>Satın Alma ve Tedarikçi Yönetimi Yazılımı: Talepten Teslim Almaya | Furkan Kapukaya</title>
-<meta name="description" content="Satın alma sürecinin dijitalleştirilmesi; satın alma talebi, onay akışı, teklif karşılaştırma, sipariş, mal kabul, fatura eşleştirme ve tedarikçi performans değerlendirmesi.">
-<meta name="author" content="Furkan Kapukaya">
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
-<meta name="theme-color" content="#121212">
-<meta name="color-scheme" content="dark">
-<meta name="format-detection" content="telephone=no">
+<meta content="Satın alma sürecinin dijitalleştirilmesi; satın alma talebi, onay akışı, teklif karşılaştırma, sipariş, mal kabul, fatura eşleştirme ve tedarikçi performans değerlendirmesi." name="description"/>
+<meta content="Furkan Kapukaya" name="author"/>
+<meta content="index, follow, max-image-preview:large, max-snippet:-1" name="robots"/>
+<meta content="#121212" name="theme-color"/>
+<meta content="dark" name="color-scheme"/>
+<meta content="telephone=no" name="format-detection"/>
 <script src="../assets/js/boot-head.js?v=2026120502"></script>
-<link rel="canonical" href="https://kapukaya.dev/blog/satin-alma-tedarikci-yonetimi.html">
-<link rel="alternate" hreflang="tr" href="https://kapukaya.dev/blog/satin-alma-tedarikci-yonetimi.html">
-<link rel="alternate" hreflang="x-default" href="https://kapukaya.dev/blog/satin-alma-tedarikci-yonetimi.html">
-<meta property="og:type" content="article">
-<meta property="og:locale" content="tr_TR">
-<meta property="og:site_name" content="Furkan Kapukaya">
-<meta property="og:title" content="Satın Alma ve Tedarikçi Yönetimi Yazılımı: Talepten Teslim Almaya | Furkan Kapukaya">
-<meta property="og:description" content="Satın alma sürecinin dijitalleştirilmesi; satın alma talebi, onay akışı, teklif karşılaştırma, sipariş, mal kabul, fatura eşleştirme ve tedarikçi performans değerlendirmesi.">
-<meta property="og:url" content="https://kapukaya.dev/blog/satin-alma-tedarikci-yonetimi.html">
-<meta property="og:image" content="https://kapukaya.dev/assets/images/blog/og/satin-alma-tedarikci-yonetimi.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Satın Alma ve Tedarikçi Yönetimi Yazılımı: Talepten Teslim Almaya">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:creator" content="@furkankapukayaa">
-<meta name="twitter:title" content="Satın Alma ve Tedarikçi Yönetimi Yazılımı: Talepten Teslim Almaya | Furkan Kapukaya">
-<meta name="twitter:description" content="Satın alma sürecinin dijitalleştirilmesi; satın alma talebi, onay akışı, teklif karşılaştırma, sipariş, mal kabul, fatura eşleştirme ve tedarikçi performans değerlendirmesi.">
-<meta name="twitter:image" content="https://kapukaya.dev/assets/images/blog/og/satin-alma-tedarikci-yonetimi.jpg">
-<meta property="article:published_time" content="2026-10-05">
-<meta property="article:modified_time" content="2026-10-05">
-<meta property="article:section" content="İşletme Yazılımları">
-<link rel="icon" href="../assets/images/favicon.ico" sizes="32x32">
-<link rel="icon" type="image/png" href="../assets/images/icons/icon-192.png" sizes="192x192">
-<link rel="apple-touch-icon" href="../assets/images/icons/apple-touch-icon.png">
-<link rel="manifest" href="../site.webmanifest">
-<link rel="alternate" type="text/plain" title="LLM özeti" href="../llms.txt">
-<link rel="alternate" type="application/rss+xml" title="Furkan Kapukaya Blog" href="../feed.xml">
-<link rel="preload" href="../assets/fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/css/fonts.css?v=2026120502">
-<link rel="stylesheet" href="../assets/css/chrome.css?v=2026120502">
-<link rel="stylesheet" href="../assets/css/site.css?v=2026120502">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Satın Alma ve Tedarikçi Yönetimi Yazılımı: Talepten Teslim Almaya", "description": "Satın alma sürecinin dijitalleştirilmesi; satın alma talebi, onay akışı, teklif karşılaştırma, sipariş, mal kabul, fatura eşleştirme ve tedarikçi performans değerlendirmesi.", "url": "https://kapukaya.dev/blog/satin-alma-tedarikci-yonetimi.html", "mainEntityOfPage": "https://kapukaya.dev/blog/satin-alma-tedarikci-yonetimi.html", "datePublished": "2026-10-05", "dateModified": "2026-10-05", "inLanguage": "tr", "articleSection": "İşletme Yazılımları", "wordCount": 362, "timeRequired": "PT2M", "image": "https://kapukaya.dev/assets/images/blog/og/satin-alma-tedarikci-yonetimi.jpg", "author": {"@type": "Person", "name": "Furkan Kapukaya", "url": "https://kapukaya.dev/hakkimda.html"}, "publisher": {"@type": "Person", "name": "Furkan Kapukaya", "url": "https://kapukaya.dev/"}, "keywords": "satın alma yazılımı, tedarikçi yönetimi, satın alma onay süreci, teklif karşılaştırma, mal kabul, üç yönlü eşleştirme"}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Ana sayfa", "item": "https://kapukaya.dev/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://kapukaya.dev/blog/"}, {"@type": "ListItem", "position": 3, "name": "İşletme Yazılımları", "item": "https://kapukaya.dev/blog/kategori/isletme-yazilimlari.html"}, {"@type": "ListItem", "position": 4, "name": "Satın Alma ve Tedarikçi Yönetimi Yazılımı: Talepten Teslim Almaya", "item": "https://kapukaya.dev/blog/satin-alma-tedarikci-yonetimi.html"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Küçük bir işletmede bu kadar adım gerekli mi?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Küçük işletmelerde talep, sipariş ve mal kabul adımlarını kayıt altına almak bile büyük fark yaratır; onay ve teklif adımları ihtiyaca göre eklenir."}}, {"@type": "Question", "name": "Tedarikçiler sisteme erişebilir mi?", "acceptedAnswer": {"@type": "Answer", "text": "Bir tedarikçi portalı ile teklif verme ve sipariş onayı tedarikçilere açılabilir; bu, e-posta trafiğini belirgin şekilde azaltır."}}]}</script>
-<script src="../assets/js/analytics.js?v=2026120502" defer></script>
+<link href="https://kapukaya.dev/blog/satin-alma-tedarikci-yonetimi.html" rel="canonical"/>
+<link href="https://kapukaya.dev/blog/satin-alma-tedarikci-yonetimi.html" hreflang="tr" rel="alternate"/>
+<link href="https://kapukaya.dev/blog/satin-alma-tedarikci-yonetimi.html" hreflang="x-default" rel="alternate"/>
+<meta content="article" property="og:type"/>
+<meta content="tr_TR" property="og:locale"/>
+<meta content="Furkan Kapukaya" property="og:site_name"/>
+<meta content="Satın Alma ve Tedarikçi Yönetimi Yazılımı: Talepten Teslim Almaya | Furkan Kapukaya" property="og:title"/>
+<meta content="Satın alma sürecinin dijitalleştirilmesi; satın alma talebi, onay akışı, teklif karşılaştırma, sipariş, mal kabul, fatura eşleştirme ve tedarikçi performans değerlendirmesi." property="og:description"/>
+<meta content="https://kapukaya.dev/blog/satin-alma-tedarikci-yonetimi.html" property="og:url"/>
+<meta content="https://kapukaya.dev/assets/images/blog/og/satin-alma-tedarikci-yonetimi.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Satın Alma ve Tedarikçi Yönetimi Yazılımı: Talepten Teslim Almaya" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="@furkankapukayaa" name="twitter:creator"/>
+<meta content="Satın Alma ve Tedarikçi Yönetimi Yazılımı: Talepten Teslim Almaya | Furkan Kapukaya" name="twitter:title"/>
+<meta content="Satın alma sürecinin dijitalleştirilmesi; satın alma talebi, onay akışı, teklif karşılaştırma, sipariş, mal kabul, fatura eşleştirme ve tedarikçi performans değerlendirmesi." name="twitter:description"/>
+<meta content="https://kapukaya.dev/assets/images/blog/og/satin-alma-tedarikci-yonetimi.jpg" name="twitter:image"/>
+<meta content="2026-10-05" property="article:published_time"/>
+<meta content="2026-10-05" property="article:modified_time"/>
+<meta content="İşletme Yazılımları" property="article:section"/>
+<link href="../assets/images/favicon.ico" rel="icon" sizes="32x32"/>
+<link href="../assets/images/icons/icon-192.png" rel="icon" sizes="192x192" type="image/png"/>
+<link href="../assets/images/icons/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="../site.webmanifest" rel="manifest"/>
+<link href="../llms.txt" rel="alternate" title="LLM özeti" type="text/plain"/>
+<link href="../feed.xml" rel="alternate" title="Furkan Kapukaya Blog" type="application/rss+xml"/>
+<link as="font" crossorigin="" href="../assets/fonts/poppins-latin-400-normal.woff2" rel="preload" type="font/woff2"/>
+<link href="../assets/css/fonts.css?v=2026120502" rel="stylesheet"/>
+<link href="../assets/css/chrome.css?v=2026120502" rel="stylesheet"/>
+<link href="../assets/css/site.css?v=20261207v7" rel="stylesheet"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Satın Alma ve Tedarikçi Yönetimi Yazılımı: Talepten Teslim Almaya","description":"Satın alma sürecinin dijitalleştirilmesi; satın alma talebi, onay akışı, teklif karşılaştırma, sipariş, mal kabul, fatura eşleştirme ve tedarikçi performans değerlendirmesi.","url":"https://kapukaya.dev/blog/satin-alma-tedarikci-yonetimi.html","mainEntityOfPage":"https://kapukaya.dev/blog/satin-alma-tedarikci-yonetimi.html","datePublished":"2026-10-05","dateModified":"2026-10-05","inLanguage":"tr","articleSection":"İşletme Yazılımları","wordCount":362,"timeRequired":"PT2M","image":"https://kapukaya.dev/assets/images/blog/og/satin-alma-tedarikci-yonetimi.jpg","author":{"@type":"Person","name":"Furkan Kapukaya","url":"https://kapukaya.dev/hakkimda.html"},"publisher":{"@type":"Person","name":"Furkan Kapukaya","url":"https://kapukaya.dev/"},"keywords":"satın alma yazılımı, tedarikçi yönetimi, satın alma onay süreci, teklif karşılaştırma, mal kabul, üç yönlü eşleştirme"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana sayfa","item":"https://kapukaya.dev/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://kapukaya.dev/blog/"},{"@type":"ListItem","position":3,"name":"İşletme Yazılımları","item":"https://kapukaya.dev/blog/kategori/isletme-yazilimlari.html"},{"@type":"ListItem","position":4,"name":"Satın Alma ve Tedarikçi Yönetimi Yazılımı: Talepten Teslim Almaya","item":"https://kapukaya.dev/blog/satin-alma-tedarikci-yonetimi.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Küçük bir işletmede bu kadar adım gerekli mi?","acceptedAnswer":{"@type":"Answer","text":"Hayır. Küçük işletmelerde talep, sipariş ve mal kabul adımlarını kayıt altına almak bile büyük fark yaratır; onay ve teklif adımları ihtiyaca göre eklenir."}},{"@type":"Question","name":"Tedarikçiler sisteme erişebilir mi?","acceptedAnswer":{"@type":"Answer","text":"Bir tedarikçi portalı ile teklif verme ve sipariş onayı tedarikçilere açılabilir; bu, e-posta trafiğini belirgin şekilde azaltır."}}]}</script>
+<script defer="" src="../assets/js/analytics.js?v=2026120502"></script>
 </head>
 <body>
 <a class="skip-link" href="#icerik">İçeriğe geç</a>
 <header class="k-header">
-  <div class="k-header__inner">
-    <a class="k-brand" href="../" aria-label="Furkan Kapukaya, ana sayfa">
-      <span class="k-brand__mark" aria-hidden="true">FK</span>
-      <span><span class="k-brand__name">Furkan Kapukaya</span><span class="k-brand__role">Kapukaya Development</span></span>
-    </a>
-    <button class="k-menu-btn" type="button" aria-expanded="false" aria-controls="k-nav" aria-label="Menüyü aç"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
-    <nav class="k-nav" id="k-nav" aria-label="Ana menü"><a href="../#hizmetler">Hizmetler</a><a href="../#isler">İşler</a><a href="../#surec">Süreç</a><a href="../hakkimda.html">Hakkımda</a><a href="../blog/" aria-current="page">Blog</a><a class="k-nav__cta" href="../#iletisim">Teklif isteyin</a></nav>
-  </div>
+<div class="k-header__inner">
+<a aria-label="Furkan Kapukaya, ana sayfa" class="k-brand" href="../">
+<span aria-hidden="true" class="k-brand__mark">FK</span>
+<span><span class="k-brand__name">Furkan Kapukaya</span><span class="k-brand__role">Kapukaya Development</span></span>
+</a>
+<button aria-controls="k-nav" aria-expanded="false" aria-label="Menüyü aç" class="k-menu-btn" type="button"><i aria-hidden="true" class="fa-solid fa-bars"></i></button>
+<nav aria-label="Ana menü" class="k-nav" id="k-nav"><a href="../#hizmetler">Hizmetler</a><a href="../#isler">İşler</a><a href="../#surec">Süreç</a><a href="../hakkimda.html">Hakkımda</a><a aria-current="page" href="../blog/">Blog</a><a class="k-nav__cta" href="../#iletisim">Teklif isteyin</a></nav>
+</div>
 </header>
 <main id="icerik">
-
 <section class="page-hero article-hero article-hero--isletme">
-  <div class="wrap">
-    <nav class="crumbs" aria-label="Konum"><a href="../">Ana sayfa</a> / <a href="../blog/">Blog</a> / <a href="../blog/kategori/isletme-yazilimlari.html">İşletme Yazılımları</a></nav>
-    <div class="art-meta"><a class="art-cat" href="../blog/kategori/isletme-yazilimlari.html">İşletme Yazılımları</a><time datetime="2026-10-05">5 Ekim 2026</time><span>2 dk okuma</span><button type="button" class="art-save" data-save hidden><i class="fa-regular fa-bookmark" aria-hidden="true"></i><span>Kaydet</span></button></div>
-    <h1>Satın Alma ve Tedarikçi Yönetimi Yazılımı: Talepten Teslim Almaya</h1>
-    <p class="page-hero__lead">Satın alma sürecinin dijitalleştirilmesi; satın alma talebi, onay akışı, teklif karşılaştırma, sipariş, mal kabul, fatura eşleştirme ve tedarikçi performans değerlendirmesi.</p>
-  </div>
+<div class="wrap">
+<nav aria-label="Konum" class="crumbs"><a href="../">Ana sayfa</a> / <a href="../blog/">Blog</a> / <a href="../blog/kategori/isletme-yazilimlari.html">İşletme Yazılımları</a></nav>
+<div class="art-meta"><a class="art-cat" href="../blog/kategori/isletme-yazilimlari.html">İşletme Yazılımları</a><time datetime="2026-10-05">5 Ekim 2026</time><span>2 dk okuma</span><button class="art-save" data-save="" hidden="" type="button"><i aria-hidden="true" class="fa-regular fa-bookmark"></i><span>Kaydet</span></button></div>
+<h1>Satın Alma ve Tedarikçi Yönetimi Yazılımı: Talepten Teslim Almaya</h1>
+<p class="page-hero__lead">Satın alma sürecinin dijitalleştirilmesi; satın alma talebi, onay akışı, teklif karşılaştırma, sipariş, mal kabul, fatura eşleştirme ve tedarikçi performans değerlendirmesi.</p>
+</div>
 </section>
 <div class="wrap article-layout">
-  <article class="prose">
-<p>&quot;Bunu kim sipariş etti?&quot;, &quot;Teklifi hangi tedarikçi daha uygun vermişti?&quot;, &quot;Malzeme geldi mi?&quot; Satın alma süreci e-posta, telefon ve Excel arasında dağıldığında bu sorular her gün tekrarlanır. Düzenli bir satın alma sistemi; harcamayı kontrol altına alır, tedarikçi ilişkisini güçlendirir ve stok planlamasını kolaylaştırır.</p><nav class="toc" aria-label="İçindekiler"><details open><summary>İçindekiler</summary><ol><li><a href="#surec-adimlari">Süreç adımları</a></li><li><a href="#uc-yonlu-eslestirme">Üç yönlü eşleştirme</a></li><li><a href="#onay-akisi-tasarimi">Onay akışı tasarımı</a></li><li><a href="#tedarikci-performansi">Tedarikçi performansı</a></li><li><a href="#stok-ve-uretimle-baglanti">Stok ve üretimle bağlantı</a></li><li><a href="#sik-sorulan-sorular">Sık sorulan sorular</a></li><li><a href="#sonuc">Sonuç</a></li></ol></details></nav>
+<article class="prose">
+<p>"Bunu kim sipariş etti?", "Teklifi hangi tedarikçi daha uygun vermişti?", "Malzeme geldi mi?" Satın alma süreci e-posta, telefon ve Excel arasında dağıldığında bu sorular her gün tekrarlanır. Düzenli bir satın alma sistemi; harcamayı kontrol altına alır, tedarikçi ilişkisini güçlendirir ve stok planlamasını kolaylaştırır.</p><nav aria-label="İçindekiler" class="toc"><details open=""><summary>İçindekiler</summary><ol><li><a href="#surec-adimlari">Süreç adımları</a></li><li><a href="#uc-yonlu-eslestirme">Üç yönlü eşleştirme</a></li><li><a href="#onay-akisi-tasarimi">Onay akışı tasarımı</a></li><li><a href="#tedarikci-performansi">Tedarikçi performansı</a></li><li><a href="#stok-ve-uretimle-baglanti">Stok ve üretimle bağlantı</a></li><li><a href="#sik-sorulan-sorular">Sık sorulan sorular</a></li><li><a href="#sonuc">Sonuç</a></li></ol></details></nav>
 <h2 id="surec-adimlari">Süreç adımları</h2>
 <ol>
 <li><strong>Talep:</strong> Departman ihtiyacını sisteme girer: ne, ne kadar, ne zamana kadar, hangi bütçeden.</li>
@@ -88,7 +86,7 @@
 <h2 id="uc-yonlu-eslestirme">Üç yönlü eşleştirme</h2>
 <p>Sipariş edilen, teslim alınan ve faturalanan miktar ile fiyatın karşılaştırılmasıdır. 100 adet sipariş edilip 90 adet teslim alındıysa, 100 adetlik fatura otomatik olarak işaretlenir. Bu basit kontrol, hatalı ödemeleri ve suiistimalleri önemli ölçüde azaltır. E-faturaların otomatik alınması bu adımı kolaylaştırır: bkz. <a href="e-fatura-e-arsiv-entegrasyonu.html">e-fatura entegrasyonu</a>.</p>
 <h2 id="onay-akisi-tasarimi">Onay akışı tasarımı</h2>
-<div class="table-wrap"><table>
+<div aria-label="Yatay kaydırılabilir tablo" class="table-wrap" role="region" tabindex="0"><table>
 <thead><tr><th>Tutar</th><th>Onaylayan</th></tr></thead>
 <tbody>
 <tr><td>Belirli bir tutara kadar</td><td>Departman yöneticisi</td></tr>
@@ -113,69 +111,67 @@
 <h3>Tedarikçiler sisteme erişebilir mi?</h3>
 <p>Bir tedarikçi portalı ile teklif verme ve sipariş onayı tedarikçilere açılabilir; bu, e-posta trafiğini belirgin şekilde azaltır.</p>
 <h2 id="sonuc">Sonuç</h2>
-<p>Satın alma süreci dijitalleştiğinde harcamalar görünür, onaylar hızlı, teslimatlar kontrollü hale gelir. Sürecinize uygun bir satın alma çözümü için <a href="../#iletisim">iletişime geçebilirsiniz</a>.</p><aside class="ai-note" role="note"><i class="fa-solid fa-robot" aria-hidden="true"></i><p><strong>Dipnot:</strong> Bu yazı yapay zekâ tarafından yazılmıştır. İçerik genel bilgilendirme amaçlıdır, yayımlandığı tarihteki bilgilere dayanır; kendi projenizde uygulamadan önce güncel resmî kaynaklarla ve gerektiğinde bir uzmanla doğrulayınız.</p></aside>
-  </article>
-  <aside class="article-aside">
-    <div class="aside-card">
-      <div class="aside-author"><img decoding="async" src="../assets/images/my-avatar.webp" alt="" width="48" height="48"><span><b>Furkan Kapukaya</b><small>Yazılım geliştirici</small></span></div>
-      <p>C# ve .NET ile işletmelere özel masaüstü, web ve konsol uygulamaları geliştiren yazılım geliştirici.</p>
-      <a class="link-more" href="../hakkimda.html">Hakkımda <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-    </div>
-    <div class="aside-card aside-card--cta">
-      <b>Bir projeniz mi var?</b>
-      <p>İhtiyacınızı paylaşın; size özel bir teklif hazırlansın.</p>
-      <a class="btn btn--primary" href="../#iletisim">Teklif isteyin</a>
-    </div>
-    <div class="aside-card">
-      <b class="aside-title">Kategoriler</b>
-      <ul class="aside-cats"><li><a href="../blog/kategori/dijital-temeller.html">Dijital Temeller</a></li><li><a href="../blog/kategori/web-tasarim-gelistirme.html">Web Tasarım ve Geliştirme</a></li><li><a href="../blog/kategori/seo-dijital-pazarlama.html">SEO ve Dijital Pazarlama</a></li><li><a href="../blog/kategori/isletme-yazilimlari.html" aria-current="page">İşletme Yazılımları</a></li><li><a href="../blog/kategori/e-ticaret-odeme.html">E-ticaret ve Ödeme</a></li><li><a href="../blog/kategori/otomasyon-entegrasyon.html">Otomasyon ve Entegrasyon</a></li><li><a href="../blog/kategori/veri-raporlama.html">Veri ve Raporlama</a></li><li><a href="../blog/kategori/csharp-dotnet.html">C# ve .NET</a></li><li><a href="../blog/kategori/backend-api-veritabani.html">Backend, API ve Veritabanı</a></li><li><a href="../blog/kategori/yazilim-mimarisi-temiz-kod.html">Yazılım Mimarisi ve Temiz Kod</a></li><li><a href="../blog/kategori/sunucu-bulut-devops.html">Sunucu, Bulut ve DevOps</a></li><li><a href="../blog/kategori/guvenlik-kvkk.html">Güvenlik ve KVKK</a></li><li><a href="../blog/kategori/yapay-zeka.html">Yapay Zekâ</a></li><li><a href="../blog/kategori/proje-sureci-kariyer.html">Proje Süreci ve Kariyer</a></li></ul>
-      <a class="link-more aside-all" href="../blog/kategoriler.html">Tüm kategoriler <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-    </div>
-  </aside>
+<p>Satın alma süreci dijitalleştiğinde harcamalar görünür, onaylar hızlı, teslimatlar kontrollü hale gelir. Sürecinize uygun bir satın alma çözümü için <a href="../#iletisim">iletişime geçebilirsiniz</a>.</p><aside class="ai-note" role="note"><i aria-hidden="true" class="fa-solid fa-robot"></i><p><strong>Dipnot:</strong> Bu yazı yapay zekâ tarafından yazılmıştır. İçerik genel bilgilendirme amaçlıdır, yayımlandığı tarihteki bilgilere dayanır; kendi projenizde uygulamadan önce güncel resmî kaynaklarla ve gerektiğinde bir uzmanla doğrulayınız.</p></aside>
+</article>
+<aside class="article-aside">
+<div class="aside-card">
+<div class="aside-author"><img alt="" decoding="async" height="48" src="../assets/images/my-avatar.webp" width="48"/><span><b>Furkan Kapukaya</b><small>Yazılım geliştirici</small></span></div>
+<p>C# ve .NET ile işletmelere özel masaüstü, web ve konsol uygulamaları geliştiren yazılım geliştirici.</p>
+<a class="link-more" href="../hakkimda.html">Hakkımda <i aria-hidden="true" class="fa-solid fa-arrow-right"></i></a>
+</div>
+<div class="aside-card aside-card--cta">
+<b>Bir projeniz mi var?</b>
+<p>İhtiyacınızı paylaşın; size özel bir teklif hazırlansın.</p>
+<a class="btn btn--primary" href="../#iletisim">Teklif isteyin</a>
+</div>
+<div class="aside-card">
+<b class="aside-title">Kategoriler</b>
+<ul class="aside-cats"><li><a href="../blog/kategori/dijital-temeller.html">Dijital Temeller</a></li><li><a href="../blog/kategori/web-tasarim-gelistirme.html">Web Tasarım ve Geliştirme</a></li><li><a href="../blog/kategori/seo-dijital-pazarlama.html">SEO ve Dijital Pazarlama</a></li><li><a aria-current="page" href="../blog/kategori/isletme-yazilimlari.html">İşletme Yazılımları</a></li><li><a href="../blog/kategori/e-ticaret-odeme.html">E-ticaret ve Ödeme</a></li><li><a href="../blog/kategori/otomasyon-entegrasyon.html">Otomasyon ve Entegrasyon</a></li><li><a href="../blog/kategori/veri-raporlama.html">Veri ve Raporlama</a></li><li><a href="../blog/kategori/csharp-dotnet.html">C# ve .NET</a></li><li><a href="../blog/kategori/backend-api-veritabani.html">Backend, API ve Veritabanı</a></li><li><a href="../blog/kategori/yazilim-mimarisi-temiz-kod.html">Yazılım Mimarisi ve Temiz Kod</a></li><li><a href="../blog/kategori/sunucu-bulut-devops.html">Sunucu, Bulut ve DevOps</a></li><li><a href="../blog/kategori/guvenlik-kvkk.html">Güvenlik ve KVKK</a></li><li><a href="../blog/kategori/yapay-zeka.html">Yapay Zekâ</a></li><li><a href="../blog/kategori/proje-sureci-kariyer.html">Proje Süreci ve Kariyer</a></li></ul>
+<a class="link-more aside-all" href="../blog/kategoriler.html">Tüm kategoriler <i aria-hidden="true" class="fa-solid fa-arrow-right"></i></a>
+</div>
+</aside>
 </div>
 <section class="section">
-  <div class="wrap">
-    <div class="section__head"><h2>İlgili yazılar</h2></div>
-    <ul class="posts"><li class="post" data-cat="isletme" data-search="uretim takip programi is emrinden sevkiyata atolye yonetimi kucuk ve orta olcekli uretim isletmeleri icin is emri urun recetesi hammadde tuketimi fire takibi istasyon bazli ilerleme ve maliyet raporlarini iceren uretim takip yazilimi rehberi. isletme yazilimlari uretim takip programi is emri takibi urun recetesi fire takibi atolye yonetim yazilimi"><a href="../blog/uretim-takip-programi.html"><span class="post__cover post__cover--isletme"><img src="../assets/images/blog/thumb/uretim-takip-programi.webp" alt="" width="600" height="315" loading="lazy" decoding="async"></span><span class="post__meta"><span>İşletme Yazılımları</span><span>2 dk</span></span><h3>Üretim Takip Programı: İş Emrinden Sevkiyata Atölye Yönetimi</h3><p>Küçük ve orta ölçekli üretim işletmeleri için iş emri, ürün reçetesi, hammadde tüketimi, fire takibi, istasyon bazlı ilerleme ve maliyet raporlarını içeren üretim takip yazılımı rehberi.</p><span class="post__more">Yazıyı oku</span></a></li><li class="post" data-cat="isletme" data-search="stok takip programi nasil secilir isletmeler icin rehber stok takip programinda olmasi gereken ozellikler barkod ve coklu depo destegi raporlama hazir ve ozel yazilim karsilastirmasi ile secim kriterleri. isletme yazilimlari stok takip programi stok yonetimi depo yonetim yazilimi barkodlu stok takibi"><a href="../blog/stok-takip-programi-secimi.html"><span class="post__cover post__cover--isletme"><img src="../assets/images/blog/thumb/stok-takip-programi-secimi.webp" alt="" width="600" height="315" loading="lazy" decoding="async"></span><span class="post__meta"><span>İşletme Yazılımları</span><span>3 dk</span></span><h3>Stok Takip Programı Nasıl Seçilir? İşletmeler İçin Rehber</h3><p>Stok takip programında olması gereken özellikler, barkod ve çoklu depo desteği, raporlama, hazır ve özel yazılım karşılaştırması ile seçim kriterleri.</p><span class="post__more">Yazıyı oku</span></a></li><li class="post" data-cat="isletme" data-search="saha ekipleri icin mobil uygulama gorev konum ve fotografli rapor servis montaj bakim ve satis ekipleri icin saha uygulamasinin sagladiklari is emri atama cevrim disi calisma fotograf ve imza ile kanit rota planlama ve konum verisinde kvkk dikkat noktalari. isletme yazilimlari saha ekibi uygulamasi saha servis yazilimi mobil is emri servis formu cevrim disi uygulama saha yonetimi"><a href="../blog/saha-ekibi-mobil-uygulama.html"><span class="post__cover post__cover--isletme"><img src="../assets/images/blog/thumb/saha-ekibi-mobil-uygulama.webp" alt="" width="600" height="315" loading="lazy" decoding="async"></span><span class="post__meta"><span>İşletme Yazılımları</span><span>2 dk</span></span><h3>Saha Ekipleri İçin Mobil Uygulama: Görev, Konum ve Fotoğraflı Rapor</h3><p>Servis, montaj, bakım ve satış ekipleri için saha uygulamasının sağladıkları; iş emri atama, çevrim dışı çalışma, fotoğraf ve imza ile kanıt, rota planlama ve konum verisinde KVKK dikkat noktaları.</p><span class="post__more">Yazıyı oku</span></a></li></ul>
-    <div class="section__foot"><a class="link-more" href="../blog/kategori/isletme-yazilimlari.html">İşletme Yazılımları kategorisindeki tüm yazılar <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
-  </div>
+<div class="wrap">
+<div class="section__head"><h2>İlgili yazılar</h2></div>
+<ul class="posts"><li class="post" data-cat="isletme" data-search="uretim takip programi is emrinden sevkiyata atolye yonetimi kucuk ve orta olcekli uretim isletmeleri icin is emri urun recetesi hammadde tuketimi fire takibi istasyon bazli ilerleme ve maliyet raporlarini iceren uretim takip yazilimi rehberi. isletme yazilimlari uretim takip programi is emri takibi urun recetesi fire takibi atolye yonetim yazilimi"><a href="../blog/uretim-takip-programi.html"><span class="post__cover post__cover--isletme"><img alt="" decoding="async" height="315" loading="lazy" src="../assets/images/blog/thumb/uretim-takip-programi.webp" width="600"/></span><span class="post__meta"><span>İşletme Yazılımları</span><span>2 dk</span></span><h3>Üretim Takip Programı: İş Emrinden Sevkiyata Atölye Yönetimi</h3><p>Küçük ve orta ölçekli üretim işletmeleri için iş emri, ürün reçetesi, hammadde tüketimi, fire takibi, istasyon bazlı ilerleme ve maliyet raporlarını içeren üretim takip yazılımı rehberi.</p><span class="post__more">Yazıyı oku</span></a></li><li class="post" data-cat="isletme" data-search="stok takip programi nasil secilir isletmeler icin rehber stok takip programinda olmasi gereken ozellikler barkod ve coklu depo destegi raporlama hazir ve ozel yazilim karsilastirmasi ile secim kriterleri. isletme yazilimlari stok takip programi stok yonetimi depo yonetim yazilimi barkodlu stok takibi"><a href="../blog/stok-takip-programi-secimi.html"><span class="post__cover post__cover--isletme"><img alt="" decoding="async" height="315" loading="lazy" src="../assets/images/blog/thumb/stok-takip-programi-secimi.webp" width="600"/></span><span class="post__meta"><span>İşletme Yazılımları</span><span>3 dk</span></span><h3>Stok Takip Programı Nasıl Seçilir? İşletmeler İçin Rehber</h3><p>Stok takip programında olması gereken özellikler, barkod ve çoklu depo desteği, raporlama, hazır ve özel yazılım karşılaştırması ile seçim kriterleri.</p><span class="post__more">Yazıyı oku</span></a></li><li class="post" data-cat="isletme" data-search="saha ekipleri icin mobil uygulama gorev konum ve fotografli rapor servis montaj bakim ve satis ekipleri icin saha uygulamasinin sagladiklari is emri atama cevrim disi calisma fotograf ve imza ile kanit rota planlama ve konum verisinde kvkk dikkat noktalari. isletme yazilimlari saha ekibi uygulamasi saha servis yazilimi mobil is emri servis formu cevrim disi uygulama saha yonetimi"><a href="../blog/saha-ekibi-mobil-uygulama.html"><span class="post__cover post__cover--isletme"><img alt="" decoding="async" height="315" loading="lazy" src="../assets/images/blog/thumb/saha-ekibi-mobil-uygulama.webp" width="600"/></span><span class="post__meta"><span>İşletme Yazılımları</span><span>2 dk</span></span><h3>Saha Ekipleri İçin Mobil Uygulama: Görev, Konum ve Fotoğraflı Rapor</h3><p>Servis, montaj, bakım ve satış ekipleri için saha uygulamasının sağladıkları; iş emri atama, çevrim dışı çalışma, fotoğraf ve imza ile kanıt, rota planlama ve konum verisinde KVKK dikkat noktaları.</p><span class="post__more">Yazıyı oku</span></a></li></ul>
+<div class="section__foot"><a class="link-more" href="../blog/kategori/isletme-yazilimlari.html">İşletme Yazılımları kategorisindeki tüm yazılar <i aria-hidden="true" class="fa-solid fa-arrow-right"></i></a></div>
+</div>
 </section>
-
 </main>
 <footer class="k-footer">
-  <div class="k-footer__inner">
-    <div>
-      <a class="k-brand" href="../"><span class="k-brand__mark" aria-hidden="true">FK</span><span><span class="k-brand__name">Furkan Kapukaya</span><span class="k-brand__role">Kapukaya Development</span></span></a>
-      <p class="k-footer__slogan">Fikirden, her gün kullanılan yazılıma.</p>
-      <p>Masaüstü, web ve konsol uygulamalarıyla işletmelerin günlük süreçlerini kolaylaştıran, sade ve güvenilir yazılım çözümleri.</p>
-      <div class="k-footer__social"><a href="https://www.linkedin.com/in/furkankapukayaa" target="_blank" rel="me noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a><a href="https://github.com/furkankapukayaa" target="_blank" rel="me noopener" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a><a href="https://www.instagram.com/furkankapukayaa" target="_blank" rel="me noopener" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a><a href="https://twitter.com/furkankapukayaa" target="_blank" rel="me noopener" aria-label="X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a><a href="https://www.youtube.com/channel/UCwBs0J59FuWuStJIcgFgm5Q" target="_blank" rel="me noopener" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a></div>
-    </div>
-    <div>
-      <h2>Site</h2>
-      <ul>
-        <li><a href="../#hizmetler">Hizmetler</a></li>
-        <li><a href="../#isler">İşler</a></li>
-        <li><a href="../hakkimda.html">Hakkımda</a></li>
-        <li><a href="../blog/">Blog</a></li>
-      </ul>
-    </div>
-    <div>
-      <h2>İletişim</h2>
-      <ul>
-        <li><a href="mailto:info@kapukaya.dev">info@kapukaya.dev</a></li>
-        <li><a href="../#iletisim">Teklif formu</a></li>
-        <li>İstanbul, Türkiye</li>
-      </ul>
-    </div>
-  </div>
-  <div class="k-footer__bottom">
-    <span>© <span data-year>2026</span> Furkan Kapukaya</span>
-    <nav class="k-footer__legal" aria-label="Yasal bilgiler"><a href="../privacy.html">Gizlilik</a><a href="../kvkk-aydinlatma-metni.html">KVKK aydınlatma</a><a href="../cerez-politikasi.html">Çerez politikası</a><button type="button" data-consent-open>Çerez tercihleri</button><a href="../guvenlik.html">Güvenlik</a><a href="../kullanim-kosullari.html">Kullanım koşulları</a><a href="../acik-riza-metni.html">Açık rıza</a><a href="../veri-sahibi-basvuru.html">KVKK başvurusu</a></nav>
-  </div>
+<div class="k-footer__inner">
+<div>
+<a class="k-brand" href="../"><span aria-hidden="true" class="k-brand__mark">FK</span><span><span class="k-brand__name">Furkan Kapukaya</span><span class="k-brand__role">Kapukaya Development</span></span></a>
+<p class="k-footer__slogan">Fikirden, her gün kullanılan yazılıma.</p>
+<p>Masaüstü, web ve konsol uygulamalarıyla işletmelerin günlük süreçlerini kolaylaştıran, sade ve güvenilir yazılım çözümleri.</p>
+<div class="k-footer__social"><a aria-label="LinkedIn" href="https://www.linkedin.com/in/furkankapukayaa" rel="me noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-linkedin-in"></i></a><a aria-label="GitHub" href="https://github.com/furkankapukayaa" rel="me noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-github"></i></a><a aria-label="Instagram" href="https://www.instagram.com/furkankapukayaa" rel="me noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-instagram"></i></a><a aria-label="X" href="https://twitter.com/furkankapukayaa" rel="me noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-x-twitter"></i></a><a aria-label="YouTube" href="https://www.youtube.com/channel/UCwBs0J59FuWuStJIcgFgm5Q" rel="me noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-youtube"></i></a></div>
+</div>
+<div>
+<h2>Site</h2>
+<ul>
+<li><a href="../#hizmetler">Hizmetler</a></li>
+<li><a href="../#isler">İşler</a></li>
+<li><a href="../hakkimda.html">Hakkımda</a></li>
+<li><a href="../blog/">Blog</a></li>
+</ul>
+</div>
+<div>
+<h2>İletişim</h2>
+<ul>
+<li><a href="mailto:info@kapukaya.dev">info@kapukaya.dev</a></li>
+<li><a href="../#iletisim">Teklif formu</a></li>
+<li>İstanbul, Türkiye</li>
+</ul>
+</div>
+</div>
+<div class="k-footer__bottom">
+<span>© <span data-year="">2026</span> Furkan Kapukaya</span>
+<nav aria-label="Yasal bilgiler" class="k-footer__legal"><a href="../privacy.html">Gizlilik</a><a href="../kvkk-aydinlatma-metni.html">KVKK aydınlatma</a><a href="../cerez-politikasi.html">Çerez politikası</a><button data-consent-open="" type="button">Çerez tercihleri</button><a href="../guvenlik.html">Güvenlik</a><a href="../kullanim-kosullari.html">Kullanım koşulları</a><a href="../acik-riza-metni.html">Açık rıza</a><a href="../veri-sahibi-basvuru.html">KVKK başvurusu</a></nav>
+</div>
 </footer>
-<script src="../assets/js/site.js?v=2026120502" defer></script>
-<script src="../assets/js/blog.js?v=2026120502" defer></script>
-
-<script src="../assets/js/ui.js?v=2026120502" defer></script>
+<script defer="" src="../assets/js/site.js?v=20261207v7"></script>
+<script defer="" src="../assets/js/blog.js?v=2026120502"></script>
+<script defer="" src="../assets/js/ui.js?v=2026120502"></script>
 </body>
 </html>

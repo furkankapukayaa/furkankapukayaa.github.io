@@ -43,10 +43,10 @@
 <link as="font" crossorigin="" href="../assets/fonts/poppins-latin-400-normal.woff2" rel="preload" type="font/woff2"/>
 <link href="../assets/css/fonts.css?v=2026120502" rel="stylesheet"/>
 <link href="../assets/css/chrome.css?v=2026120502" rel="stylesheet"/>
-<link href="../assets/css/site.css?v=2026120502" rel="stylesheet"/>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "API Hata Yanıtları: Problem Details (RFC 9457) ile Standart Hata Formatı", "description": "API'lerde tutarlı hata yanıtı tasarımı, Problem Details standardı (RFC 9457), alanları, doğrulama hataları, ASP.NET Core'da kullanımı ve hata mesajlarında güvenlik.", "url": "https://kapukaya.dev/blog/api-hata-yaniti-problem-details.html", "mainEntityOfPage": "https://kapukaya.dev/blog/api-hata-yaniti-problem-details.html", "datePublished": "2026-10-05", "dateModified": "2026-10-05", "inLanguage": "tr", "articleSection": "Backend, API ve Veritabanı", "wordCount": 462, "timeRequired": "PT3M", "image": "https://kapukaya.dev/assets/images/blog/og/api-hata-yaniti-problem-details.jpg", "author": {"@type": "Person", "name": "Furkan Kapukaya", "url": "https://kapukaya.dev/hakkimda.html"}, "publisher": {"@type": "Person", "name": "Furkan Kapukaya", "url": "https://kapukaya.dev/"}, "keywords": "problem details, rfc 9457, api hata yanıtı, api error format, validation error, asp.net core problem details"}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Ana sayfa", "item": "https://kapukaya.dev/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://kapukaya.dev/blog/"}, {"@type": "ListItem", "position": 3, "name": "Backend, API ve Veritabanı", "item": "https://kapukaya.dev/blog/kategori/backend-api-veritabani.html"}, {"@type": "ListItem", "position": 4, "name": "API Hata Yanıtları: Problem Details (RFC 9457) ile Standart Hata Formatı", "item": "https://kapukaya.dev/blog/api-hata-yaniti-problem-details.html"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Hata mesajlarını Türkçe mi vermeliyim?", "acceptedAnswer": {"@type": "Answer", "text": "detail ve doğrulama mesajları kullanıcıya gösterilecekse istemcinin diline göre yerelleştirilebilir; type ise dil bağımsız sabit bir tanımlayıcı olarak kalmalıdır."}}, {"@type": "Question", "name": "Mevcut API'mi değiştirirsem istemciler bozulur mu?", "acceptedAnswer": {"@type": "Answer", "text": "Hata formatını değiştirmek de bir sözleşme değişikliğidir. Yeni bir API sürümüyle veya kademeli geçişle yapılmalıdır. Bkz. API versiyonlama."}}]}</script>
+<link href="../assets/css/site.css?v=20261207v7" rel="stylesheet"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"API Hata Yanıtları: Problem Details (RFC 9457) ile Standart Hata Formatı","description":"API'lerde tutarlı hata yanıtı tasarımı, Problem Details standardı (RFC 9457), alanları, doğrulama hataları, ASP.NET Core'da kullanımı ve hata mesajlarında güvenlik.","url":"https://kapukaya.dev/blog/api-hata-yaniti-problem-details.html","mainEntityOfPage":"https://kapukaya.dev/blog/api-hata-yaniti-problem-details.html","datePublished":"2026-10-05","dateModified":"2026-10-05","inLanguage":"tr","articleSection":"Backend, API ve Veritabanı","wordCount":462,"timeRequired":"PT3M","image":"https://kapukaya.dev/assets/images/blog/og/api-hata-yaniti-problem-details.jpg","author":{"@type":"Person","name":"Furkan Kapukaya","url":"https://kapukaya.dev/hakkimda.html"},"publisher":{"@type":"Person","name":"Furkan Kapukaya","url":"https://kapukaya.dev/"},"keywords":"problem details, rfc 9457, api hata yanıtı, api error format, validation error, asp.net core problem details"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana sayfa","item":"https://kapukaya.dev/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://kapukaya.dev/blog/"},{"@type":"ListItem","position":3,"name":"Backend, API ve Veritabanı","item":"https://kapukaya.dev/blog/kategori/backend-api-veritabani.html"},{"@type":"ListItem","position":4,"name":"API Hata Yanıtları: Problem Details (RFC 9457) ile Standart Hata Formatı","item":"https://kapukaya.dev/blog/api-hata-yaniti-problem-details.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hata mesajlarını Türkçe mi vermeliyim?","acceptedAnswer":{"@type":"Answer","text":"detail ve doğrulama mesajları kullanıcıya gösterilecekse istemcinin diline göre yerelleştirilebilir; type ise dil bağımsız sabit bir tanımlayıcı olarak kalmalıdır."}},{"@type":"Question","name":"Mevcut API'mi değiştirirsem istemciler bozulur mu?","acceptedAnswer":{"@type":"Answer","text":"Hata formatını değiştirmek de bir sözleşme değişikliğidir. Yeni bir API sürümüyle veya kademeli geçişle yapılmalıdır. Bkz. API versiyonlama."}}]}</script>
 <script defer="" src="../assets/js/analytics.js?v=2026120502"></script>
 </head>
 <body>
@@ -84,7 +84,7 @@
   "traceId": "00-4bf92f3577b34da6a3ce929d0e0e4736-00f067aa0ba902b7-01"
 }</code></pre>
 <h2 id="alanlar">Alanlar</h2>
-<div class="table-wrap"><table>
+<div aria-label="Yatay kaydırılabilir tablo" class="table-wrap" role="region" tabindex="0"><table>
 <thead><tr><th>Alan</th><th>Anlamı</th></tr></thead>
 <tbody>
 <tr><td>type</td><td>Hata türünü tanımlayan URI; dokümantasyona işaret edebilir</td></tr>
@@ -192,7 +192,7 @@ app.MapPost("/siparisler", (SiparisDto dto) =&gt;
 <nav aria-label="Yasal bilgiler" class="k-footer__legal"><a href="../privacy.html">Gizlilik</a><a href="../kvkk-aydinlatma-metni.html">KVKK aydınlatma</a><a href="../cerez-politikasi.html">Çerez politikası</a><button data-consent-open="" type="button">Çerez tercihleri</button><a href="../guvenlik.html">Güvenlik</a><a href="../kullanim-kosullari.html">Kullanım koşulları</a><a href="../acik-riza-metni.html">Açık rıza</a><a href="../veri-sahibi-basvuru.html">KVKK başvurusu</a></nav>
 </div>
 </footer>
-<script defer="" src="../assets/js/site.js?v=2026120502"></script>
+<script defer="" src="../assets/js/site.js?v=20261207v7"></script>
 <script defer="" src="../assets/js/blog.js?v=2026120502"></script>
 <script defer="" src="../assets/js/ui.js?v=2026120502"></script>
 </body>
