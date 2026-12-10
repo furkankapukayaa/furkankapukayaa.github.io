@@ -519,7 +519,7 @@
     var load = function() {
       if (items || !window.fetch) return;
       items = [];
-      fetch(base + 'assets/data/search.json?v=20261207v7').then((function(r) {
+      fetch(base + 'assets/data/search.json?v=20261210v2').then((function(r) {
         return r.json();
       })).then((function(j) {
         items = j.map((function(x) {

@@ -1,48 +1,491 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:ns0="http://www.w3.org/2005/Atom" version="2.0">
   <channel>
-<title>Furkan Kapukaya Blog</title><link>https://kapukaya.dev/blog/</link><atom:link href="https://kapukaya.dev/feed.xml" rel="self" type="application/rss+xml" /><description>Yazılım, teknoloji, donanım, yapay zekâ, programlama, otomasyon ve güvenlik rehberleri. Tam arşiv: https://kapukaya.dev/blog/</description><language>tr</language><lastBuildDate>Mon, 07 Dec 2026 18:04:00 +0300</lastBuildDate>
-<item><title>Record ve değer eşitliği: C# ile sağlam uygulamalar – bölüm 1</title><link>https://kapukaya.dev/blog/ders-c-ile-saglam-uygulamalar-01-record-ve-deger-esitligi.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-c-ile-saglam-uygulamalar-01-record-ve-deger-esitligi.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>C# ve .NET</category><description>Record iki nesnenin değerlerini karşılaştırabilir; kimlik temelli eşitlik gereken entity için sınıf kullanın.</description></item><item><title>Minimal API route: ASP.NET Core servis atölyesi – bölüm 1</title><link>https://kapukaya.dev/blog/ders-asp-net-core-servis-atolyesi-01-minimal-api-route.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-asp-net-core-servis-atolyesi-01-minimal-api-route.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>C# ve .NET</category><description>GET ve POST rotalarını ayrı sözleşmelere bağlayın.</description></item><item><title>Execution plan okuma: SQL Server sorgu laboratuvarı – bölüm 1</title><link>https://kapukaya.dev/blog/ders-sql-server-sorgu-laboratuvari-01-execution-plan-okuma.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-sql-server-sorgu-laboratuvari-01-execution-plan-okuma.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Backend, API ve Veritabanı</category><description>Gerçek planda tahmin edilen ve gerçek satır sayılarını karşılaştırın.</description></item><item><title>Pathlib yolları: Python otomasyon atölyesi – bölüm 1</title><link>https://kapukaya.dev/blog/ders-python-otomasyon-atolyesi-01-pathlib-yollari.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-python-otomasyon-atolyesi-01-pathlib-yollari.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Otomasyon ve Entegrasyon</category><description>Dosya yollarını platforma bağımlı metin birleştirme yerine Path ile oluşturun.</description></item><item><title>const ve let: JavaScript tarayıcı programlama – bölüm 1</title><link>https://kapukaya.dev/blog/ders-javascript-tarayici-programlama-01-const-ve-let.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-javascript-tarayici-programlama-01-const-ve-let.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Web Tasarım ve Geliştirme</category><description>Yeniden atanmayan bağlamayı const ile tanımlayın, nesne mutasyonunu ayrı değerlendirin.</description></item><item><title>Strict mode: TypeScript ile güvenli istemci – bölüm 1</title><link>https://kapukaya.dev/blog/ders-typescript-ile-guvenli-istemci-01-strict-mode.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-typescript-ile-guvenli-istemci-01-strict-mode.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Web Tasarım ve Geliştirme</category><description>Tip denetimini gevşetmek yerine hatalı varsayımları strict ile ortaya çıkarın.</description></item><item><title>Semantic landmark: HTML CSS responsive tasarım – bölüm 1</title><link>https://kapukaya.dev/blog/ders-html-css-responsive-tasarim-01-semantic-landmark.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-html-css-responsive-tasarim-01-semantic-landmark.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Web Tasarım ve Geliştirme</category><description>Header nav main aside footer bölgelerini ekran okuyucu için anlamlı kurun.</description></item><item><title>Component sınırı: React bileşen mimarisi – bölüm 1</title><link>https://kapukaya.dev/blog/ders-react-bilesen-mimarisi-01-component-siniri.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-react-bilesen-mimarisi-01-component-siniri.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Web Tasarım ve Geliştirme</category><description>Tek bir bileşenin sorumluluğunu görünüm veya iş akışına göre sınırlayın.</description></item><item><title>Staging area: Git ve sürüm kontrolü – bölüm 1</title><link>https://kapukaya.dev/blog/ders-git-ve-surum-kontrolu-01-staging-area.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-git-ve-surum-kontrolu-01-staging-area.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Proje Süreci ve Kariyer</category><description>Commit içine yalnız ilgili dosya ve hunks ekleyin.</description></item><item><title>Image ve container: Docker uygulama paketleme – bölüm 1</title><link>https://kapukaya.dev/blog/ders-docker-uygulama-paketleme-01-image-ve-container.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-docker-uygulama-paketleme-01-image-ve-container.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Sunucu, Bulut ve DevOps</category><description>İmajın şablon, container'ın çalışan örnek olduğunu ayrı değerlendirin.</description></item><item><title>Dosya izinleri: Linux sunucu yönetimi – bölüm 1</title><link>https://kapukaya.dev/blog/ders-linux-sunucu-yonetimi-01-dosya-izinleri.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-linux-sunucu-yonetimi-01-dosya-izinleri.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Sunucu, Bulut ve DevOps</category><description>Okuma yazma çalıştırma haklarını dosya sahibi ve grup bazında kontrol edin.</description></item><item><title>Application pool: Windows ve IIS işletimi – bölüm 1</title><link>https://kapukaya.dev/blog/ders-windows-ve-iis-isletimi-01-application-pool.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-windows-ve-iis-isletimi-01-application-pool.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Sunucu, Bulut ve DevOps</category><description>Uygulamaları ayrı pool ve kimlikle izole edin.</description></item><item><title>MAC adresi: Ağ temelleri ve sorun giderme – bölüm 1</title><link>https://kapukaya.dev/blog/ders-ag-temelleri-ve-sorun-giderme-01-mac-adresi.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-ag-temelleri-ve-sorun-giderme-01-mac-adresi.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Dijital Temeller</category><description>Yerel ağdaki arayüz kimliğiyle IP adresinin rolünü ayırın.</description></item><item><title>CPU çekirdekleri: Bilgisayar donanımı seçimi – bölüm 1</title><link>https://kapukaya.dev/blog/ders-bilgisayar-donanimi-secimi-01-cpu-cekirdekleri.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-bilgisayar-donanimi-secimi-01-cpu-cekirdekleri.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Dijital Temeller</category><description>Paralel derleme süresini tek çekirdek performansıyla ayrı ölçün.</description></item><item><title>Token sayımı: Yapay zekâ model değerlendirme – bölüm 1</title><link>https://kapukaya.dev/blog/ders-yapay-zeka-model-degerlendirme-01-token-sayimi.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-yapay-zeka-model-degerlendirme-01-token-sayimi.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Yapay Zekâ</category><description>Girdi ve çıktı token miktarını model tokenizer ile ölçün.</description></item><item><title>Belge envanteri: RAG ve kurumsal belge arama – bölüm 1</title><link>https://kapukaya.dev/blog/ders-rag-ve-kurumsal-belge-arama-01-belge-envanteri.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-rag-ve-kurumsal-belge-arama-01-belge-envanteri.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Yapay Zekâ</category><description>Her dosyanın sahibi erişim sınıfı ve sürümünü belirleyin.</description></item><item><title>Brief tanımı: AI video üretim laboratuvarı – bölüm 1</title><link>https://kapukaya.dev/blog/ders-ai-video-uretim-laboratuvari-01-brief-tanimi.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-ai-video-uretim-laboratuvari-01-brief-tanimi.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Yapay Zekâ</category><description>Tek ürün faydası hedef kitle ve yayın kanalını bir cümleye indirin.</description></item><item><title>Görsel brief: AI görsel tasarım laboratuvarı – bölüm 1</title><link>https://kapukaya.dev/blog/ders-ai-gorsel-tasarim-laboratuvari-01-gorsel-brief.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-ai-gorsel-tasarim-laboratuvari-01-gorsel-brief.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Yapay Zekâ</category><description>Kullanım yeri hedef kitle ana fikir ve boyutu belirleyin.</description></item><item><title>Primary key: PostgreSQL veri modelleme – bölüm 1</title><link>https://kapukaya.dev/blog/ders-postgresql-veri-modelleme-01-primary-key.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-postgresql-veri-modelleme-01-primary-key.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Backend, API ve Veritabanı</category><description>Değişmeyen satır kimliği tanımlayın.</description></item><item><title>Dosya tabanlı veritabanı: SQLite yerel uygulamalar – bölüm 1</title><link>https://kapukaya.dev/blog/ders-sqlite-yerel-uygulamalar-01-dosya-tabanli-veritabani.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-sqlite-yerel-uygulamalar-01-dosya-tabanli-veritabani.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Backend, API ve Veritabanı</category><description>Yazma izinleri ve dosya konumunu belirleyin.</description></item><item><title>Key naming: Redis ve önbellek – bölüm 1</title><link>https://kapukaya.dev/blog/ders-redis-ve-onbellek-01-key-naming.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-redis-ve-onbellek-01-key-naming.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Backend, API ve Veritabanı</category><description>Ortam ve veri türünü anahtar önekiyle ayırın.</description></item><item><title>Resource URL: REST API sözleşme tasarımı – bölüm 1</title><link>https://kapukaya.dev/blog/ders-rest-api-sozlesme-tasarimi-01-resource-url.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-rest-api-sozlesme-tasarimi-01-resource-url.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Backend, API ve Veritabanı</category><description>Kaynağı isim tabanlı tutarlı yol ile temsil edin.</description></item><item><title>DbContext lifetime: Entity Framework Core veri erişimi – bölüm 1</title><link>https://kapukaya.dev/blog/ders-entity-framework-core-veri-erisimi-01-dbcontext-lifetime.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-entity-framework-core-veri-erisimi-01-dbcontext-lifetime.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>C# ve .NET</category><description>Context'i kısa iş birimiyle sınırlayın.</description></item><item><title>Framework envanteri: .NET Framework modernizasyonu – bölüm 1</title><link>https://kapukaya.dev/blog/ders-net-framework-modernizasyonu-01-framework-envanteri.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-net-framework-modernizasyonu-01-framework-envanteri.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>C# ve .NET</category><description>Hedef framework ve bağımlı assembly sürümlerini kaydedin.</description></item><item><title>XAML layout: WPF ve masaüstü arayüzü – bölüm 1</title><link>https://kapukaya.dev/blog/ders-wpf-ve-masaustu-arayuzu-01-xaml-layout.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-wpf-ve-masaustu-arayuzu-01-xaml-layout.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>C# ve .NET</category><description>Grid satır ve kolonlarını içeriğe göre tanımlayın.</description></item><item><title>JDK ve JVM: Java uygulama geliştirme – bölüm 1</title><link>https://kapukaya.dev/blog/ders-java-uygulama-gelistirme-01-jdk-ve-jvm.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-java-uygulama-gelistirme-01-jdk-ve-jvm.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Yazılım Mimarisi ve Temiz Kod</category><description>Derleme aracı ile çalışma ortamının rollerini ayırın.</description></item><item><title>Go module: Go ile servis programlama – bölüm 1</title><link>https://kapukaya.dev/blog/ders-go-ile-servis-programlama-01-go-module.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-go-ile-servis-programlama-01-go-module.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Backend, API ve Veritabanı</category><description>Modül yolunu ve bağımlılık sürümünü go.mod ile yönetin.</description></item><item><title>Cargo proje: Rust ile bellek güvenliği – bölüm 1</title><link>https://kapukaya.dev/blog/ders-rust-ile-bellek-guvenligi-01-cargo-proje.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-rust-ile-bellek-guvenligi-01-cargo-proje.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Yazılım Mimarisi ve Temiz Kod</category><description>Bağımlılık ve build ayarını Cargo.toml ile yönetin.</description></item><item><title>Val ve var: Kotlin Android temelleri – bölüm 1</title><link>https://kapukaya.dev/blog/ders-kotlin-android-temelleri-01-val-ve-var.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-kotlin-android-temelleri-01-val-ve-var.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Web Tasarım ve Geliştirme</category><description>Yeniden atanmayacak değeri val ile tanımlayın.</description></item><item><title>Composer: PHP ve Laravel uygulama geliştirme – bölüm 1</title><link>https://kapukaya.dev/blog/ders-php-ve-laravel-uygulama-gelistirme-01-composer.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-php-ve-laravel-uygulama-gelistirme-01-composer.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Backend, API ve Veritabanı</category><description>Bağımlılık kilit dosyasını sürüm kontrolüne alın.</description></item><item><title>Event loop: Node.js servis geliştirme – bölüm 1</title><link>https://kapukaya.dev/blog/ders-node-js-servis-gelistirme-01-event-loop.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-node-js-servis-gelistirme-01-event-loop.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Backend, API ve Veritabanı</category><description>Bloke eden uzun CPU işini istek yolundan çıkarın.</description></item><item><title>Single file component: Vue uygulama atölyesi – bölüm 1</title><link>https://kapukaya.dev/blog/ders-vue-uygulama-atolyesi-01-single-file-component.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-vue-uygulama-atolyesi-01-single-file-component.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Web Tasarım ve Geliştirme</category><description>Template script style sınırlarını bileşen içinde belirleyin.</description></item><item><title>Dil niteliği: Web erişilebilirlik laboratuvarı – bölüm 1</title><link>https://kapukaya.dev/blog/ders-web-erisilebilirlik-laboratuvari-01-dil-niteligi.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-web-erisilebilirlik-laboratuvari-01-dil-niteligi.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Web Tasarım ve Geliştirme</category><description>Belgenin ana dilini lang ile tanımlayın.</description></item><item><title>LCP adayı: Web performans mühendisliği – bölüm 1</title><link>https://kapukaya.dev/blog/ders-web-performans-muhendisligi-01-lcp-adayi.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-web-performans-muhendisligi-01-lcp-adayi.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>SEO ve Dijital Pazarlama</category><description>En büyük görünür içerik öğesini tarayıcı ölçümünden belirleyin.</description></item><item><title>Search intent: Teknik SEO ve arama görünürlüğü – bölüm 1</title><link>https://kapukaya.dev/blog/ders-teknik-seo-ve-arama-gorunurlugu-01-search-intent.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-teknik-seo-ve-arama-gorunurlugu-01-search-intent.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>SEO ve Dijital Pazarlama</category><description>Tek sayfaya tek belirgin kullanıcı ihtiyacı verin.</description></item><item><title>Pod: Kubernetes uygulama işletimi – bölüm 1</title><link>https://kapukaya.dev/blog/ders-kubernetes-uygulama-isletimi-01-pod.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-kubernetes-uygulama-isletimi-01-pod.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Sunucu, Bulut ve DevOps</category><description>Birlikte çalışan container yaşam döngüsünü tanımlayın.</description></item><item><title>Workflow tetikleyici: CI CD ve yayın mühendisliği – bölüm 1</title><link>https://kapukaya.dev/blog/ders-ci-cd-ve-yayin-muhendisligi-01-workflow-tetikleyici.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-ci-cd-ve-yayin-muhendisligi-01-workflow-tetikleyici.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Sunucu, Bulut ve DevOps</category><description>Pull request ve sürüm yayın olaylarını ayrı tanımlayın.</description></item><item><title>Resource group: Bulut mimarisi ve Azure – bölüm 1</title><link>https://kapukaya.dev/blog/ders-bulut-mimarisi-ve-azure-01-resource-group.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-bulut-mimarisi-ve-azure-01-resource-group.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Sunucu, Bulut ve DevOps</category><description>Yaşam döngüsü ortak kaynakları yönetim grubunda toplayın.</description></item><item><title>Varlık envanteri: Siber güvenlik savunma laboratuvarı – bölüm 1</title><link>https://kapukaya.dev/blog/ders-siber-guvenlik-savunma-laboratuvari-01-varlik-envanteri.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-siber-guvenlik-savunma-laboratuvari-01-varlik-envanteri.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Güvenlik ve KVKK</category><description>Cihaz uygulama hesap ve veri sahibini kaydedin.</description></item><item><title>Authentication ve authorization: Kimlik ve erişim mimarisi – bölüm 1</title><link>https://kapukaya.dev/blog/ders-kimlik-ve-erisim-mimarisi-01-authentication-ve-authorization.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-kimlik-ve-erisim-mimarisi-01-authentication-ve-authorization.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Güvenlik ve KVKK</category><description>Kullanıcı kimliğini doğrulamakla işleme izin vermeyi ayırın.</description></item><item><title>Threat modeling: Güvenli web geliştirme – bölüm 1</title><link>https://kapukaya.dev/blog/ders-guvenli-web-gelistirme-01-threat-modeling.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-guvenli-web-gelistirme-01-threat-modeling.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Güvenlik ve KVKK</category><description>Güven sınırları ve veri akışını diyagramla belirleyin.</description></item><item><title>Source contract: Veri mühendisliği ve ETL – bölüm 1</title><link>https://kapukaya.dev/blog/ders-veri-muhendisligi-ve-etl-01-source-contract.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-veri-muhendisligi-ve-etl-01-source-contract.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Veri ve Raporlama</category><description>Kaynak alan tiplerini ve değişim politikasını belirleyin.</description></item><item><title>Star schema: Power BI ve analitik model – bölüm 1</title><link>https://kapukaya.dev/blog/ders-power-bi-ve-analitik-model-01-star-schema.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-power-bi-ve-analitik-model-01-star-schema.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Veri ve Raporlama</category><description>Fact tabloyu boyut tablolarından ayırın.</description></item><item><title>Stok kartı: ERP ve stok yazılımı – bölüm 1</title><link>https://kapukaya.dev/blog/ders-erp-ve-stok-yazilimi-01-stok-karti.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-erp-ve-stok-yazilimi-01-stok-karti.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>İşletme Yazılımları</category><description>Ürün kodunu değişmeyen iş kimliğiyle tanımlayın.</description></item><item><title>Event ve command: Mesaj kuyrukları ve olay mimarisi – bölüm 1</title><link>https://kapukaya.dev/blog/ders-mesaj-kuyruklari-ve-olay-mimarisi-01-event-ve-command.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-mesaj-kuyruklari-ve-olay-mimarisi-01-event-ve-command.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Otomasyon ve Entegrasyon</category><description>Gerçekleşmiş olay ile yapılması istenen işi ayırın.</description></item><item><title>Unit test: Test otomasyonu ve kalite – bölüm 1</title><link>https://kapukaya.dev/blog/ders-test-otomasyonu-ve-kalite-01-unit-test.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-test-otomasyonu-ve-kalite-01-unit-test.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Yazılım Mimarisi ve Temiz Kod</category><description>Saf iş kuralını dış bağımlılık olmadan sınayın.</description></item><item><title>Log level: Gözlemlenebilirlik ve SRE – bölüm 1</title><link>https://kapukaya.dev/blog/ders-gozlemlenebilirlik-ve-sre-01-log-level.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-gozlemlenebilirlik-ve-sre-01-log-level.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Sunucu, Bulut ve DevOps</category><description>Debug bilgi uyarı ve hatayı kullanım amacına göre ayırın.</description></item><item><title>Manifest V3: Chrome uzantısı geliştirme – bölüm 1</title><link>https://kapukaya.dev/blog/ders-chrome-uzantisi-gelistirme-01-manifest-v3.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-chrome-uzantisi-gelistirme-01-manifest-v3.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Web Tasarım ve Geliştirme</category><description>Uzantı adı sürümü ve bileşenlerini manifestte tanımlayın.</description></item><item><title>Mikrodenetleyici: IoT ve gömülü sistemler – bölüm 1</title><link>https://kapukaya.dev/blog/ders-iot-ve-gomulu-sistemler-01-mikrodenetleyici.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-iot-ve-gomulu-sistemler-01-mikrodenetleyici.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Dijital Temeller</category><description>GPIO bellek ve güç gereksinimini kart kapasitesiyle eşleştirin.</description></item><item><title>Game loop: Oyun geliştirme ve grafik – bölüm 1</title><link>https://kapukaya.dev/blog/ders-oyun-gelistirme-ve-grafik-01-game-loop.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-oyun-gelistirme-ve-grafik-01-game-loop.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Web Tasarım ve Geliştirme</category><description>Güncelleme ve çizim zamanlamasını ayırın.</description></item><item><title>Big O zaman: Veri yapıları ve algoritmalar – bölüm 1</title><link>https://kapukaya.dev/blog/ders-veri-yapilari-ve-algoritmalar-01-big-o-zaman.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-veri-yapilari-ve-algoritmalar-01-big-o-zaman.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Yazılım Mimarisi ve Temiz Kod</category><description>Girdi büyüdükçe işlem sayısının nasıl değiştiğini inceleyin.</description></item><item><title>Görev sözleşmesi: AI ajanları ile kontrollü otomasyon – bölüm 1</title><link>https://kapukaya.dev/blog/ders-ai-ajanlari-ile-kontrollu-otomasyon-01-gorev-sozlesmesi.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-ai-ajanlari-ile-kontrollu-otomasyon-01-gorev-sozlesmesi.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Yapay Zekâ</category><description>Girdi çıktı ve yasak eylemleri yazılı sınırla tanımlayın.</description></item><item><title>Parametre sayısı: Yerel LLM ve AI donanımı – bölüm 1</title><link>https://kapukaya.dev/blog/ders-yerel-llm-ve-ai-donanimi-01-parametre-sayisi.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-yerel-llm-ve-ai-donanimi-01-parametre-sayisi.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Yapay Zekâ</category><description>Model ağırlığı ve çalışma belleğini ayrı hesaplayın.</description></item><item><title>Sample rate: AI ses ve medya işleme – bölüm 1</title><link>https://kapukaya.dev/blog/ders-ai-ses-ve-medya-isleme-01-sample-rate.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-ai-ses-ve-medya-isleme-01-sample-rate.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Yapay Zekâ</category><description>Kaynak ve çıktı örnekleme hızını uygun dönüşümle eşleştirin.</description></item><item><title>Read CSV: Pandas veri analizi – bölüm 1</title><link>https://kapukaya.dev/blog/ders-pandas-veri-analizi-01-read-csv.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-pandas-veri-analizi-01-read-csv.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Veri ve Raporlama</category><description>Ayraç encoding ve kolon tipini açıkça belirleyin.</description></item><item><title>Dosya şablonu: Excel ve iş uygulaması entegrasyonu – bölüm 1</title><link>https://kapukaya.dev/blog/ders-excel-ve-is-uygulamasi-entegrasyonu-01-dosya-sablonu.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-excel-ve-is-uygulamasi-entegrasyonu-01-dosya-sablonu.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Otomasyon ve Entegrasyon</category><description>Kolon adı tip ve zorunlu alanı sürümlü tanımlayın.</description></item><item><title>Layered architecture: Yazılım mimarisi ve tasarım kalıpları – bölüm 1</title><link>https://kapukaya.dev/blog/ders-yazilim-mimarisi-ve-tasarim-kaliplari-01-layered-architecture.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-yazilim-mimarisi-ve-tasarim-kaliplari-01-layered-architecture.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Yazılım Mimarisi ve Temiz Kod</category><description>UI iş mantığı ve veri erişimini açık katmanlara ayırın.</description></item><item><title>HDD ve SSD: Depolama ve yedekleme teknolojileri – bölüm 1</title><link>https://kapukaya.dev/blog/ders-depolama-ve-yedekleme-teknolojileri-01-hdd-ve-ssd.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ders-depolama-ve-yedekleme-teknolojileri-01-hdd-ve-ssd.html</guid><pubDate>Mon, 07 Dec 2026 18:04:00 +0300</pubDate><category>Sunucu, Bulut ve DevOps</category><description>Rastgele I/O ve ardışık aktarım ihtiyacını ayrı değerlendirin.</description></item><item><title>AB Yapay Zekâ Yasası: 2026 uygulama ve denetim gündemi</title><link>https://kapukaya.dev/blog/gundem-ab-ai-act-22-10.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/gundem-ab-ai-act-22-10.html</guid><pubDate>Mon, 07 Dec 2026 14:28:00 +0300</pubDate><category>Dijital teknoloji mevzuatı</category><description>Avrupa Komisyonunun uygulama çerçevesi sayfası, bazı AI Act denetim yetkilerinin 2 Ağustos 2026 itibarıyla uygulanmaya başladığını belirtiyor.</description></item>
-<item><title>Google 2026 arama ve GEO gündemi: toplu AI içeriklerin kalite riski</title><link>https://kapukaya.dev/blog/gundem-spam-politikalari-33-18.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/gundem-spam-politikalari-33-18.html</guid><pubDate>Mon, 07 Dec 2026 14:28:00 +0300</pubDate><category>Dijital pazarlama ve arama</category><description>Google Search Central’ın üretken AI içerik rehberi, kullanıcıya değer katmadan çok sayıda sayfa üretmenin ölçekli içerik kötüye kullanımı politikasını ihlal edebileceğini açıklıyor.</description></item>
-<item><title>Yapay zekâ ile video yapımı: baştan sona iş akışı</title><link>https://kapukaya.dev/blog/yapay-zeka-ile-video-yapimi-bastan-sona-is-akisi.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/yapay-zeka-ile-video-yapimi-bastan-sona-is-akisi.html</guid><pubDate>Sat, 05 Dec 2026 14:28:00 +0300</pubDate><category>Yapay Zekâ</category><description>Metin, referans kare veya çekimden kısa klipler üretip kurgu, ses ve altyazıyla birleştirmek AI video üretiminin temelidir. 15 saniyelik bir ürün anlatımı için üç adet beş saniyelik plan tasarlayın: giriş, kullanım ve kapanış. Her planın görselini ayrı oluşturup aynı ışık ve renk tarifini kullanın.</description></item>
-<item><title>Metinden videoya üretim için prompt nasıl yazılır</title><link>https://kapukaya.dev/blog/metinden-videoya-uretim-icin-prompt-nasil-yazilir.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/metinden-videoya-uretim-icin-prompt-nasil-yazilir.html</guid><pubDate>Sat, 05 Dec 2026 14:28:00 +0300</pubDate><category>Yapay Zekâ</category><description>Text-to-video istemi özne, eylem, mekân, ışık, kamera ve süre ilişkisini tarif eder. Örnek istem: ahşap masada sade bir kahve fincanı, sabah yan ışığı, buhar yükseliyor, kamera yavaşça yaklaşıyor, tek kesintisiz plan. Önce yalnızca kamera hareketini değiştirerek alternatif alın.</description></item>
-<item><title>Görselden videoya hareket verme teknikleri</title><link>https://kapukaya.dev/blog/gorselden-videoya-hareket-verme-teknikleri.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/gorselden-videoya-hareket-verme-teknikleri.html</guid><pubDate>Sat, 05 Dec 2026 14:28:00 +0300</pubDate><category>Yapay Zekâ</category><description>Image-to-video, bir başlangıç karesini zamansal hareket için referans olarak kullanır. Bir ürün fotoğrafında önce arka plan ve ürün sınırlarını temizleyin. Hafif kamera kayması ve arka plan hareketi isteyin; ürünü sabit tutun. Çıktıyı ilk kareyle yan yana karşılaştırın.</description></item>
-<item><title>AI video için storyboard hazırlama</title><link>https://kapukaya.dev/blog/ai-video-icin-storyboard-hazirlama.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ai-video-icin-storyboard-hazirlama.html</guid><pubDate>Sat, 05 Dec 2026 14:28:00 +0300</pubDate><category>Yapay Zekâ</category><description>Storyboard, üretim başlamadan önce planların içeriğini, sürelerini ve birbirleriyle ilişkisini gösterir. Bir eğitim videosunda tabloya plan numarası, saniye, anlatıcı metni, başlangıç görseli, hareket ve ses yazın. Önce tüm küçük kareleri onaylatın, sonra klip üretimine geçin.</description></item>
-<item><title>AI video üretiminde karakter tutarlılığı</title><link>https://kapukaya.dev/blog/ai-video-uretiminde-karakter-tutarliligi.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ai-video-uretiminde-karakter-tutarliligi.html</guid><pubDate>Sat, 05 Dec 2026 14:28:00 +0300</pubDate><category>Yapay Zekâ</category><description>Karakter tutarlılığı aynı kişinin görünümünü, kıyafetini ve ayırt edici özelliklerini planlar arasında korumaktır. Kurgu bir karakter için ön, yan ve üç çeyrek açıdan bir referans kartı hazırlayın. Saç, kıyafet ve renkleri sabitleyip sahne başına yalnızca poz ve arka planı değiştirin.</description></item>
-<item><title>Yapay zekâ ile ürün tanıtım videosu</title><link>https://kapukaya.dev/blog/yapay-zeka-ile-urun-tanitim-videosu.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/yapay-zeka-ile-urun-tanitim-videosu.html</guid><pubDate>Sat, 05 Dec 2026 14:28:00 +0300</pubDate><category>Yapay Zekâ</category><description>Ürün tanıtımı için üretilen hareketli sahneler, gerçek ürün fotoğrafıyla desteklendiğinde kullanım senaryosunu anlaşılır kılar. Bir masa lambası için kapalı görünüm, açılma ve ortam aydınlatması olmak üzere üç plan hazırlayın. Gerçek ürün ölçüleri ve renkleri referans alın, teknik bilgileri kurgu katmanında yazın.</description></item>
-<item><title>AI ile dikey kısa video hazırlama</title><link>https://kapukaya.dev/blog/ai-ile-dikey-kisa-video-hazirlama.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ai-ile-dikey-kisa-video-hazirlama.html</guid><pubDate>Sat, 05 Dec 2026 14:28:00 +0300</pubDate><category>Yapay Zekâ</category><description>Dikey video üretiminde 9:16 kompozisyon ve mobil ekrandaki güvenli yazı alanı önemlidir. 20 saniyelik ipucu videosunu dört beş saniyelik parçaya bölün. Ana nesneyi merkezde, altyazıyı platform arayüzünden uzak tutun; yatay ve dikey kırpımları ayrı kontrol edin.</description></item>
-<item><title>AI video üretiminde kamera hareketi tarifleri</title><link>https://kapukaya.dev/blog/ai-video-uretiminde-kamera-hareketi-tarifleri.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ai-video-uretiminde-kamera-hareketi-tarifleri.html</guid><pubDate>Sat, 05 Dec 2026 14:28:00 +0300</pubDate><category>Yapay Zekâ</category><description>Kamera hareketi, sahnedeki nesnelerin hareketinden ayrı olarak görüş noktasının nasıl değiştiğini tarif eder. Sabit ürün üzerinde önce statik plan, sonra yavaş dolly-in, ardından yana kayma üretin. Perspektif değişiminin arka planda mantıklı olup olmadığını değerlendirin.</description></item>
-<item><title>Yapay zekâ videosunda sahneler arası geçiş</title><link>https://kapukaya.dev/blog/yapay-zeka-videosunda-sahneler-arasi-gecis.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/yapay-zeka-videosunda-sahneler-arasi-gecis.html</guid><pubDate>Sat, 05 Dec 2026 14:28:00 +0300</pubDate><category>Yapay Zekâ</category><description>Kurgusal süreklilik, ayrı üretilmiş kliplerin renk, hareket ve kompozisyon açısından birbirine bağlanmasını sağlar. İlk klibin son karesini ikinci klibin başlangıç referansı olarak kullanın. Kesmeyi nesne hareketinin aynı yönünde yapın ve renk sıcaklığını kurgu yazılımında eşitleyin.</description></item>
-<item><title>AI video üretiminde başlangıç ve bitiş karesi</title><link>https://kapukaya.dev/blog/ai-video-uretiminde-baslangic-ve-bitis-karesi.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ai-video-uretiminde-baslangic-ve-bitis-karesi.html</guid><pubDate>Sat, 05 Dec 2026 14:28:00 +0300</pubDate><category>Yapay Zekâ</category><description>Bazı video araçları hareketi başlangıç ve hedef kare arasındaki geçişle sınırlandırabilir. Bir kutunun kapalı ve açık görünümünü aynı açıdan hazırlayın. Aradaki hareketi kısa bir klipte üretin ve menteşe geometrisinin korunup korunmadığını izleyin.</description></item>
-<item><title>AI ile video reklam taslağı hazırlama</title><link>https://kapukaya.dev/blog/ai-ile-video-reklam-taslagi-hazirlama.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ai-ile-video-reklam-taslagi-hazirlama.html</guid><pubDate>Sat, 05 Dec 2026 14:28:00 +0300</pubDate><category>Yapay Zekâ</category><description>AI klipleri reklam fikrini düşük maliyetle sınamak için ön görselleştirme sağlar. Aynı gerçek ürün fotoğrafından üç konsept üretin: kullanım ortamı, detay çekimi ve sade stüdyo. Metin ve çağrıyı dışarıda ekleyerek konseptleri aynı hedef kitleye göre karşılaştırın.</description></item>
-<item><title>AI ile eğitim videosu senaryosu oluşturma</title><link>https://kapukaya.dev/blog/ai-ile-egitim-videosu-senaryosu-olusturma.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ai-ile-egitim-videosu-senaryosu-olusturma.html</guid><pubDate>Sat, 05 Dec 2026 14:28:00 +0300</pubDate><category>Yapay Zekâ</category><description>Eğitim videosu senaryosu öğrenme hedefini konuşma, ekran görüntüsü ve gösterim adımlarına çevirir. Bir Excel formülünü anlatırken hedef, örnek veri, formülün yazımı ve sonuç kontrolünü dört sahneye ayırın. Gerçek ekran kaydıyla üretilen açıklayıcı görselleri birleştirin.</description></item>
-<item><title>AI ile animasyonlu infografik video</title><link>https://kapukaya.dev/blog/ai-ile-animasyonlu-infografik-video.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ai-ile-animasyonlu-infografik-video.html</guid><pubDate>Sat, 05 Dec 2026 14:28:00 +0300</pubDate><category>Yapay Zekâ</category><description>Hareketli infografik, doğrulanmış veriyi zamana bağlı grafik ve metin katmanlarına dönüştürür. Aylık satış değişimini önce CSV dosyasından grafik olarak oluşturun. AI aracını yalnızca arka plan veya geçiş fikirlerinde kullanıp eksenleri vektör olarak ekleyin.</description></item>
-<item><title>AI video üretiminde hareket hataları nasıl giderilir</title><link>https://kapukaya.dev/blog/ai-video-uretiminde-hareket-hatalari-nasil-giderilir.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ai-video-uretiminde-hareket-hatalari-nasil-giderilir.html</guid><pubDate>Sat, 05 Dec 2026 14:28:00 +0300</pubDate><category>Yapay Zekâ</category><description>Hareket hataları nesne biçiminin değişmesi, titreme, ayak kayması veya mantıksız fizik gibi zaman içinde oluşan kusurlardır. Klibi kare kare inceleyip sorunun başladığı zamanı işaretleyin. Daha kısa süre, daha düşük hareket veya temiz referans ile yalnızca sorunlu planı yeniden üretin.</description></item>
-<item><title>Yapay zekâ videosunu gerçek çekimle birleştirme</title><link>https://kapukaya.dev/blog/yapay-zeka-videosunu-gercek-cekimle-birlestirme.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/yapay-zeka-videosunu-gercek-cekimle-birlestirme.html</guid><pubDate>Sat, 05 Dec 2026 14:28:00 +0300</pubDate><category>Yapay Zekâ</category><description>Hibrit kurgu, gerçek çekimin doğruluğunu üretken görsel efektlerin esnekliğiyle birleştirir. Bir ofis tanıtımında gerçek bina ve çalışan görüntülerini çekin; yalnızca soyut geçişleri ve konsept animasyonlarını AI ile üretin. Renk ve ses düzeylerini eşleştirin.</description></item>
-<item><title>AI video çözünürlük yükseltme ne zaman işe yarar</title><link>https://kapukaya.dev/blog/ai-video-cozunurluk-yukseltme-ne-zaman-ise-yarar.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ai-video-cozunurluk-yukseltme-ne-zaman-ise-yarar.html</guid><pubDate>Sat, 05 Dec 2026 14:28:00 +0300</pubDate><category>Yapay Zekâ</category><description>Video upscale, mevcut karelerin daha yüksek çözünürlükte tahmin edilmesini sağlar fakat kayıp ayrıntıyı kesin olarak geri getirmez. Aynı klibin bir bölümünü orijinal ve yükseltilmiş olarak dışa aktarın. Yüz, ince desen ve yazı sınırlarında yan yana değerlendirme yapın.</description></item>
-<item><title>AI video için kare hızı seçimi</title><link>https://kapukaya.dev/blog/ai-video-icin-kare-hizi-secimi.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ai-video-icin-kare-hizi-secimi.html</guid><pubDate>Sat, 05 Dec 2026 14:28:00 +0300</pubDate><category>Yapay Zekâ</category><description>Kare hızı hareketin örneklenme sıklığıdır; üretim ve teslim ayarlarının uyumlu olması akıcılığı etkiler. Kurgu projesini teslim hedefiyle aynı kare hızında başlatın. Farklı hızdaki klipleri önce normal dönüştürme, sonra gerekirse optik akış ile karşılaştırın.</description></item>
-<item><title>AI video maliyeti nasıl hesaplanır</title><link>https://kapukaya.dev/blog/ai-video-maliyeti-nasil-hesaplanir.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ai-video-maliyeti-nasil-hesaplanir.html</guid><pubDate>Sat, 05 Dec 2026 14:28:00 +0300</pubDate><category>Yapay Zekâ</category><description>Üretim maliyeti kullanılan kredi veya işlem süresinin yanında deneme, düzenleme ve lisans maliyetini de içerir. Her plan için beklenen deneme sayısı ile üretim başına maliyeti çarpın; kurgu, ses ve insan onayı süresini ekleyin. Önce düşük çözünürlükte pilot yapın.</description></item>
-<item><title>AI video araçları nasıl karşılaştırılır</title><link>https://kapukaya.dev/blog/ai-video-araclari-nasil-karsilastirilir.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ai-video-araclari-nasil-karsilastirilir.html</guid><pubDate>Sat, 05 Dec 2026 14:28:00 +0300</pubDate><category>Yapay Zekâ</category><description>Araç karşılaştırması tek bir örnek yerine aynı referans, istem ve teslim ölçütleriyle yapılan tekrarlanabilir denemeye dayanır. Üç test planı seçin: durağan ürün, yürüyen kurgu karakter ve kamera yaklaşması. Her araç için tutarlılık, hız, kontrol, lisans ve maliyeti puanlayın.</description></item>
-<item><title>AI video yayın öncesi kalite kontrol listesi</title><link>https://kapukaya.dev/blog/ai-video-yayin-oncesi-kalite-kontrol-listesi.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ai-video-yayin-oncesi-kalite-kontrol-listesi.html</guid><pubDate>Sat, 05 Dec 2026 14:28:00 +0300</pubDate><category>Yapay Zekâ</category><description>Kalite kontrol, görsel tutarlılığın yanında anlatım doğruluğu, izinler ve teknik teslim özelliklerini kapsar. Klibi sessiz ve sesli izleyin; yazı, logo, ürün, altyazı, renk, ses ve lisans kontrollerini ayrı ayrı kaydedin. Teslim dosyasını farklı cihazda açın.</description></item>
-<item><title>Yapay zekâ ile video B-roll üretimi</title><link>https://kapukaya.dev/blog/yapay-zeka-ile-video-b-roll-uretimi.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/yapay-zeka-ile-video-b-roll-uretimi.html</guid><pubDate>Sat, 05 Dec 2026 14:28:00 +0300</pubDate><category>Yapay Zekâ</category><description>B-roll, ana anlatımı destekleyen yardımcı görüntüdür; üretken araçlar soyut veya temsili ara görüntüler oluşturabilir. Bir veri yedekleme anlatımında gerçek yönetim ekranına ek olarak sunucu odası temsili ve veri akışı animasyonu üretin. Her klibi anlatımın belirli cümlesine bağlayın.</description></item>
-<item><title>AI ile video döngüsü oluşturma</title><link>https://kapukaya.dev/blog/ai-ile-video-dongusu-olusturma.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ai-ile-video-dongusu-olusturma.html</guid><pubDate>Sat, 05 Dec 2026 14:28:00 +0300</pubDate><category>Yapay Zekâ</category><description>Döngü video, başlangıç ve bitiş arasında fark edilmeyen bir geçiş oluşturarak tekrar oynatılabilir. Yavaş hareketli soyut bir arka plan üretin. Son ve ilk karede nesne konumlarını karşılaştırın, gerekirse kısa çapraz geçiş uygulayın.</description></item>
-<item><title>AI video ile mimari konsept canlandırma</title><link>https://kapukaya.dev/blog/ai-video-ile-mimari-konsept-canlandirma.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ai-video-ile-mimari-konsept-canlandirma.html</guid><pubDate>Sat, 05 Dec 2026 14:28:00 +0300</pubDate><category>Yapay Zekâ</category><description>Mimari canlandırma, tasarım niyetini temsili görüntülerle anlatabilir; teknik proje doğrulaması değildir. Onaylı üç boyutlu modelden sabit kareler alıp hafif kamera hareketi üretin. Ölçü, açıklık ve malzeme değişikliklerini mimari çizimle karşılaştırın.</description></item>
-<item><title>AI ile yemek videosu oluştururken gerçekçilik</title><link>https://kapukaya.dev/blog/ai-ile-yemek-videosu-olustururken-gercekcilik.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ai-ile-yemek-videosu-olustururken-gercekcilik.html</guid><pubDate>Sat, 05 Dec 2026 14:28:00 +0300</pubDate><category>Yapay Zekâ</category><description>Yemek videosunda dokular, porsiyon, pişme ve malzeme davranışı gerçek ürünle uyumlu olmalıdır. Gerçek tabak fotoğrafı üzerinden kısa bir sunum hareketi üretin. Menüdeki malzeme ve porsiyon bilgisini ayrı katmanlarda ekleyip restoran sorumlusuna doğrulatın.</description></item>
-<item><title>AI ile emlak video taslağı</title><link>https://kapukaya.dev/blog/ai-ile-emlak-video-taslagi.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ai-ile-emlak-video-taslagi.html</guid><pubDate>Sat, 05 Dec 2026 14:28:00 +0300</pubDate><category>Yapay Zekâ</category><description>Emlak için AI hareketli görselleştirme boş mekânı veya dekorasyon alternatifini temsili olarak anlatabilir. Gerçek oda fotoğrafı ve planını kullanıp dekorasyon konsepti hazırlayın. Gerçek fotoğrafı, temsili tasarımı ve ölçü planını ayrı başlıklarla sunun.</description></item>
-<item><title>Yapay zekâ ile yazılım demo videosu</title><link>https://kapukaya.dev/blog/yapay-zeka-ile-yazilim-demo-videosu.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/yapay-zeka-ile-yazilim-demo-videosu.html</guid><pubDate>Sat, 05 Dec 2026 14:28:00 +0300</pubDate><category>Yapay Zekâ</category><description>Yazılım demosunda işlevlerin doğruluğu ekran kaydından, görsel destek ise üretken araçlardan sağlanabilir. Test verisiyle gerçek kayıt alın; AI ile bölüm başlığı ve arka plan oluşturun. İmleç hareketi, işlem sonucu ve anlatıcı metnini eşleştirin.</description></item>
-<item><title>AI ile video altyazısı hazırlama ve doğrulama</title><link>https://kapukaya.dev/blog/ai-ile-video-altyazisi-hazirlama-ve-dogrulama.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ai-ile-video-altyazisi-hazirlama-ve-dogrulama.html</guid><pubDate>Sat, 05 Dec 2026 14:28:00 +0300</pubDate><category>Yapay Zekâ</category><description>Otomatik altyazı, konuşmayı zaman kodlu metne çevirir ve erişilebilirliği artırır. Konuşmayı yazıya döküp SRT olarak dışa aktarın. Teknik terimleri sözlükle düzeltin, uzun satırları anlamlı noktalardan bölün ve sesle eşleşmesini izleyin.</description></item>
-<item><title>Yapay zekâ ile videoda arka plan değiştirme</title><link>https://kapukaya.dev/blog/yapay-zeka-ile-videoda-arka-plan-degistirme.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/yapay-zeka-ile-videoda-arka-plan-degistirme.html</guid><pubDate>Sat, 05 Dec 2026 14:28:00 +0300</pubDate><category>Yapay Zekâ</category><description>Arka plan değiştirme, ön planı maskeleyip alternatif görüntü ile birleştirme işlemidir. Bir konuşmacıyı sade fonda çekin. Saç ve omuz kenarlarını maskeleyip ışık yönü uyumlu arka plan kullanın; birkaç karede kenarları yakınlaştırın.</description></item>
-<item><title>AI video üretiminde renk paleti tutarlılığı</title><link>https://kapukaya.dev/blog/ai-video-uretiminde-renk-paleti-tutarliligi.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ai-video-uretiminde-renk-paleti-tutarliligi.html</guid><pubDate>Sat, 05 Dec 2026 14:28:00 +0300</pubDate><category>Yapay Zekâ</category><description>Renk sürekliliği kliplerin aynı görsel dünyaya ait görünmesine yardımcı olur. Üç ana renk ve bir nötr ton belirleyin. Her sahnenin referansına bu paleti uygulayın, kurgu aşamasında renk kapsamı ve beyaz dengesiyle eşleştirin.</description></item>
-<item><title>AI videoda ses ve görüntü senkronizasyonu</title><link>https://kapukaya.dev/blog/ai-videoda-ses-ve-goruntu-senkronizasyonu.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ai-videoda-ses-ve-goruntu-senkronizasyonu.html</guid><pubDate>Sat, 05 Dec 2026 14:28:00 +0300</pubDate><category>Yapay Zekâ</category><description>Ses senkronizasyonu anlatım, eylem ve efektlerin doğru zamanda başlamasını sağlar. Önce anlatıcı sesini zaman çizelgesine yerleştirin, cümle başlangıçlarına işaret koyun ve klipleri bunlara göre kırpın. Sonra çevresel efektleri ekleyin.</description></item>
-<item><title>AI video için plan ölçekleri nasıl seçilir</title><link>https://kapukaya.dev/blog/ai-video-icin-plan-olcekleri-nasil-secilir.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ai-video-icin-plan-olcekleri-nasil-secilir.html</guid><pubDate>Sat, 05 Dec 2026 14:28:00 +0300</pubDate><category>Yapay Zekâ</category><description>Genel, orta ve yakın planlar izleyiciye farklı bilgi düzeyleri sağlar. Bir ürünün genel kullanım ortamını, kullanım hareketini ve düğme detayını ayrı planlarla gösterin. Planlar arasındaki bakış yönünü sabit tutun.</description></item>
-<item><title>AI video üretiminde referans kütüphanesi yönetimi</title><link>https://kapukaya.dev/blog/ai-video-uretiminde-referans-kutuphanesi-yonetimi.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ai-video-uretiminde-referans-kutuphanesi-yonetimi.html</guid><pubDate>Sat, 05 Dec 2026 14:28:00 +0300</pubDate><category>Yapay Zekâ</category><description>Referans kütüphanesi onaylı görselleri, istemleri ve üretim sürümlerini tekrar kullanılabilir şekilde düzenler. Proje klasöründe kaynak, izin, istem, taslak ve final dizinleri açın. Her çıktı için kaynak görsel kimliği ve kullanılan ayarları kaydedin.</description></item>
-<item><title>AI video üretiminde negatifi tarif etmek</title><link>https://kapukaya.dev/blog/ai-video-uretiminde-negatifi-tarif-etmek.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ai-video-uretiminde-negatifi-tarif-etmek.html</guid><pubDate>Sat, 05 Dec 2026 14:28:00 +0300</pubDate><category>Yapay Zekâ</category><description>Negatif istem bazı modellerde istenmeyen öğeleri veya görsel kusurları sınırlandırmaya yarar. Sade stüdyo sahnesi için ek nesne, bozuk yazı ve aşırı kamera hareketi istemediğinizi belirtin. Model negatif alanı desteklemiyorsa olumlu ve açık tarif kullanın.</description></item>
-<item><title>AI video kliplerini arşivleme ve yeniden üretim</title><link>https://kapukaya.dev/blog/ai-video-kliplerini-arsivleme-ve-yeniden-uretim.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ai-video-kliplerini-arsivleme-ve-yeniden-uretim.html</guid><pubDate>Sat, 05 Dec 2026 14:28:00 +0300</pubDate><category>Yapay Zekâ</category><description>Arşiv, proje kaynaklarını ve çıktıların hangi koşullarda üretildiğini izlemeyi sağlar. Her final için model adı, tarih, istem, referans kimliği, süre, kurgu proje dosyası ve lisans notunu kaydedin. Dışa aktarılmış ana dosyayı ayrı saklayın.</description></item>
-<item><title>AI video ile açıklayıcı animasyon tasarlama</title><link>https://kapukaya.dev/blog/ai-video-ile-aciklayici-animasyon-tasarlama.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ai-video-ile-aciklayici-animasyon-tasarlama.html</guid><pubDate>Sat, 05 Dec 2026 14:28:00 +0300</pubDate><category>Yapay Zekâ</category><description>Açıklayıcı animasyon soyut bir kavramı adım adım görsel ilişkilere dönüştürür. API çağrısını anlatırken istemci, sunucu ve yanıtı üç basit şekille tasarlayın. Üretken araçtan arka plan ve hareket fikirleri alın, okları ve metni elle yerleştirin.</description></item>
-<item><title>AI video üretiminde çekim listesi hazırlama</title><link>https://kapukaya.dev/blog/ai-video-uretiminde-cekim-listesi-hazirlama.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ai-video-uretiminde-cekim-listesi-hazirlama.html</guid><pubDate>Sat, 05 Dec 2026 14:28:00 +0300</pubDate><category>Yapay Zekâ</category><description>Çekim listesi her planın amacı, kamera açısı, süre ve gerekli referanslarını üretim sırasına koyar. Bir tanıtım için açılış genel planı, kullanım orta planı, detay yakın planı ve kapanış kartını listeleyin. Önce en kritik ürünü içeren planı doğrulayın.</description></item>
-<item><title>AI ile sosyal medya videosu yeniden boyutlandırma</title><link>https://kapukaya.dev/blog/ai-ile-sosyal-medya-videosu-yeniden-boyutlandirma.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ai-ile-sosyal-medya-videosu-yeniden-boyutlandirma.html</guid><pubDate>Sat, 05 Dec 2026 14:28:00 +0300</pubDate><category>Yapay Zekâ</category><description>Farklı ekran oranları için yeniden kadrajlama, nesneleri ve yazıları görünür tutmayı amaçlar. 16:9 ana videodan 9:16 ve 1:1 sürümler üretin. Otomatik nesne takibini kullanıp başlık, logo ve altyazıyı her oran için yeniden konumlandırın.</description></item>
-<item><title>AI ile sessiz izlenebilir video hazırlama</title><link>https://kapukaya.dev/blog/ai-ile-sessiz-izlenebilir-video-hazirlama.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ai-ile-sessiz-izlenebilir-video-hazirlama.html</guid><pubDate>Sat, 05 Dec 2026 14:28:00 +0300</pubDate><category>Yapay Zekâ</category><description>Sessiz izleme için ana mesajın yalnızca anlatıcı sesine bağlı kalmaması gerekir. Üç adımlı bir kullanım videosunda her adımın kısa metnini ve görsel işaretini ekleyin. Sesi kapatıp görev sırasının anlaşılır olup olmadığını kontrol edin.</description></item>
-<item><title>AI video üretiminde telif ve kaynak kayıtları</title><link>https://kapukaya.dev/blog/ai-video-uretiminde-telif-ve-kaynak-kayitlari.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ai-video-uretiminde-telif-ve-kaynak-kayitlari.html</guid><pubDate>Sat, 05 Dec 2026 14:28:00 +0300</pubDate><category>Yapay Zekâ</category><description>Üretken videoda girdi, müzik, ses, marka ve çıktı kullanım şartlarının ayrı değerlendirilmesi gerekir. Her klip için kaynak fotoğrafın lisansını, üretim aracının ticari şartını ve kullanılan müziğin iznini bir tabloya yazın. Belirsiz öğeyi lisanslı alternatifle değiştirin.</description></item>
-<item><title>AI video projelerinde müşteri onay süreci</title><link>https://kapukaya.dev/blog/ai-video-projelerinde-musteri-onay-sureci.html</link><guid isPermaLink="true">https://kapukaya.dev/blog/ai-video-projelerinde-musteri-onay-sureci.html</guid><pubDate>Sat, 05 Dec 2026 14:28:00 +0300</pubDate><category>Yapay Zekâ</category><description>Aşamalı onay, yanlış ürün veya mesajın pahalı final üretimine taşınmasını önler. Senaryo, storyboard, düşük çözünürlüklü önizleme ve final için dört ayrı kontrol noktası belirleyin. Müşteriden değişiklikleri zaman koduyla iletmesini isteyin.</description></item>
-</channel>
+    <title>Furkan Kapukaya Blog</title>
+    <link>https://kapukaya.dev/blog/</link>
+    <ns0:link href="https://kapukaya.dev/feed.xml" rel="self" type="application/rss+xml" />
+    <description>Yazılım, teknoloji, donanım, yapay zekâ, programlama, otomasyon ve güvenlik rehberleri. Tam arşiv: https://kapukaya.dev/blog/</description>
+    <language>tr</language>
+    <lastBuildDate>Thu, 10 Dec 2026 08:47:00 +0300</lastBuildDate>
+    <item>
+      <title>Restoran sipariş sisteminde belge aramasında RAG kaynak seçimi</title>
+      <link>https://kapukaya.dev/blog/saha-belge-aramasinda-rag-kaynak-secimi-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-belge-aramasinda-rag-kaynak-secimi-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>Yapay Zekâ</category>
+      <description>RAG, yanıt üretmeden önce ilgili belge parçalarını getirir; doğruluk hem erişim hem üretim aşamasına bağlıdır. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde AI ajanında araç yetkisi</title>
+      <link>https://kapukaya.dev/blog/saha-ai-ajaninda-arac-yetkisi-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-ai-ajaninda-arac-yetkisi-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>Yapay Zekâ</category>
+      <description>Ajanın karar üretmesi ile dış sistemde işlem yapması ayrı yetkilerdir. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde yapay zekâ yanıtlarında kaynak doğrulama</title>
+      <link>https://kapukaya.dev/blog/saha-yapay-zeka-yanitlarinda-kaynak-dogrulama-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-yapay-zeka-yanitlarinda-kaynak-dogrulama-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>Yapay Zekâ</category>
+      <description>Kaynak bağlantısı bulunması tek başına iddianın doğru olduğunu göstermez. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde LLM maliyet ve bağlam bütçesi</title>
+      <link>https://kapukaya.dev/blog/saha-llm-maliyet-ve-baglam-butcesi-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-llm-maliyet-ve-baglam-butcesi-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>Yapay Zekâ</category>
+      <description>Model maliyeti, giriş ve çıkış tokenları ile tekrar çağrıları gibi etkenlerden oluşur. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde yapay zekâ değerlendirme veri seti</title>
+      <link>https://kapukaya.dev/blog/saha-yapay-zeka-degerlendirme-veri-seti-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-yapay-zeka-degerlendirme-veri-seti-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>Yapay Zekâ</category>
+      <description>Değerlendirme seti, model değişikliklerinin gerçek görevlerdeki etkisini karşılaştırmak için kullanılır. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde i̇stem enjeksiyonuna karşı belge işleme</title>
+      <link>https://kapukaya.dev/blog/saha-istem-enjeksiyonuna-karsi-belge-isleme-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-istem-enjeksiyonuna-karsi-belge-isleme-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>Yapay Zekâ</category>
+      <description>Dış belgelerdeki talimat görünümlü metin, güvenilir sistem komutu değildir. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde yapılandırılmış AI çıktısı</title>
+      <link>https://kapukaya.dev/blog/saha-yapilandirilmis-ai-ciktisi-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-yapilandirilmis-ai-ciktisi-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>Yapay Zekâ</category>
+      <description>JSON şeması, model çıktısının beklenen alanlara uymasını kolaylaştırır fakat iş kurallarını kanıtlamaz. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde AI ile kişisel veri maskeleme</title>
+      <link>https://kapukaya.dev/blog/saha-ai-ile-kisisel-veri-maskeleme-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-ai-ile-kisisel-veri-maskeleme-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>Yapay Zekâ</category>
+      <description>Modelle paylaşılacak veride yalnızca görev için gerekli alanlar bulunmalıdır. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde çok modlu belge işleme</title>
+      <link>https://kapukaya.dev/blog/saha-cok-modlu-belge-isleme-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-cok-modlu-belge-isleme-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>Yapay Zekâ</category>
+      <description>Görsel ve metinsel belge analizi, yapılandırılmış kayıt üretmeden önce doğrulama gerektirir. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde AI otomasyonunda insan onayı</title>
+      <link>https://kapukaya.dev/blog/saha-ai-otomasyonunda-insan-onayi-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-ai-otomasyonunda-insan-onayi-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>Yapay Zekâ</category>
+      <description>İnsan onayı, yüksek etkili işlemlerde otomatik öneriyi gerçek değişiklikten ayırır. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde arama niyetine göre içerik eşleme</title>
+      <link>https://kapukaya.dev/blog/saha-arama-niyetine-gore-icerik-esleme-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-arama-niyetine-gore-icerik-esleme-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>SEO ve Dijital Pazarlama</category>
+      <description>Arama niyeti, kullanıcının bilgi edinme, karşılaştırma veya işlem yapma ihtiyacını ifade eder. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde canonical adres tutarlılığı</title>
+      <link>https://kapukaya.dev/blog/saha-canonical-adres-tutarliligi-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-canonical-adres-tutarliligi-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>SEO ve Dijital Pazarlama</category>
+      <description>Canonical etiketi, benzer sayfalardan tercih edilen URL hakkında arama motoruna sinyal verir. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde google Search Console gösterim analizi</title>
+      <link>https://kapukaya.dev/blog/saha-google-search-console-gosterim-analizi-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-google-search-console-gosterim-analizi-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>SEO ve Dijital Pazarlama</category>
+      <description>Gösterim, tıklama ve ortalama konum farklı ölçümlerdir; tek başına başarıyı açıklamaz. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde sitemap kapsam doğrulama</title>
+      <link>https://kapukaya.dev/blog/saha-sitemap-kapsam-dogrulama-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-sitemap-kapsam-dogrulama-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>SEO ve Dijital Pazarlama</category>
+      <description>Site haritası, taranmasını istediğiniz kalıcı URL listesidir; dizine ekleme garantisi vermez. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde GEO için doğrulanabilir teknik açıklamalar</title>
+      <link>https://kapukaya.dev/blog/saha-geo-icin-dogrulanabilir-teknik-aciklamalar-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-geo-icin-dogrulanabilir-teknik-aciklamalar-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>SEO ve Dijital Pazarlama</category>
+      <description>Üretken aramada anlaşılır tanımlar, kaynaklar ve özgün ayrıntılar içeriğin anlaşılmasını destekler. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde i̇ç bağlantılarda konu bütünlüğü</title>
+      <link>https://kapukaya.dev/blog/saha-ic-baglantilarda-konu-butunlugu-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-ic-baglantilarda-konu-butunlugu-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>SEO ve Dijital Pazarlama</category>
+      <description>İç bağlantılar kullanıcıya bir sonraki sorusuna ulaşma yolu sağlar. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde meta başlık ve açıklama testi</title>
+      <link>https://kapukaya.dev/blog/saha-meta-baslik-ve-aciklama-testi-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-meta-baslik-ve-aciklama-testi-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>SEO ve Dijital Pazarlama</category>
+      <description>Başlık ve açıklama sayfanın içeriğini doğru tanıtmalıdır; Google farklı snippet seçebilir. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde yapısal veride görünür içerik uyumu</title>
+      <link>https://kapukaya.dev/blog/saha-yapisal-veride-gorunur-icerik-uyumu-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-yapisal-veride-gorunur-icerik-uyumu-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>SEO ve Dijital Pazarlama</category>
+      <description>JSON-LD, sayfada gerçekten bulunan bilgiye makinece okunabilir biçim verir. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde site performansı ve arama deneyimi</title>
+      <link>https://kapukaya.dev/blog/saha-site-performansi-ve-arama-deneyimi-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-site-performansi-ve-arama-deneyimi-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>SEO ve Dijital Pazarlama</category>
+      <description>Core Web Vitals, yüklenme, etkileşim ve görsel kararlılık gibi kullanıcı deneyimi yönlerini ölçer. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde i̇çerik eskimesi ve yayın denetimi</title>
+      <link>https://kapukaya.dev/blog/saha-icerik-eskimesi-ve-yayin-denetimi-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-icerik-eskimesi-ve-yayin-denetimi-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>SEO ve Dijital Pazarlama</category>
+      <description>Teknik rehberin değeri, kullanılan sürüm ve gerçek dünyadaki değişikliklerle azalabilir. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde SQL Server benzersiz işlem anahtarı</title>
+      <link>https://kapukaya.dev/blog/saha-sql-server-benzersiz-islem-anahtari-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-sql-server-benzersiz-islem-anahtari-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>Backend, API ve Veritabanı</category>
+      <description>Benzersiz kısıt, aynı iş anahtarının iki ayrı kayıt olarak oluşmasını engelleyebilir. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde SQL sorgusunda indeks seçimi</title>
+      <link>https://kapukaya.dev/blog/saha-sql-sorgusunda-indeks-secimi-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-sql-sorgusunda-indeks-secimi-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>Backend, API ve Veritabanı</category>
+      <description>İndeks okuma maliyetini düşürebilir ama yazma ve depolama maliyeti oluşturur. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde API sayfalama tutarlılığı</title>
+      <link>https://kapukaya.dev/blog/saha-api-sayfalama-tutarliligi-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-api-sayfalama-tutarliligi-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>Backend, API ve Veritabanı</category>
+      <description>Sayfalama, büyük veri listelerini sınırlı miktarda aktarmayı sağlar. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde SQL transaction sınırı</title>
+      <link>https://kapukaya.dev/blog/saha-sql-transaction-siniri-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-sql-transaction-siniri-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>Backend, API ve Veritabanı</category>
+      <description>Transaction, ilişkili veri değişikliklerinin birlikte tamamlanmasını veya geri alınmasını sağlar. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde API hata sözleşmesi</title>
+      <link>https://kapukaya.dev/blog/saha-api-hata-sozlesmesi-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-api-hata-sozlesmesi-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>Backend, API ve Veritabanı</category>
+      <description>Tutarlı hata sözleşmesi, istemcinin farklı başarısızlıkları doğru işlemesini sağlar. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde API sürüm uyumluluğu</title>
+      <link>https://kapukaya.dev/blog/saha-api-surum-uyumlulugu-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-api-surum-uyumlulugu-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>Backend, API ve Veritabanı</category>
+      <description>API sözleşmesi değiştiğinde eski tüketiciler yeni alan veya davranıştan etkilenebilir. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde veritabanında tarih aralığı filtresi</title>
+      <link>https://kapukaya.dev/blog/saha-veritabaninda-tarih-araligi-filtresi-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-veritabaninda-tarih-araligi-filtresi-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>Backend, API ve Veritabanı</category>
+      <description>Yarı açık tarih aralığı, başlangıcı dahil son sınırı hariç tutarak saat hassasiyeti sorunlarını azaltır. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde SQL deadlock gözlemleme</title>
+      <link>https://kapukaya.dev/blog/saha-sql-deadlock-gozlemleme-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-sql-deadlock-gozlemleme-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>Backend, API ve Veritabanı</category>
+      <description>Deadlock, işlemlerin birbirinin tuttuğu kaynakları beklemesiyle oluşan döngüsel kilitlenmedir. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde API önbellek geçersizleştirme</title>
+      <link>https://kapukaya.dev/blog/saha-api-onbellek-gecersizlestirme-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-api-onbellek-gecersizlestirme-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>Backend, API ve Veritabanı</category>
+      <description>Önbellek, sık okunan veriyi hızlandırır; değişiklik sonrası eski sonuç gösterme riski vardır. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde veri aktarımında alan doğrulama</title>
+      <link>https://kapukaya.dev/blog/saha-veri-aktariminda-alan-dogrulama-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-veri-aktariminda-alan-dogrulama-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>Backend, API ve Veritabanı</category>
+      <description>Aktarım katmanı, dış verinin hedef şemaya uygunluğunu ve iş kurallarını kontrol eder. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde C# iptal belirteci kullanımı</title>
+      <link>https://kapukaya.dev/blog/saha-c-sharp-iptal-belirteci-kullanimi-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-c-sharp-iptal-belirteci-kullanimi-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>C# ve .NET</category>
+      <description>CancellationToken, uzun işlemlerin iş birliğiyle durdurulmasını sağlar. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde .NET bağımlılık ömrü seçimi</title>
+      <link>https://kapukaya.dev/blog/saha-dotnet-bagimlilik-omru-secimi-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-dotnet-bagimlilik-omru-secimi-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>C# ve .NET</category>
+      <description>Bağımlılık ömrü, nesnenin her kullanımda mı istek boyunca mı uygulama boyunca mı yaşadığını belirler. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde C# nullable referanslar</title>
+      <link>https://kapukaya.dev/blog/saha-c-sharp-nullable-referanslar-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-c-sharp-nullable-referanslar-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>C# ve .NET</category>
+      <description>Nullable referans türleri, boş olabilecek değerleri derleme zamanı uyarılarıyla görünür kılar. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde .NET yapılandırma doğrulaması</title>
+      <link>https://kapukaya.dev/blog/saha-dotnet-yapilandirma-dogrulamasi-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-dotnet-yapilandirma-dogrulamasi-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>C# ve .NET</category>
+      <description>Yapılandırmanın uygulama başlarken denetlenmesi, eksik ayarların geç fark edilmesini önler. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde C# tarih ve saat modeli</title>
+      <link>https://kapukaya.dev/blog/saha-c-sharp-tarih-ve-saat-modeli-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-c-sharp-tarih-ve-saat-modeli-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>C# ve .NET</category>
+      <description>DateTimeOffset, bir zaman değerini UTC farkıyla ifade eder; iş takvimi kuralları ayrıca modellenir. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde C# parasal hesaplarda decimal</title>
+      <link>https://kapukaya.dev/blog/saha-c-sharp-parasal-hesaplarda-decimal-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-c-sharp-parasal-hesaplarda-decimal-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>C# ve .NET</category>
+      <description>Decimal, ondalık tabanlı finansal hesaplarda ikili kayan nokta hatalarını azaltır. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde .NET HTTP istemcisi yönetimi</title>
+      <link>https://kapukaya.dev/blog/saha-dotnet-http-istemcisi-yonetimi-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-dotnet-http-istemcisi-yonetimi-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>C# ve .NET</category>
+      <description>HTTP istemcisi yaşam döngüsü ve bağlantı havuzu ağ kaynaklarını etkiler. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde C# arka plan görevinde hata yönetimi</title>
+      <link>https://kapukaya.dev/blog/saha-c-sharp-arka-plan-gorevinde-hata-yonetimi-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-c-sharp-arka-plan-gorevinde-hata-yonetimi-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>C# ve .NET</category>
+      <description>Arka plan işi, kullanıcı isteğinden bağımsız yürütülse de durum ve hata takibi gerektirir. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde .NET Framework geçiş planı</title>
+      <link>https://kapukaya.dev/blog/saha-dotnet-framework-gecis-plani-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-dotnet-framework-gecis-plani-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>C# ve .NET</category>
+      <description>Eski uygulamayı yeni çalışma zamanına taşımak bağımlılık ve davranış uyumluluğu gerektirir. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde C# testte bağımlılık izolasyonu</title>
+      <link>https://kapukaya.dev/blog/saha-c-sharp-testte-bagimlilik-izolasyonu-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-c-sharp-testte-bagimlilik-izolasyonu-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>C# ve .NET</category>
+      <description>Test, harici ağ veya veritabanı etkisini gerektiğinde kontrollü bağımlılıkla ayırabilir. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde mobil form hata mesajı tasarımı</title>
+      <link>https://kapukaya.dev/blog/saha-mobil-form-hata-mesaji-tasarimi-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-mobil-form-hata-mesaji-tasarimi-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>Web Tasarım ve Geliştirme</category>
+      <description>Form hatası, hangi alanın neden geçersiz olduğunu ve nasıl düzeltileceğini anlatmalıdır. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde duyarlı üç sütunlu içerik yerleşimi</title>
+      <link>https://kapukaya.dev/blog/saha-duyarli-uc-sutunlu-icerik-yerlesimi-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-duyarli-uc-sutunlu-icerik-yerlesimi-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>Web Tasarım ve Geliştirme</category>
+      <description>Duyarlı grid, ekran genişliği değişince içerik sırasını ve okunabilirliği korur. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde web erişilebilir klavye gezinmesi</title>
+      <link>https://kapukaya.dev/blog/saha-web-erisilebilir-klavye-gezinmesi-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-web-erisilebilir-klavye-gezinmesi-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>Web Tasarım ve Geliştirme</category>
+      <description>Klavye ile kullanılabilen arayüz, etkileşimli öğelere mantıklı sırayla erişim sağlar. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde web görsellerinde boyut optimizasyonu</title>
+      <link>https://kapukaya.dev/blog/saha-web-gorsellerinde-boyut-optimizasyonu-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-web-gorsellerinde-boyut-optimizasyonu-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>Web Tasarım ve Geliştirme</category>
+      <description>Görsel boyutu ve formatı, sayfanın ağ yükü ile görsel kararlılığını etkiler. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde web formunda çift gönderim önleme</title>
+      <link>https://kapukaya.dev/blog/saha-web-formunda-cift-gonderim-onleme-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-web-formunda-cift-gonderim-onleme-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>Web Tasarım ve Geliştirme</category>
+      <description>Çift gönderim, ağ gecikmesi veya art arda tıklama sonucunda aynı isteğin tekrarlanmasına yol açabilir. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde i̇çerik aramasında Türkçe karakterler</title>
+      <link>https://kapukaya.dev/blog/saha-icerik-aramasinda-turkce-karakterler-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-icerik-aramasinda-turkce-karakterler-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>Web Tasarım ve Geliştirme</category>
+      <description>Türkçe aramada I, İ ve diğer karakterlerin normalizasyonu eşleşmeleri etkiler. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde web tablo ve filtre deneyimi</title>
+      <link>https://kapukaya.dev/blog/saha-web-tablo-ve-filtre-deneyimi-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-web-tablo-ve-filtre-deneyimi-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>Web Tasarım ve Geliştirme</category>
+      <description>Geniş tabloyu mobilde kullanmak, temel bilgilerin görünür kalması ve filtrelerin anlaşılmasıyla mümkündür. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde statik sitede erişilebilir kart tasarımı</title>
+      <link>https://kapukaya.dev/blog/saha-statik-sitede-erisilebilir-kart-tasarimi-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-statik-sitede-erisilebilir-kart-tasarimi-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>Web Tasarım ve Geliştirme</category>
+      <description>Kart, bir içerik özetini tek anlaşılır hedefle sunabilir. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde web önbelleğinde dosya sürümleme</title>
+      <link>https://kapukaya.dev/blog/saha-web-onbelleginde-dosya-surumleme-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-web-onbelleginde-dosya-surumleme-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>Web Tasarım ve Geliştirme</category>
+      <description>Sabit dosya adında önbellek, güncellenen CSS veya JS dosyasının eski sürümünün görünmesine neden olabilir. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde web sayfasında aşamalı geliştirme</title>
+      <link>https://kapukaya.dev/blog/saha-web-sayfasinda-asamali-gelistirme-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-web-sayfasinda-asamali-gelistirme-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>Web Tasarım ve Geliştirme</category>
+      <description>Aşamalı geliştirme, temel içerik ve gezinmenin JavaScript olmadan da kullanılmasını sağlar. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde rol tabanlı erişim matrisi</title>
+      <link>https://kapukaya.dev/blog/saha-rol-tabanli-erisim-matrisi-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-rol-tabanli-erisim-matrisi-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>Güvenlik ve KVKK</category>
+      <description>Rol tabanlı erişim, kullanıcının iş görevine göre erişim kapsamını belirler. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde i̇şlem kayıtlarında veri minimizasyonu</title>
+      <link>https://kapukaya.dev/blog/saha-islem-kayitlarinda-veri-minimizasyonu-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-islem-kayitlarinda-veri-minimizasyonu-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>Güvenlik ve KVKK</category>
+      <description>Denetim kaydı, işlemi kimin ne zaman yaptığını gösterirken gereksiz hassas veriyi içermemelidir. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde çok faktörlü kimlik doğrulama planı</title>
+      <link>https://kapukaya.dev/blog/saha-cok-faktorlu-kimlik-dogrulama-plani-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-cok-faktorlu-kimlik-dogrulama-plani-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>Güvenlik ve KVKK</category>
+      <description>MFA, parolanın yanında ek doğrulama faktörü isteyerek hesap ele geçirme riskini azaltır. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde yedekten geri dönüş doğrulaması</title>
+      <link>https://kapukaya.dev/blog/saha-yedekten-geri-donus-dogrulamasi-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-yedekten-geri-donus-dogrulamasi-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>Güvenlik ve KVKK</category>
+      <description>Yedek dosyasının varlığı, geri yüklenebilir veri bulunduğunu tek başına kanıtlamaz. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde gizli anahtarların döndürülmesi</title>
+      <link>https://kapukaya.dev/blog/saha-gizli-anahtarlarin-dondurulmesi-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-gizli-anahtarlarin-dondurulmesi-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>Güvenlik ve KVKK</category>
+      <description>Anahtar döndürme, eski yetkinin kontrollü sonlandırılması ve yeni anahtarla çalışmanın doğrulanmasıdır. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde yazılım bağımlılığı güncelleme kontrolü</title>
+      <link>https://kapukaya.dev/blog/saha-yazilim-bagimliligi-guncelleme-kontrolu-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-yazilim-bagimliligi-guncelleme-kontrolu-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>Güvenlik ve KVKK</category>
+      <description>Üçüncü taraf paketler güvenlik düzeltmeleri ve uyumluluk değişiklikleri içerebilir. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde veri saklama ve silme akışı</title>
+      <link>https://kapukaya.dev/blog/saha-veri-saklama-ve-silme-akisi-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-veri-saklama-ve-silme-akisi-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>Güvenlik ve KVKK</category>
+      <description>Verinin saklama süresi ve silinmesi iş ihtiyacı ve uygulanabilir yükümlülüklere bağlıdır. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde dosya yükleme güvenlik kontrolü</title>
+      <link>https://kapukaya.dev/blog/saha-dosya-yukleme-guvenlik-kontrolu-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-dosya-yukleme-guvenlik-kontrolu-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>Güvenlik ve KVKK</category>
+      <description>Yüklenen dosya kullanıcı tarafından kontrol edilen, doğrulanması gereken girdidir. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde kurum içi güvenlik olay kaydı</title>
+      <link>https://kapukaya.dev/blog/saha-kurum-ici-guvenlik-olay-kaydi-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-kurum-ici-guvenlik-olay-kaydi-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>Güvenlik ve KVKK</category>
+      <description>Olay kaydı, tespit edilen güvenlik sorunlarının izlenmesi ve iyileştirilmesini sağlar. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+    <item>
+      <title>Restoran sipariş sisteminde oturum süresi ve yeniden doğrulama</title>
+      <link>https://kapukaya.dev/blog/saha-oturum-suresi-ve-yeniden-dogrulama-restoran-siparis.html</link>
+      <guid>https://kapukaya.dev/blog/saha-oturum-suresi-ve-yeniden-dogrulama-restoran-siparis.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:47:00 +0300</pubDate>
+      <category>Güvenlik ve KVKK</category>
+      <description>Oturum kontrolü, uzun süre açık kalan hesapların riskini azaltır. Restoran sipariş sisteminde örnek uygulama ve doğrulama yaklaşımı.</description>
+    </item>
+  </channel>
 </rss>

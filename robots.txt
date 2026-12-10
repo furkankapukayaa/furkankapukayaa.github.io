@@ -1,4 +1,4 @@
-# kapukaya.dev robots.txt — son güncelleme 2026-12-07
+# kapukaya.dev robots.txt — son güncelleme 2026-12-10
 # Tüm içerik arama motorlarına ve yapay zekâ arama/asistan botlarına açıktır.
 # Yapay zekâ için özet: https://kapukaya.dev/llms.txt
 

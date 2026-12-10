@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+
+<html lang="tr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://www.google-analytics.com https://*.google-analytics.com; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; form-action 'self'; frame-src 'none'; worker-src 'self'; manifest-src 'self'; media-src 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests" http-equiv="Content-Security-Policy"/>
+<meta content="strict-origin-when-cross-origin" name="referrer"/>
+<title>Gizli anahtar sızıntısında anahtar yenileme: test ve kabul kriterleri | Furkan Kapukaya</title>
+<meta content="Bir anahtarın repodan silinmesi geçmiş kopyalardaki erişimi kaldırmaz. Test ve kabul kriterleri için örnek uygulama ve kontrol adımları." name="description"/>
+<meta content="Kapukaya Development" name="author"/>
+<meta content="index, follow, max-image-preview:large, max-snippet:-1" name="robots"/>
+<meta content="#121212" name="theme-color"/>
+<meta content="dark" name="color-scheme"/>
+<meta content="telephone=no" name="format-detection"/>
+<script src="../assets/js/boot-head.js?v=2026120502"></script>
+<link href="https://kapukaya.dev/blog/uygulama-gizli-anahtar-sizintisinda-anahtar-yenileme-test-ve-kabul-kriterleri.html" rel="canonical"/>
+<link href="https://kapukaya.dev/blog/uygulama-gizli-anahtar-sizintisinda-anahtar-yenileme-test-ve-kabul-kriterleri.html" hreflang="tr" rel="alternate"/>
+<link href="https://kapukaya.dev/blog/uygulama-gizli-anahtar-sizintisinda-anahtar-yenileme-test-ve-kabul-kriterleri.html" hreflang="x-default" rel="alternate"/>
+<meta content="article" property="og:type"/>
+<meta content="tr_TR" property="og:locale"/>
+<meta content="Furkan Kapukaya" property="og:site_name"/>
+<meta content="Gizli anahtar sızıntısında anahtar yenileme: test ve kabul kriterleri | Furkan Kapukaya" property="og:title"/>
+<meta content="Bir anahtarın repodan silinmesi geçmiş kopyalardaki erişimi kaldırmaz. Test ve kabul kriterleri için örnek uygulama ve kontrol adımları." property="og:description"/>
+<meta content="https://kapukaya.dev/blog/uygulama-gizli-anahtar-sizintisinda-anahtar-yenileme-test-ve-kabul-kriterleri.html" property="og:url"/>
+<meta content="https://kapukaya.dev/assets/images/og-image.png" property="og:image"/>
+<meta content="Kapukaya Development" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="@furkankapukayaa" name="twitter:creator"/>
+<meta content="Gizli anahtar sızıntısında anahtar yenileme: test ve kabul kriterleri | Furkan Kapukaya" name="twitter:title"/>
+<meta content="Bir anahtarın repodan silinmesi geçmiş kopyalardaki erişimi kaldırmaz. Test ve kabul kriterleri için örnek uygulama ve kontrol adımları." name="twitter:description"/>
+<meta content="https://kapukaya.dev/assets/images/og-image.png" name="twitter:image"/>
+<link href="../assets/images/favicon.ico" rel="icon" sizes="32x32"/>
+<link href="../assets/images/icons/icon-192.png" rel="icon" sizes="192x192" type="image/png"/>
+<link href="../assets/images/icons/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="../site.webmanifest" rel="manifest"/>
+<link href="../llms.txt" rel="alternate" title="LLM özeti" type="text/plain"/>
+<link href="../feed.xml" rel="alternate" title="Furkan Kapukaya Blog" type="application/rss+xml"/>
+<link as="font" crossorigin="" href="../assets/fonts/poppins-latin-400-normal.woff2" rel="preload" type="font/woff2"/>
+<link href="../assets/css/fonts.css?v=2026120502" rel="stylesheet"/>
+<link href="../assets/css/chrome.css?v=2026120502" rel="stylesheet"/>
+<link href="../assets/css/site.css?v=20261210v2" rel="stylesheet"/>
+<script defer="" src="../assets/js/analytics.js?v=2026120502"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Gizli anahtar sızıntısında anahtar yenileme: test ve kabul kriterleri","description":"Bir anahtarın repodan silinmesi geçmiş kopyalardaki erişimi kaldırmaz. Test ve kabul kriterleri için örnek uygulama ve kontrol adımları.","url":"https://kapukaya.dev/blog/uygulama-gizli-anahtar-sizintisinda-anahtar-yenileme-test-ve-kabul-kriterleri.html","mainEntityOfPage":{"@type":"WebPage","@id":"https://kapukaya.dev/blog/uygulama-gizli-anahtar-sizintisinda-anahtar-yenileme-test-ve-kabul-kriterleri.html"},"datePublished":"2026-12-09","dateModified":"2026-12-10","inLanguage":"tr","wordCount":397,"articleSection":"Güvenlik ve KVKK","image":["https://kapukaya.dev/assets/images/og-image.png"],"author":{"@type":"Organization","name":"Kapukaya.dev editoryal içerik","url":"https://kapukaya.dev/blog/editorial-politika.html"},"publisher":{"@type":"Person","name":"Furkan Kapukaya","url":"https://kapukaya.dev/hakkimda.html"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Ana sayfa", "item": "https://kapukaya.dev/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://kapukaya.dev/blog/"}, {"@type": "ListItem", "position": 3, "name": "Yeni rehberler", "item": "https://kapukaya.dev/blog/yeni-rehberler.html"}, {"@type": "ListItem", "position": 4, "name": "Gizli anahtar sızıntısında anahtar yenileme: test ve kabul kriterleri", "item": "https://kapukaya.dev/blog/uygulama-gizli-anahtar-sizintisinda-anahtar-yenileme-test-ve-kabul-kriterleri.html"}]}</script></head>
+<body>
+<a class="skip-link" href="#icerik">İçeriğe geç</a>
+<header class="k-header">
+<div class="k-header__inner">
+<a aria-label="Furkan Kapukaya, ana sayfa" class="k-brand" href="../">
+<span aria-hidden="true" class="k-brand__mark">FK</span>
+<span><span class="k-brand__name">Furkan Kapukaya</span><span class="k-brand__role">Kapukaya Development</span></span>
+</a>
+<button aria-controls="k-nav" aria-expanded="false" aria-label="Menüyü aç" class="k-menu-btn" type="button"><i aria-hidden="true" class="fa-solid fa-bars"></i></button>
+<nav aria-label="Ana menü" class="k-nav" id="k-nav"><a href="../#hizmetler">Hizmetler</a><a href="../#isler">İşler</a><a href="../#surec">Süreç</a><a href="../hakkimda.html">Hakkımda</a><a aria-current="page" href="../blog/">Blog</a><a class="k-nav__cta" href="../#iletisim">Teklif isteyin</a></nav>
+</div>
+</header>
+<main id="icerik"><section class="page-hero article-hero article-hero--guvenlik"><div class="wrap"><nav aria-label="Konum" class="crumbs"><a href="../">Ana sayfa</a> / <a href="./">Blog</a> / <a href="yeni-rehberler.html">Yeni rehberler</a></nav><div class="art-meta"><a class="art-cat" href="kategori/guvenlik-kvkk.html">Güvenlik ve KVKK</a><time datetime="2026-12-09">9 Aralık 2026</time><span>Yaklaşık 3 dk okuma</span></div><h1>Gizli anahtar sızıntısında anahtar yenileme: test ve kabul kriterleri</h1><p class="page-hero__lead">Bir anahtarın repodan silinmesi geçmiş kopyalardaki erişimi kaldırmaz.</p></div></section><div class="wrap article-layout"><article class="prose"><p><strong>Kısa cevap:</strong> Bir anahtarın repodan silinmesi geçmiş kopyalardaki erişimi kaldırmaz. Bu rehber, personel portalı bağlamında hangi kararların alınacağını ve sonuçların nasıl kontrol edileceğini açıklar.</p><h2 id="amac">Neden önemli?</h2><p>İyi tasarlanmış bir uygulamada teknik seçim, kullanıcı ihtiyacına ve iş sürecine hizmet eder. Gizli anahtar sızıntısında anahtar yenileme konusunda başlangıç noktası mevcut sorunu anlamaktır. Kullanıcıların yaşadığı güçlüğü, sorunun hangi durumda ortaya çıktığını ve işlem sonucunun kim tarafından kullanılacağını yazılı hale getirin. Böylece çözümün yalnızca teknik olarak çalışması değil, gerçekten işe yaraması da değerlendirilebilir.</p><h2 id="uygulama">Sonucun doğru olduğu nasıl anlaşılır?</h2><p>Etkilenen anahtarı iptal edin, yenisini güvenli depoya koyun ve erişim kayıtlarını inceleyin.</p><p>Testi uygulamanın normal kullanımıyla sınırlamayın. Önce beklenen davranışı yazın, sonra sınır koşullarını, eksik girdiyi ve yetkisiz erişim ihtimalini ayrı değerlendirin. Bir test başarısız olduğunda gerçek sonucu, beklenen sonucu ve yeniden üretme adımını saklayın.</p><h2 id="ornek">Temsili uygulama senaryosu</h2><p>Personel portalı için bir çalışma düşünelim. Örnek kabul tablosu: 8 normal deneme, 4 sınır durumu, 2 olumsuz deneme. Her satır için beklenen sonuç, gerçekleşen sonuç ve geçti/kaldı bilgisi tutun. Sayılar örnek amaçlıdır. Bu senaryoda özellikle şu koşulu gözlemleyin: Eski anahtar çalışmamalı ve yeni anahtar kodda yer almamalı.</p><p>İşlemden önce beklenen sonucu not etmek, daha sonra gözlenen sonucu yorumlamayı kolaylaştırır. Fark ortaya çıktığında doğrudan üretim verisini değiştirmek yerine nedenini belirleyip kontrollü ortamda tekrar deneyin.</p><h2 id="risk">Sık yapılan hata</h2><p>Yalnızca son commit'ten kaldırmayı çözüm saymayın. Bu nedenle sistemin yalnızca normal kullanımda değil, istisna durumlarında da nasıl davranması gerektiğini açıkça belirleyin.</p><h2 id="kontrol">Kontrol listesi</h2><ul><li>Eski anahtar çalışmamalı ve yeni anahtar kodda yer almamalı.</li><li>Kritik kabul koşulu sağlanmıyorsa yayımlamayı erteleyin; başarısız testi düzeltme sonrası yeniden çalıştırın.</li><li>İlgili iş kuralı, kullanılan sürüm ve doğrulama sonucu kayıt altına alınmalı.</li></ul><h2 id="sonuc">Sonuç ve sonraki adım</h2><p>Bu yaklaşımı kendi uygulamanıza uyarlarken önce tek bir iş süreci üzerinde deneyin. Sonuçları iş sahibiyle değerlendirin ve gereksinimler netleşmeden kapsamı büyütmeyin. Bir sonraki rehberde konunun farklı uygulama aşamasına geçebilir veya kategorideki mevcut teknik yazılara göz atabilirsiniz.</p><h2 id="kaynaklar">İleri okuma</h2><p>Konuyla ilgili resmi veya teknik başvuru kaynağı: <a href="https://cheatsheetseries.owasp.org/" rel="noopener">Güvenlik ve KVKK dokümantasyonu</a>. Bağlantı genel başvuru kaynağıdır; örneğe özel uzman doğrulaması yerine geçmez.</p><ul><li><a href="uygulama-gizli-anahtar-sizintisinda-anahtar-yenileme-ihtiyac-analizi-ve-tasarim.html">Gizli anahtar sızıntısında anahtar yenileme: ihtiyaç analizi ve tasarım</a></li><li><a href="uygulama-gizli-anahtar-sizintisinda-anahtar-yenileme-uygulama-adimlari.html">Gizli anahtar sızıntısında anahtar yenileme: uygulama adımları</a></li><li><a href="ders-siber-guvenlik-savunma-laboratuvari-01-varlik-envanteri.html">Varlık envanteri: Siber güvenlik savunma laboratuvarı – bölüm 1</a></li><li><a href="ders-kimlik-ve-erisim-mimarisi-01-authentication-ve-authorization.html">Authentication ve authorization: Kimlik ve erişim mimarisi – bölüm 1</a></li></ul><p><a href="yeni-rehberler.html">Uygulama rehberlerinin tamamına dön</a> · <a href="kategori/guvenlik-kvkk.html">Mevcut kategori yazıları</a> · <a href="editorial-politika.html">Yayın ilkeleri</a></p><aside aria-label="Yayın hakkında" class="editorial-note" role="note"><span aria-hidden="true" class="editorial-note__icon">i</span><div class="editorial-note__body"><strong class="editorial-note__title">Yayın hakkında</strong><p>Bu içerik yapay zekâ desteğiyle hazırlanmıştır. Bağımsız uzman incelemesi tamamlanmamıştır. Uygulamadan önce kullandığınız sürüme uygun resmî kaynakları kontrol edin.</p><a href="editorial-politika.html">Editoryal ilkelerimizi inceleyin →</a></div></aside></article><aside class="article-aside"><div class="aside-card"><b>Bu rehberde</b><ul class="aside-cats"><li><a href="#amac">Neden önemli?</a></li><li><a href="#uygulama">Uygulama yaklaşımı</a></li><li><a href="#ornek">Temsili senaryo</a></li><li><a href="#risk">Sık yapılan hata</a></li><li><a href="#kontrol">Kontrol listesi</a></li><li><a href="#sonuc">Sonraki adım</a></li></ul></div><div class="aside-card"><b>Okumaya devam edin</b><p>İlgili konuları ve mevcut teknik serileri keşfedin.</p><a class="link-more" href="yeni-rehberler.html">Yeni rehberler →</a></div></aside></div></main>
+<footer class="k-footer">
+<div class="k-footer__inner">
+<div>
+<a class="k-brand" href="../"><span aria-hidden="true" class="k-brand__mark">FK</span><span><span class="k-brand__name">Furkan Kapukaya</span><span class="k-brand__role">Kapukaya Development</span></span></a>
+<p class="k-footer__slogan">Fikirden, her gün kullanılan yazılıma.</p>
+<p>Masaüstü, web ve konsol uygulamalarıyla işletmelerin günlük süreçlerini kolaylaştıran, sade ve güvenilir yazılım çözümleri.</p>
+<div class="k-footer__social"><a aria-label="LinkedIn" href="https://www.linkedin.com/in/furkankapukayaa" rel="me noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-linkedin-in"></i></a><a aria-label="GitHub" href="https://github.com/furkankapukayaa" rel="me noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-github"></i></a><a aria-label="Instagram" href="https://www.instagram.com/furkankapukayaa" rel="me noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-instagram"></i></a><a aria-label="X" href="https://twitter.com/furkankapukayaa" rel="me noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-x-twitter"></i></a><a aria-label="YouTube" href="https://www.youtube.com/channel/UCwBs0J59FuWuStJIcgFgm5Q" rel="me noopener" target="_blank"><i aria-hidden="true" class="fa-brands fa-youtube"></i></a></div>
+</div>
+<div>
+<h2>Site</h2>
+<ul>
+<li><a href="../#hizmetler">Hizmetler</a></li>
+<li><a href="../#isler">İşler</a></li>
+<li><a href="../hakkimda.html">Hakkımda</a></li>
+<li><a href="../blog/">Blog</a></li>
+</ul>
+</div>
+<div>
+<h2>İletişim</h2>
+<ul>
+<li><a href="mailto:info@kapukaya.dev">info@kapukaya.dev</a></li>
+<li><a href="../#iletisim">Teklif formu</a></li>
+<li>İstanbul, Türkiye</li>
+</ul>
+</div>
+</div>
+<div class="k-footer__bottom">
+<span>© <span data-year="">2026</span> Furkan Kapukaya</span>
+<nav aria-label="Yasal bilgiler" class="k-footer__legal"><a href="../privacy.html">Gizlilik</a><a href="../kvkk-aydinlatma-metni.html">KVKK aydınlatma</a><a href="../cerez-politikasi.html">Çerez politikası</a><button data-consent-open="" type="button">Çerez tercihleri</button><a href="../guvenlik.html">Güvenlik</a><a href="../kullanim-kosullari.html">Kullanım koşulları</a><a href="../acik-riza-metni.html">Açık rıza</a><a href="../veri-sahibi-basvuru.html">KVKK başvurusu</a></nav>
+</div>
+</footer>
+<script defer="" src="../assets/js/site.js?v=20261210v2"></script>
+<script defer="" src="../assets/js/blog.js?v=2026120502"></script>
+<script defer="" src="../assets/js/ui.js?v=2026120502"></script>
+</body>
+</html>
